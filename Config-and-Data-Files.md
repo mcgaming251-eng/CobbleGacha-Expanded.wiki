@@ -1,4 +1,4 @@
-﻿# Config and Data Files
+# Config and Data Files
 
 ## Custom Wish Exchange offers
 
@@ -32,4 +32,3 @@ Before major updates:
 4. back up the mod's player data folder
 5. replace the JAR
 6. start once and review the log
-

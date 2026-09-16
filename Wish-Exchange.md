@@ -1,8 +1,8 @@
-﻿# Wish Exchange
+# Wish Exchange
 
 The Wish Exchange is the player shop for **Wishlight** and **Wishprism**.
 
-![Wish Exchange overview](media/gifs/13_wish_exchange_overview.gif)
+![Wish Exchange overview](media/gifs/11_wish_exchange_overview.gif)
 
 ## Wishlight defaults
 
@@ -15,7 +15,7 @@ The Wish Exchange is the player shop for **Wishlight** and **Wishprism**.
 | XL EXP Candy | 45 Wishlight | 5 |
 | XXL EXP Candy bundle | 70 Wishlight | 5 |
 
-The XXL entry is implemented as **2Ã— XL EXP Candy** because Cobblemon does not provide a native XXL candy item.
+The XXL entry is implemented as **2× XL EXP Candy** because Cobblemon does not provide a native XXL candy item.
 
 ## Wishprism defaults
 
@@ -24,9 +24,9 @@ The XXL entry is implemented as **2Ã— XL EXP Candy** because Cobblemon does n
 | Potential Prism | 150 Wishprism | 5 |
 | Gacha Wish | 10 Wishprism | Unlimited |
 
-## Automatic live-banner PokÃ©mon
+## Automatic live-banner Pokémon
 
-Live Limited banners can automatically add their current rate-up PokÃ©mon to the Wishprism Exchange.
+Live Limited banners can automatically add their current rate-up Pokémon to the Wishprism Exchange.
 
 These automatic cards:
 
@@ -41,4 +41,3 @@ These automatic cards:
 ## Weekly stock
 
 The player shop tracks weekly purchase counts per player and displays remaining stock on capped offers.
-

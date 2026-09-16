@@ -1,98 +1,177 @@
 [
   {
     "file": "01_gacha_wish_item_visual.gif",
-    "size_bytes": 3116110
+    "start_s": 0.0,
+    "end_s": 8.0,
+    "description": "Animated Gacha Wish item in-world",
+    "size_bytes": 4959051
   },
   {
     "file": "02_main_gacha_banner_screen.gif",
-    "size_bytes": 1091889
+    "start_s": 10.0,
+    "end_s": 14.8,
+    "description": "Main gacha/banner screen",
+    "size_bytes": 2189573
   },
   {
     "file": "03_starbound_capture_gold_pull.gif",
-    "size_bytes": 3444589
+    "start_s": 14.8,
+    "end_s": 20.5,
+    "description": "Gold Starbound Capture pull sequence",
+    "size_bytes": 3636618
   },
   {
     "file": "04_manual_multi_card_reveal.gif",
-    "size_bytes": 2134248
+    "start_s": 20.3,
+    "end_s": 29.2,
+    "description": "Manual multi-result reward card reveal",
+    "size_bytes": 3932362
   },
   {
     "file": "05_starbound_capture_epic_pull.gif",
-    "size_bytes": 3177061
+    "start_s": 30.0,
+    "end_s": 36.5,
+    "description": "Purple/Epic Starbound Capture sequence",
+    "size_bytes": 3356660
   },
   {
     "file": "06_multi_pull_card_flips.gif",
-    "size_bytes": 2006975
+    "start_s": 36.5,
+    "end_s": 43.8,
+    "description": "Multi-pull reward card flips",
+    "size_bytes": 3656440
   },
   {
     "file": "07_second_rarity_pull_sequence.gif",
-    "size_bytes": 3391924
+    "start_s": 44.0,
+    "end_s": 51.0,
+    "description": "Second rarity pull sequence",
+    "size_bytes": 4117824
   },
   {
     "file": "08_pull_rewards_summary.gif",
-    "size_bytes": 3197296
+    "start_s": 59.1,
+    "end_s": 61.0,
+    "description": "Completed 10-pull with Wishlight/Wishprism summary visible",
+    "size_bytes": 935534
   },
   {
-    "file": "09_gacha_info_and_history_tabs.gif",
-    "size_bytes": 1363444
+    "file": "09_info_and_history_tabs.gif",
+    "start_s": 64.0,
+    "end_s": 67.6,
+    "description": "Gacha Info and History tabs",
+    "size_bytes": 1352289
   },
   {
     "file": "10_upcoming_banners.gif",
-    "size_bytes": 873093
+    "start_s": 67.5,
+    "end_s": 70.8,
+    "description": "Upcoming banners screen/pages",
+    "size_bytes": 1089813
   },
   {
-    "file": "11_pokemon_rates_and_details.gif",
-    "size_bytes": 1791223
+    "file": "11_wish_exchange_overview.gif",
+    "start_s": 70.8,
+    "end_s": 74.2,
+    "description": "Wishlight/Wishprism Exchange overview",
+    "size_bytes": 968620
   },
   {
-    "file": "12_potential_prism_menu.gif",
-    "size_bytes": 918662
+    "file": "12_potential_prism_use.gif",
+    "start_s": 93.7,
+    "end_s": 97.2,
+    "description": "Potential Prism use and party selection",
+    "size_bytes": 2104404
   },
   {
-    "file": "13_wish_exchange_overview.gif",
-    "size_bytes": 1667068
+    "file": "13_banner_editor_overview.gif",
+    "start_s": 105.5,
+    "end_s": 116.5,
+    "description": "Banner Editor overview and banner selection",
+    "size_bytes": 1213239
   },
   {
-    "file": "14_banner_editor_overview.gif",
-    "size_bytes": 1022559
+    "file": "14_auto_scheduler_settings.gif",
+    "start_s": 122.5,
+    "end_s": 127.4,
+    "description": "Auto Scheduler settings",
+    "size_bytes": 256413
   },
   {
-    "file": "15_banner_item_amount_selector.gif",
-    "size_bytes": 368546
+    "file": "15_pity_settings.gif",
+    "start_s": 128.7,
+    "end_s": 131.8,
+    "description": "Pity counter settings",
+    "size_bytes": 121629
   },
   {
-    "file": "16_wish_exchange_editor.gif",
-    "size_bytes": 279677
+    "file": "16_daily_reward_settings.gif",
+    "start_s": 136.2,
+    "end_s": 142.0,
+    "description": "Daily Reward settings and enable/disable",
+    "size_bytes": 261841
   },
   {
-    "file": "17_auto_shop_management.gif",
-    "size_bytes": 302766
+    "file": "17_wish_exchange_editor.gif",
+    "start_s": 145.5,
+    "end_s": 149.5,
+    "description": "Wish Exchange Editor overview",
+    "size_bytes": 373456
   },
   {
-    "file": "18_custom_pokemon_shop_offer.gif",
-    "size_bytes": 482584
+    "file": "18_auto_shop_management.gif",
+    "start_s": 149.5,
+    "end_s": 155.0,
+    "description": "Auto Shop Management settings",
+    "size_bytes": 738388
   },
   {
-    "file": "19_pokemon_offer_advanced_settings.gif",
-    "size_bytes": 729003
+    "file": "19_custom_shop_offer.gif",
+    "start_s": 155.0,
+    "end_s": 161.0,
+    "description": "Custom item/Pokémon shop offer editor",
+    "size_bytes": 675660
   },
   {
-    "file": "20_banner_pool_and_artwork_editor.gif",
-    "size_bytes": 553410
+    "file": "20_pokemon_offer_advanced_settings.gif",
+    "start_s": 160.8,
+    "end_s": 170.2,
+    "description": "Advanced Pokémon shop-offer settings",
+    "size_bytes": 1302715
   },
   {
-    "file": "21_banner_reward_pool_configuration.gif",
-    "size_bytes": 418426
+    "file": "21_banner_reward_pool_editor.gif",
+    "start_s": 180.0,
+    "end_s": 185.2,
+    "description": "Banner reward-pool editor",
+    "size_bytes": 307743
   },
   {
-    "file": "22_daily_reward_settings.gif",
-    "size_bytes": 268579
+    "file": "22_banner_artwork_selector.gif",
+    "start_s": 184.8,
+    "end_s": 193.2,
+    "description": "Banner artwork selection",
+    "size_bytes": 629765
   },
   {
-    "file": "23_daily_reward_amount_and_rarity.gif",
-    "size_bytes": 531231
+    "file": "23_banner_iv_settings.gif",
+    "start_s": 197.5,
+    "end_s": 200.3,
+    "description": "Per-rarity banner IV settings",
+    "size_bytes": 140216
   },
   {
-    "file": "24_banner_item_pool_amounts.gif",
-    "size_bytes": 369685
+    "file": "24_banner_pokemon_settings.gif",
+    "start_s": 200.0,
+    "end_s": 213.4,
+    "description": "Per-Pokémon banner settings",
+    "size_bytes": 774394
+  },
+  {
+    "file": "25_banner_pokemon_search.gif",
+    "start_s": 218.4,
+    "end_s": 221.0,
+    "description": "Pokémon catalogue/search for banner rewards",
+    "size_bytes": 154536
   }
 ]

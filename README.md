@@ -1,4 +1,4 @@
-﻿# CobbleGacha Expanded 2.0 Wiki Bundle
+# CobbleGacha Expanded 2.0 Wiki Bundle
 
 This is a ready-to-upload Markdown wiki source bundle for CobbleGacha Expanded 2.0.x.
 
@@ -17,3 +17,7 @@ Clone/open your repository's Wiki repository, copy these files into it, then com
 
 You can also place the whole folder in a normal repository and link to `Home.md` or rename it to `README.md`/`index.md` depending on the site generator.
 
+
+## Showcase media
+
+The GIF bundle was rebuilt from the 2026-09-17 showcase recording. Each clip was manually checked against its page/label; features without a clean dedicated clip are documented in text instead of being represented by an unrelated GIF.

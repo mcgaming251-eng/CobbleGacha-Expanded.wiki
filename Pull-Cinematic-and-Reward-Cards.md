@@ -1,4 +1,4 @@
-﻿# Pull Cinematic and Reward Cards
+# Pull Cinematic and Reward Cards
 
 ## Starbound Capture
 
@@ -24,10 +24,10 @@ Cards support:
 
 - manual flip/reveal
 - multi-result layouts
-- PokÃ©mon and item rewards
-- animated PokÃ©mon previews
+- Pokémon and item rewards
+- animated Pokémon previews
 - rarity-specific presentation
-- holographic / full-art PokÃ©mon styling
+- holographic / full-art Pokémon styling
 - reveal effects and controlled screen shake
 
 ## Pull reward summary
@@ -35,4 +35,3 @@ Cards support:
 After **all cards finish flipping**, the UI shows the Wishlight and Wishprism earned from that pull.
 
 ![Pull reward summary](media/gifs/08_pull_rewards_summary.gif)
-

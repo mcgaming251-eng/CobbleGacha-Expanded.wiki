@@ -1,16 +1,16 @@
-﻿# Auto Shop Management
+# Auto Shop Management
 
 Auto Shop Management controls the shop behavior generated from live Limited banners.
 
-![Auto Shop Management](media/gifs/17_auto_shop_management.gif)
+![Auto Shop Management](media/gifs/18_auto_shop_management.gif)
 
 ## Settings
 
-- Automatic banner PokÃ©mon cards: **Enabled / Disabled**
-- Automatic banner PokÃ©mon IVs: **Random / Max**
-- Force automatic banner PokÃ©mon Shiny: **Enabled / Disabled**
-- Automatic banner PokÃ©mon Wishprism price
-- Global weekly refresh day: **Mondayâ€“Sunday**
+- Automatic banner Pokémon cards: **Enabled / Disabled**
+- Automatic banner Pokémon IVs: **Random / Max**
+- Force automatic banner Pokémon Shiny: **Enabled / Disabled**
+- Automatic banner Pokémon Wishprism price
+- Global weekly refresh day: **Monday–Sunday**
 - Reset everyone's weekly purchase counts
 
 ## Max IV mode
@@ -26,4 +26,3 @@ Changing the configured refresh day starts a fresh weekly stock cycle so the old
 ## Manual reset
 
 The manual reset button clears player purchase counts but **does not move the existing refresh timer**.
-

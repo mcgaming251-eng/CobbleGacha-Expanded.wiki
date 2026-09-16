@@ -1,4 +1,4 @@
-﻿# Wish Bank and Currencies
+# Wish Bank and Currencies
 
 ## Wish Bank
 
@@ -38,4 +38,3 @@ The post-card summary makes the earned currencies visible after the reveal finis
 ## Standard-banner payout fix
 
 Pull-earned Wishlight/Wishprism are credited into the persistent bank. If saving that bank reward fails, the implementation falls back to item delivery rather than silently losing the reward.
-

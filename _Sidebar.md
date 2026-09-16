@@ -1,4 +1,4 @@
-﻿# CobbleGacha Expanded
+# CobbleGacha Expanded
 
 - [Home](Home)
 - [Quick Start](Quick-Start)
@@ -12,7 +12,7 @@
 - [Banner Editor](Banner-Editor)
 - [Banner Reward Pools](Banner-Reward-Pools)
 - [Shop Editor](Shop-Editor)
-- [PokÃ©mon Offer Settings](Pokemon-Shop-Offer-Settings)
+- [Pokémon Offer Settings](Pokemon-Shop-Offer-Settings)
 - [Auto Shop Management](Auto-Shop-Management)
 - [Admin / Server Guide](Admin-Server-Guide)
 - [Config + Data](Config-and-Data-Files)
@@ -20,4 +20,3 @@
 - [GIF Gallery](Feature-GIF-Gallery)
 - [FAQ](FAQ)
 - [Licensing](Licensing)
-

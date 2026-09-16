@@ -1,80 +1,82 @@
-﻿# Feature GIF Gallery
+# Feature GIF Gallery
 
-This page contains the complete GIF set cut from the 2.0 showcase video.
+Every GIF on this page was re-cut from the 2026-09-17 showcase video and manually checked against its label before packaging.
 
-## Player-facing
+## Player / gacha
 
-### Animated Gacha Wish item
+### Animated Gacha Wish
 ![Animated Gacha Wish](media/gifs/01_gacha_wish_item_visual.gif)
 
 ### Main gacha / banner screen
 ![Main gacha](media/gifs/02_main_gacha_banner_screen.gif)
 
-### Starbound Capture â€” gold
+### Starbound Capture — gold sequence
 ![Gold pull](media/gifs/03_starbound_capture_gold_pull.gif)
 
-### Manual multi-card reveal
+### Manual reward-card reveal
 ![Manual reveal](media/gifs/04_manual_multi_card_reveal.gif)
 
-### Starbound Capture â€” epic
+### Starbound Capture — purple / Epic sequence
 ![Epic pull](media/gifs/05_starbound_capture_epic_pull.gif)
 
 ### Multi-pull card flips
 ![Card flips](media/gifs/06_multi_pull_card_flips.gif)
 
-### Additional rarity pull sequence
+### Another rarity pull sequence
 ![Rarity pull](media/gifs/07_second_rarity_pull_sequence.gif)
 
-### Pull reward summary
+### Pull currency summary
 ![Pull summary](media/gifs/08_pull_rewards_summary.gif)
 
-### Info / history
-![Info/history](media/gifs/09_gacha_info_and_history_tabs.gif)
+### Info and History tabs
+![Info/history](media/gifs/09_info_and_history_tabs.gif)
 
 ### Upcoming banners
-![Upcoming](media/gifs/10_upcoming_banners.gif)
-
-### PokÃ©mon rates and details
-![Rates](media/gifs/11_pokemon_rates_and_details.gif)
-
-### Potential Prism
-![Potential Prism](media/gifs/12_potential_prism_menu.gif)
+![Upcoming banners](media/gifs/10_upcoming_banners.gif)
 
 ### Wish Exchange
-![Wish Exchange](media/gifs/13_wish_exchange_overview.gif)
+![Wish Exchange](media/gifs/11_wish_exchange_overview.gif)
+
+### Potential Prism party selection
+![Potential Prism](media/gifs/12_potential_prism_use.gif)
 
 ## Admin / configuration
 
 ### Banner Editor overview
-![Banner editor](media/gifs/14_banner_editor_overview.gif)
+![Banner Editor](media/gifs/13_banner_editor_overview.gif)
 
-### Banner item amount selector
-![Amount selector](media/gifs/15_banner_item_amount_selector.gif)
+### Auto Scheduler settings
+![Auto Scheduler](media/gifs/14_auto_scheduler_settings.gif)
 
-### Wish Exchange editor
-![Shop editor](media/gifs/16_wish_exchange_editor.gif)
+### Pity settings
+![Pity settings](media/gifs/15_pity_settings.gif)
+
+### Daily Reward settings
+![Daily Rewards](media/gifs/16_daily_reward_settings.gif)
+
+### Wish Exchange Editor
+![Wish Exchange Editor](media/gifs/17_wish_exchange_editor.gif)
 
 ### Auto Shop Management
-![Auto shop](media/gifs/17_auto_shop_management.gif)
+![Auto Shop Management](media/gifs/18_auto_shop_management.gif)
 
-### Custom PokÃ©mon shop offer
-![PokÃ©mon offer](media/gifs/18_custom_pokemon_shop_offer.gif)
+### Custom shop offer
+![Custom shop offer](media/gifs/19_custom_shop_offer.gif)
 
-### Advanced PokÃ©mon offer settings
-![Advanced settings](media/gifs/19_pokemon_offer_advanced_settings.gif)
+### Advanced Pokémon shop-offer settings
+![Advanced Pokémon offer settings](media/gifs/20_pokemon_offer_advanced_settings.gif)
 
-### Banner pool and artwork editor
-![Artwork editor](media/gifs/20_banner_pool_and_artwork_editor.gif)
+### Banner reward-pool editor
+![Banner pool](media/gifs/21_banner_reward_pool_editor.gif)
 
-### Banner reward-pool configuration
-![Pool config](media/gifs/21_banner_reward_pool_configuration.gif)
+### Banner artwork selector
+![Banner artwork](media/gifs/22_banner_artwork_selector.gif)
 
-### Daily Reward Settings
-![Daily settings](media/gifs/22_daily_reward_settings.gif)
+### Banner IV settings
+![Banner IV settings](media/gifs/23_banner_iv_settings.gif)
 
-### Daily reward amount and rarity weight
-![Daily reward weight](media/gifs/23_daily_reward_amount_and_rarity.gif)
+### Banner Pokémon settings
+![Banner Pokémon settings](media/gifs/24_banner_pokemon_settings.gif)
 
-### Banner item-pool amounts
-![Banner amounts](media/gifs/24_banner_item_pool_amounts.gif)
-
+### Banner Pokémon catalogue/search
+![Banner Pokémon search](media/gifs/25_banner_pokemon_search.gif)
