@@ -1,0 +1,459 @@
+COBBLEGACHA EXPANDED 2.0
+ALL CHANGES AND BUG FIXES
+=========================
+
+This is the detailed retained changelog for the 2.0 release. It combines the retained development history with the later fixes and additions completed during the final 2.0 development pass.
+
+A. COBBLEMON 1.8 COMPATIBILITY / POKÉMON RENDERING
+--------------------------------------------------
+CHANGES
+• Repaired Pokémon preview integration for Cobblemon 1.8.
+• Retained compatibility handling for Fabric intermediary names and Connector/NeoForge runtime names in shared preview helpers.
+• Replaced client-side gameplay Pokémon initialization with species + appearance/aspect preview data.
+• Restored Pokémon images in:
+  - banner pools
+  - featured/rate-up slots
+  - per-Pokémon settings preview
+  - shop previews
+• Added reusable animation state and a shared preview clock.
+• Added posed-model-bound fitting so differently sized Pokémon stay inside preview windows.
+• Added transformed clipping for model previews.
+• Added quieter/darker preview backgrounds and borders.
+
+BUG FIXES
+• Fixed preview models disappearing after the Cobblemon 1.8 migration.
+• Fixed large/small Pokémon extending outside their preview region.
+• Fixed rendering-state leakage that could make later cards/text disappear or create malformed geometry.
+• Missing models from absent third-party Pokémon packs remain allowed to use Cobblemon's fallback/substitute model instead of being treated as a core crash.
+
+B. GACHA WISH ITEM VISUALS
+---------------------------
+CHANGES
+• Replaced the old simple Wish presentation with a custom animated 3D cosmic item renderer.
+• Reworked the central sphere and orbital structures.
+• Added real motion instead of relying only on enchantment glint.
+• Replaced awkward orbit lines with three animated pixel-art comets.
+• Added eight animation frames to each comet.
+• Added a Poké Ball/Pokémon-inspired translucent shell.
+• Added pulsing Pokémon silhouettes inside the core.
+• Replaced coarse silhouettes with finer outlines.
+• Added slowly shifting rainbow tinting.
+• Curated silhouettes include Pikachu, Eevee, Gengar, Charizard, Lucario, and Mew.
+
+BUG FIXES / CLEANUP
+• Removed unwanted static stars stuck to the shell.
+• Removed the earlier awkward orbit-line presentation.
+• Adjusted shell transparency to make the interior readable without looking too faint.
+• Preserved silhouette attribution in the packaged assets.
+
+C. BUTTONS / MENUS / RESPONSIVE LAYOUT
+--------------------------------------
+CHANGES
+• Added shared hover feedback.
+• Added press feedback.
+• Added click-sound handling for immediate-mode controls.
+• Added responsive scaling to the Wish menu.
+• Added virtual layout/input transforms to editor screens.
+• Shop uses a fitted 900x600 design layout.
+• Settings picker uses a fitted 1200x800 layout.
+• Added matching inverse mouse transforms for click, release, and drag handling.
+
+BUG FIXES / POLISH
+• Improved admin/close button placement.
+• Improved spacing around tabs, headings, and card content.
+• Removed the extra vanilla shop background/blur pass that obscured custom content.
+• Corrected gold corner bracket orientation.
+• Corrected multiple header and card-title overlaps.
+• Adjusted weekly refresh text position.
+• Adjusted Auto Shop Management button positions.
+• Moved bottom gold corner decorations lower.
+• Moved the actual clickable page buttons higher.
+• Adjusted page-number spacing and bottom navigation alignment.
+
+D. POKÉMON REWARD CARD OVERHAUL
+-------------------------------
+CHANGES
+• Added full-art, TCG-inspired Pokémon result cards.
+• Added holographic artwork and rarity treatment.
+• Added visual coverage for:
+  - 18 single Pokémon types
+  - 153 unordered dual-type combinations
+  - three artwork finishes
+• Kept item cards visually distinct from Pokémon cards.
+• Added animated Pokémon previews to cards.
+• Added dark bordered preview windows so bright artwork does not overpower the Pokémon.
+• Preserved clear rarity styling for Rare, Epic, Ultra, and Legendary results.
+
+BUG FIXES
+• Replaced the rejected plain type-background system.
+• Fixed Pokémon previews overflowing result cards.
+• Fixed later result cards/text disappearing after Pokémon rendering.
+• Reworked single-result and multi-result spacing.
+• Fixed stat text overflowing or intersecting card boundaries.
+
+E. MANUAL CARD REVEAL / UNBOXING
+--------------------------------
+CHANGES
+• Added face-down reward cards.
+• Added manual click-to-flip behavior.
+• Added Reveal All.
+• Added Continue after reveal completion.
+• Added ambient card effects.
+• Added rarity-based Pokémon reveal flashes.
+• Added particles, shockwaves, and bounded screen shake.
+• Preserved server-provided result order and reward data.
+
+BUG FIXES
+• Client presentation no longer invents or re-rolls pull rewards.
+• Continue/reveal state is tied to actual card completion.
+• Pull reward summary now waits until ALL cards have fully flipped before appearing.
+
+F. AUDIO / LOCAL CHAT TIMING
+----------------------------
+CHANGES
+• Added synthesized card flip sound.
+• Added item/rarity reveal cues.
+• Added music during pull and card phases.
+• Integrated audio with the game's mixer/volume settings.
+• Added music lifecycle cleanup and replay/continuity handling.
+• Delayed the pulling player's local result message until the matching card is revealed.
+
+BUG FIXES
+• Added handling for duplicate/late local announcements.
+• Added cleanup when closing/disconnecting so pending local messages are not silently lost.
+
+G. STARBOUND CAPTURE CINEMATIC
+------------------------------
+CHANGES
+• Rebuilt the pull cinematic into a rarity-aware Starbound Capture sequence.
+• Added deep-space background, constellation traces, and astrolabe styling.
+• Added a curved falling-Wish/comet trajectory.
+• Portal bloom now uses the actual server-provided rarity.
+• Added a capture-ball finale before reward cards.
+
+Rarity-specific presentation:
+• Common: restrained silver resonance.
+• Rare: cyan/blue falling-star effects.
+• Epic: purple/magenta double-spiral energy.
+• Ultra: gold crown/rays/crystal-like effects.
+• Legendary: prismatic ribbons, layered halos, white core, prismatic crown, and longer timing.
+
+FINAL POLISH CHANGES
+• Reworked comet/trail placement to stop the trail crossing awkwardly over the Wish head.
+• Hardened the trajectory endpoint.
+• Improved impact/contact timing.
+• Added stronger impact transition.
+• Added delayed explosion timing.
+• Added Wish dissolve transition.
+• Added anime-style impact treatment.
+• Added final real-contact impact sprites/effects.
+• Improved the transition from impact into capture and reward cards.
+
+SAFETY
+• Cinematic code is presentation-only.
+• It does not roll rarity, select rewards, spend currency, mutate pity, or create Pokémon.
+
+H. SOURCE RECOVERY / BUILD SYSTEM
+---------------------------------
+CHANGES
+• Recovered and organized the old mod source into a compilable project.
+• Combined recovered source with newly authored systems.
+• Added pinned Minecraft/Fabric/Cobblemon build dependencies.
+• Full-source compilation no longer places a CobbleGacha binary or fake test stubs on the compile classpath.
+• Added targeted release packaging for historical classes where byte preservation was safer.
+• Added source distributions.
+• Added release validation reports.
+• Added asset credit files.
+• Added offline build support and automated checks.
+
+I. WISH BANK / WISHLIGHT / WISHPRISM
+-------------------------------------
+CHANGES
+• Added persistent per-player Wish Bank.
+• Right-click deposits one supported currency item.
+• Sneak + right-click deposits the held stack.
+• Wish spending checks stored Wishes and carried Wishes.
+• Spending uses the bank first, then inventory.
+• Wish menu balance refreshes after returning from the shop.
+• Added Wishlight and Wishprism.
+• Every pull grants 5 Wishlight.
+• Wishprism rewards:
+  - Rare: 5
+  - Epic: 10
+  - Ultra: 20
+  - Legendary: 60
+  - Common: 0
+• Reward payout is based on the final awarded tier.
+• Added atomic per-player wallet persistence.
+• Added bounded balance validation.
+• Added one-use shop action tickets.
+
+BUG FIXES
+• Pull-earned Wishlight/Wishprism now credit the persistent bank directly.
+• Fixed the Standard Banner path where players could complete pulls but not end up with usable shop currency.
+• If bank persistence fails during pull reward crediting, currency falls back to item delivery instead of silently disappearing.
+• Corrupt wallet data is not silently reset to zero.
+
+J. WISH EXCHANGE
+----------------
+CHANGES
+• Added separate Wishlight and Wishprism exchange tabs.
+• Added server-configurable item offers.
+• Added server-configurable Pokémon offers.
+• Offers support:
+  - ID
+  - display name
+  - quantity
+  - level
+  - currency
+  - price
+• Added a maximum of 64 custom offers.
+• Added operator-only Shop Editor access from the banner editor.
+• Removed player-facing shop editing.
+• Reused the searchable banner item/Pokémon catalogue for reward selection.
+• Added offer previews.
+• Added customer detail screens.
+• Added currency icons and balances.
+• Improved reward-type/payment/appearance/stat labels.
+
+SERVER SAFETY
+• Purchases are validated server-side.
+• Editor actions require operator permission.
+• Inventory rewards are delivered server-side.
+• Pokémon are delivered to Cobblemon storage.
+• If Pokémon storage reports full, the purchase price is refunded.
+
+K. SHOP POKÉMON EDITOR
+----------------------
+CHANGES
+• Added Pokémon form control.
+• Added nature control.
+• Added ability control.
+• Added held-item control.
+• Added gender control.
+• Added shiny control.
+• Added all six IV controls.
+• Nature/ability/held-item selection uses searchable menus instead of requiring raw IDs.
+• Added EXACT and RANDOM stat modes.
+
+EXACT MODE
+• Resolves unspecified defaults at save time.
+• Persists the resolved Pokémon setup.
+• Unspecified IVs become editable fixed values.
+
+RANDOM MODE
+• Rolls unspecified values at purchase time.
+• Fixed overrides remain fixed.
+• Species, form, level, and shiny setting are respected.
+
+PURCHASE CARD CHANGES
+• Successful Pokémon purchases show:
+  - battle stats
+  - IVs
+  - EVs
+  - nature
+  - ability
+  - gender
+  - held item
+  - moves
+• Random offers receive a short flip/sparkle result reveal.
+
+L. POTENTIAL PRISM
+------------------
+CHANGES
+• Added Potential Prism.
+• Player selects an owned party Pokémon.
+• Server randomly chooses one IV below 31.
+• Selected IV becomes 31.
+• Other IVs remain unchanged.
+• Added party selection screen.
+• Added default shop availability.
+
+BUG FIX
+• Potential Prism is not consumed if all six IVs are already 31.
+
+M. SHOP CURRENCY / PRISM ART
+----------------------------
+CHANGES
+• Added distinct artwork for Wishlight, Wishprism, and Potential Prism.
+• Wishlight uses a blue/violet star + silver styling.
+• Wishprism adds a gold halo.
+• Potential Prism uses a cyan capsule/stat-crystal design.
+
+BUG FIX
+• Removed automatic extrusion of translucent glow pixels that caused long visual side-ribbons when items were held.
+• Replaced it with explicit two-sided artwork geometry.
+
+N. REGIONAL POKÉMON SAVE FIX
+----------------------------
+BUG FIX
+• Fixed shiny Alolan Ninetales and similar regional forms resolving as Normal form and failing save validation in the tested server environment.
+
+CHANGES
+• Apply selected form forced aspects.
+• Update Pokémon aspects/form after creation.
+• Reapply explicit ability.
+• Initialize moves for the selected form.
+• Added equivalent regional naming normalization, including Alola / Alolan.
+• Kept form validation.
+
+O. WISH EXCHANGE VISUAL OVERHAUL
+--------------------------------
+CHANGES
+• Added dark celestial / Poké Mart-inspired background.
+• Added restrained animated pixel stars.
+• Added faint Poké Ball seal.
+• Added gold outer-corner detail.
+• Added separated header.
+• Added active exchange underline.
+• Added currency badges.
+• Added layered offer borders.
+• Added hover emphasis.
+• Added moving edge highlights.
+• Added a proper empty-state emblem/message.
+• Added currency earning information panels.
+
+P. PITY INTEGRITY FIX
+---------------------
+BUG FIX: INDEPENDENT HARD PITY
+Before:
+• Epic, Ultra, and Legendary pity counters were not fully independent.
+• Higher-rarity results could reset lower-rarity pity progress.
+• If several pity thresholds were due together, lower pity could effectively be erased.
+
+Now:
+• Epic resets only Epic pity.
+• Ultra resets only Ultra pity.
+• Legendary resets only Legendary pity.
+• If several hard-pity thresholds are due at once, the highest rarity is awarded first.
+• Other due counters remain due for subsequent pulls.
+
+Example with Epic/Ultra/Legendary all set to 10 and random high-rarity rates disabled:
+• Pull 10: Legendary.
+• Pull 11: Ultra.
+• Pull 12: Epic.
+
+BUG FIX: 50/50 GUARANTEE
+Before:
+• A stateful pool selector could be called once to check whether a pool was empty and then again to choose the actual reward.
+• The first invisible selection could consume a guaranteed featured result before any Pokémon was actually awarded.
+
+Now:
+• Each stateful reward pool is selected once.
+• That result is reused for validation and actual reward selection.
+• A guaranteed featured Legendary can no longer be consumed by a hidden pre-check.
+
+Q. BUILT-IN WISH EXCHANGE DEFAULTS
+----------------------------------
+WISHLIGHT
+• Gacha Wish: 20 Wishlight, 20/week.
+• Potential Prism: 200 Wishlight, 2/week.
+• Rare Candy: 70 Wishlight, 5/week.
+• L EXP Candy: 20 Wishlight, 5/week.
+• XL EXP Candy: 45 Wishlight, 5/week.
+• XXL EXP Candy: 70 Wishlight, 5/week.
+  - Implemented as 2x XL EXP Candy because Cobblemon has no native XXL candy item.
+
+WISHPRISM
+• Potential Prism: 150 Wishprism, 5/week.
+• Gacha Wish: 10 Wishprism, unlimited.
+
+WEEKLY SYSTEM
+• Added shared global weekly reset.
+• Default reset: Monday 00:00 UTC.
+• Purchase limits are tracked per player.
+• Shop cards show remaining weekly stock.
+• Header shows time remaining until the next weekly refresh.
+
+R. AUTOMATIC LIMITED-BANNER POKÉMON OFFERS
+------------------------------------------
+CHANGES
+• Live limited banners automatically generate Wishprism shop cards for their rate-up Pokémon.
+• Permanent banners are excluded.
+• Expired banners are excluded.
+• Offers are only purchasable while the source banner remains live.
+• Cards show:
+  - LIMITED status
+  - banner name
+  - remaining banner time
+• Duplicate species across active banners are de-duplicated.
+• Default Pokémon price: 350 Wishprism.
+
+S. AUTO SHOP MANAGEMENT
+-----------------------
+CHANGES
+Added operator controls for:
+• Automatic limited-banner Pokémon cards: enable/disable.
+• Automatic banner Pokémon IVs: Random / Max.
+• Max IV mode sets all six IVs to 31.
+• Force automatic banner Pokémon Shiny: enable/disable.
+• Set automatic banner Pokémon Wishprism price.
+• Select global weekly refresh day from Monday through Sunday.
+• Reset everybody's weekly purchase counts.
+
+RESET BEHAVIOR
+• Manual reset clears purchase limits without moving the timer.
+• Changing the weekly refresh day starts a fresh weekly cycle to avoid overlapping windows.
+• Settings persist in config/cobblegacha-auto-shop.json.
+
+T. WISH SHOP SHORTCUT / ITEM TOOLTIP / REWARD SUMMARY
+-----------------------------------------------------
+CHANGES
+• Moved the Wish Shop shortcut to the top-right of the gacha screen.
+• Enlarged the shortcut.
+• Added framed background and decorative effects.
+• Added tooltips for:
+  - Gacha Wish
+  - Wishlight
+  - Wishprism
+  - Potential Prism
+• Tooltips explain right-click deposit/use behavior.
+• Added a pull reward summary box with currency icons and earned amounts.
+
+BUG FIXES
+• Reward summary no longer appears before the cards are actually revealed.
+• It now appears only after all result cards have completely finished flipping.
+• Standard-banner pull currency is now credited correctly.
+
+U. FINAL SHOP UI POLISH
+-----------------------
+BUG FIXES / ALIGNMENT
+• Fixed incorrectly rotated gold corner brackets.
+• Moved Wish/bank header content for better spacing.
+• Moved weekly refresh timer to avoid divider collisions.
+• Raised card names so they no longer intersect card divider lines.
+• Fixed text collisions in Auto Shop Management.
+• Corrected button positions that overlapped borders.
+• Moved weekly refresh heading to improve spacing.
+• Moved Save Settings / Back buttons lower and left.
+• Adjusted page number and navigation.
+• Final correction:
+  - gold bottom corner brackets moved lower
+  - actual clickable < / > buttons moved higher
+
+V. LICENSING + 2.0 RELEASE IDENTITY
+-----------------------------------
+CHANGES
+• Changed CobbleGacha Expanded's main license for new releases to Mozilla Public License 2.0.
+• Retained the original upstream MIT license and attribution for MIT-derived material.
+• Added:
+  - LICENSE
+  - upstream MIT license file
+  - NOTICE files
+  - third-party license information
+• No gameplay code was changed for the licensing transition.
+• Renamed the public release series from the internal 3.7.x development numbering to:
+  - CobbleGacha Expanded 2.0
+  - Version 2.0.0
+• Kept the internal mod ID as cobbleserverutils for compatibility with existing saves/configuration/networking.
+
+W. RETAINED / SUPERSEDED DEVELOPMENT NOTES
+------------------------------------------
+• No commercial Pokémon soundtrack is bundled as an unrestricted asset.
+• Earlier awkward orbit lines were replaced.
+• Earlier static stars on the Wish shell were removed.
+• Earlier coarse silhouettes were replaced.
+• Earlier plain Pokémon card backgrounds were replaced.
+• Glow-edge item extrusion was removed.
+• Client-side gameplay-Pokémon creation for previews was replaced by safer species/aspect previews.
+• Live in-game behavior should still be tested on the target server/modpack; automated build/bytecode checks are not the same thing as full gameplay testing.
