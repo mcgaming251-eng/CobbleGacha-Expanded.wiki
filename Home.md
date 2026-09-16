@@ -1,8 +1,8 @@
-# CobbleGacha Expanded 2.0 Wiki
+﻿# CobbleGacha Expanded 2.0 Wiki
 
 **Current documented build: 2.0.5 for Minecraft 1.21.1**
 
-CobbleGacha Expanded is a heavily expanded Cobblemon gacha system with configurable banners, pity, animated pulls, reward cards, a persistent Wish Bank, Wishlight/Wishprism currencies, a Wish Exchange, automatic live-banner Pokémon offers, daily reward configuration, Pokémon shop editing, and server-side safety checks.
+CobbleGacha Expanded is a heavily expanded Cobblemon gacha system with configurable banners, pity, animated pulls, reward cards, a persistent Wish Bank, Wishlight/Wishprism currencies, a Wish Exchange, automatic live-banner PokÃ©mon offers, daily reward configuration, PokÃ©mon shop editing, and server-side safety checks.
 
 ![Main gacha and banner screen](media/gifs/02_main_gacha_banner_screen.gif)
 
@@ -17,35 +17,35 @@ CobbleGacha Expanded is a heavily expanded Cobblemon gacha system with configura
 - **Wish Bank** for persistent Wishes and shop currencies.
 - **Wishlight / Wishprism** earned from pulls.
 - **Wish Exchange** with built-in and custom offers.
-- **Automatic live-banner Pokémon shop cards.**
+- **Automatic live-banner PokÃ©mon shop cards.**
 - **Potential Prism** IV-upgrade item.
 - **Daily Reward Settings** with enable/disable, item amounts, and rarity weights.
 - **Banner Editor** with artwork, schedules, pools, rate-ups, pity, item amounts, and more.
-- **Shop Editor** for items and highly configurable Pokémon offers.
+- **Shop Editor** for items and highly configurable PokÃ©mon offers.
 - **Auto Shop Management** for automatic banner-card rules and weekly resets.
 - **Cobblemon 1.8 compatibility** and regional-form handling.
 
 ## Wiki navigation
 
-- [Quick Start](Quick-Start.md)
-- [Gacha System and Banners](Gacha-System-and-Banners.md)
-- [Pull Cinematic and Reward Cards](Pull-Cinematic-and-Reward-Cards.md)
-- [Pity and Featured Guarantee](Pity-and-Guarantee.md)
-- [Wish Bank and Currencies](Wish-Bank-and-Currencies.md)
-- [Wish Exchange](Wish-Exchange.md)
-- [Potential Prism](Potential-Prism.md)
-- [Daily Rewards](Daily-Rewards.md)
-- [Banner Editor](Banner-Editor.md)
-- [Banner Reward Pools](Banner-Reward-Pools.md)
-- [Shop Editor](Shop-Editor.md)
-- [Pokémon Shop Offer Settings](Pokemon-Shop-Offer-Settings.md)
-- [Auto Shop Management](Auto-Shop-Management.md)
-- [Admin / Server Guide](Admin-Server-Guide.md)
-- [Config and Data Files](Config-and-Data-Files.md)
-- [Compatibility and Updating](Compatibility-and-Updating.md)
-- [Feature GIF Gallery](Feature-GIF-Gallery.md)
-- [FAQ](FAQ.md)
-- [Licensing](Licensing.md)
+- [Quick Start](Quick-Start)
+- [Gacha System and Banners](Gacha-System-and-Banners)
+- [Pull Cinematic and Reward Cards](Pull-Cinematic-and-Reward-Cards)
+- [Pity and Featured Guarantee](Pity-and-Guarantee)
+- [Wish Bank and Currencies](Wish-Bank-and-Currencies)
+- [Wish Exchange](Wish-Exchange)
+- [Potential Prism](Potential-Prism)
+- [Daily Rewards](Daily-Rewards)
+- [Banner Editor](Banner-Editor)
+- [Banner Reward Pools](Banner-Reward-Pools)
+- [Shop Editor](Shop-Editor)
+- [PokÃ©mon Shop Offer Settings](Pokemon-Shop-Offer-Settings)
+- [Auto Shop Management](Auto-Shop-Management)
+- [Admin / Server Guide](Admin-Server-Guide)
+- [Config and Data Files](Config-and-Data-Files)
+- [Compatibility and Updating](Compatibility-and-Updating)
+- [Feature GIF Gallery](Feature-GIF-Gallery)
+- [FAQ](FAQ)
+- [Licensing](Licensing)
 
 ## Showcase
 
@@ -60,3 +60,4 @@ CobbleGacha Expanded is a heavily expanded Cobblemon gacha system with configura
 
 ### Banner Editor
 ![Banner Editor](media/gifs/14_banner_editor_overview.gif)
+

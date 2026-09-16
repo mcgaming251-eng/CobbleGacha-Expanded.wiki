@@ -1,4 +1,4 @@
-# FAQ
+﻿# FAQ
 
 ## Can players pull using banked Wishes?
 Yes. Stored Wishes can be used together with carried Wishes.
@@ -6,13 +6,13 @@ Yes. Stored Wishes can be used together with carried Wishes.
 ## How do players earn Wishlight and Wishprism?
 Every pull grants Wishlight. Rare and higher pulls also grant Wishprism based on final rarity.
 
-## Can the shop automatically show Limited-banner Pokémon?
+## Can the shop automatically show Limited-banner PokÃ©mon?
 Yes. Auto Shop Management controls this behavior.
 
-## Can I force automatic shop Pokémon to be Shiny?
+## Can I force automatic shop PokÃ©mon to be Shiny?
 Yes.
 
-## Can I make automatic shop Pokémon perfect IV?
+## Can I make automatic shop PokÃ©mon perfect IV?
 Yes. Set automatic-banner IV mode to Max.
 
 ## Can I change the weekly reset day?
@@ -28,7 +28,7 @@ Yes. Daily Reward Settings supports item entries, minimum/maximum amounts, and r
 Yes.
 
 ## Can banner item rewards give more than one item?
-Yes. The Banner Editor exposes MIN/MAX item amounts from 1–64.
+Yes. The Banner Editor exposes MIN/MAX item amounts from 1â€“64.
 
 ## Can each individual banner reward have its own arbitrary percentage?
 Not currently. The system supports rarity rates and featured/rate-up behavior, but not a separate free-form percentage/weight field for every individual banner-pool entry.
@@ -39,8 +39,9 @@ Not currently.
 ## Does the Starbound Capture animation change pull odds?
 No. It is presentation only.
 
-## What happens if Pokémon storage is full during a shop purchase?
+## What happens if PokÃ©mon storage is full during a shop purchase?
 The purchase is refunded.
 
 ## Is the entire UI fully translatable?
 The original/main Gacha UI has language keys, but some newer editor/shop/admin interfaces still contain hardcoded English text.
+

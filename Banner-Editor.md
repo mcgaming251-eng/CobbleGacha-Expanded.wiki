@@ -1,4 +1,4 @@
-# Banner Editor
+﻿# Banner Editor
 
 The Banner Editor is the main operator interface for creating and maintaining banners.
 
@@ -13,7 +13,7 @@ Depending on the selected banner/configuration, the editor exposes controls for:
 - permanent / limited behavior
 - start/end scheduling
 - reward pools
-- Pokémon rate-ups
+- PokÃ©mon rate-ups
 - item pools
 - item amount ranges
 - pity settings
@@ -33,3 +33,4 @@ Depending on the selected banner/configuration, the editor exposes controls for:
 Banner item rewards can be configured directly in the GUI with a minimum and maximum quantity.
 
 ![Banner item amount selector](media/gifs/15_banner_item_amount_selector.gif)
+

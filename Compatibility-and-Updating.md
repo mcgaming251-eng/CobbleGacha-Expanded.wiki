@@ -1,4 +1,4 @@
-# Compatibility and Updating
+﻿# Compatibility and Updating
 
 ## Target environment
 
@@ -18,6 +18,7 @@ The internal mod ID remains `cobbleserverutils` for compatibility with existing 
 
 Regional/form delivery received additional handling so selected forms, forced aspects, abilities, and moves are applied more reliably.
 
-## Pokémon previews
+## PokÃ©mon previews
 
 Preview rendering was reworked for Cobblemon 1.8 compatibility and safer client rendering.
+

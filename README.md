@@ -1,4 +1,4 @@
-# CobbleGacha Expanded 2.0 Wiki Bundle
+﻿# CobbleGacha Expanded 2.0 Wiki Bundle
 
 This is a ready-to-upload Markdown wiki source bundle for CobbleGacha Expanded 2.0.x.
 
@@ -16,3 +16,4 @@ Clone/open your repository's Wiki repository, copy these files into it, then com
 ## GitHub Pages / normal repo docs
 
 You can also place the whole folder in a normal repository and link to `Home.md` or rename it to `README.md`/`index.md` depending on the site generator.
+

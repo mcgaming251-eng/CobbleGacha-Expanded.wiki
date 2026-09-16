@@ -1,4 +1,4 @@
-# Quick Start
+﻿# Quick Start
 
 ## Players
 
@@ -8,7 +8,7 @@
 4. Choose **x1** or the configured multi-pull amount.
 5. Watch the Starbound Capture animation.
 6. Flip the reward cards.
-7. Receive the Pokémon/items plus any **Wishlight** and **Wishprism** earned.
+7. Receive the PokÃ©mon/items plus any **Wishlight** and **Wishprism** earned.
 8. Spend those currencies in the **Wish Exchange**.
 
 ![Main gacha screen](media/gifs/02_main_gacha_banner_screen.gif)
@@ -28,3 +28,4 @@ Recommended first setup:
 - configure Daily Rewards
 - configure Wishlight/Wishprism shop offers
 - test x1 + multi-pull on a staging world
+

@@ -1,8 +1,8 @@
-# Pokémon Shop Offer Settings
+﻿# PokÃ©mon Shop Offer Settings
 
-Custom Pokémon shop offers have a dedicated advanced editor.
+Custom PokÃ©mon shop offers have a dedicated advanced editor.
 
-![Advanced Pokémon offer settings](media/gifs/19_pokemon_offer_advanced_settings.gif)
+![Advanced PokÃ©mon offer settings](media/gifs/19_pokemon_offer_advanced_settings.gif)
 
 Configurable fields include:
 
@@ -19,7 +19,7 @@ Configurable fields include:
 
 ## RANDOM mode
 
-Unspecified values roll when the Pokémon is purchased. Fixed overrides remain fixed.
+Unspecified values roll when the PokÃ©mon is purchased. Fixed overrides remain fixed.
 
 ## EXACT mode
 
@@ -27,4 +27,5 @@ Unspecified defaults are resolved when the offer is saved, producing a repeatabl
 
 ## Customer result card
 
-Successful Pokémon purchases can show detailed delivered-Pokémon data such as stats, IVs, EVs, nature, ability, gender, held item, and moves.
+Successful PokÃ©mon purchases can show detailed delivered-PokÃ©mon data such as stats, IVs, EVs, nature, ability, gender, held item, and moves.
+

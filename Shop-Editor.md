@@ -1,4 +1,4 @@
-# Wish Exchange / Shop Editor
+﻿# Wish Exchange / Shop Editor
 
 Operators can create custom Wishlight and Wishprism offers.
 
@@ -7,19 +7,20 @@ Operators can create custom Wishlight and Wishprism offers.
 ## Supported custom offers
 
 - item rewards
-- Pokémon rewards
+- PokÃ©mon rewards
 - Wishlight prices
 - Wishprism prices
 - custom quantities
-- Pokémon levels
-- Pokémon appearance/stat configuration
+- PokÃ©mon levels
+- PokÃ©mon appearance/stat configuration
 
 ## Server-side validation
 
-Purchases are checked by the server. Pokémon are delivered through Cobblemon storage, and a storage-full failure is refunded instead of silently consuming the player's currency.
+Purchases are checked by the server. PokÃ©mon are delivered through Cobblemon storage, and a storage-full failure is refunded instead of silently consuming the player's currency.
 
-## Pokémon offers
+## PokÃ©mon offers
 
-![Custom Pokémon shop offer](media/gifs/18_custom_pokemon_shop_offer.gif)
+![Custom PokÃ©mon shop offer](media/gifs/18_custom_pokemon_shop_offer.gif)
 
-See [Pokémon Shop Offer Settings](Pokemon-Shop-Offer-Settings.md) for the advanced controls.
+See [PokÃ©mon Shop Offer Settings](Pokemon-Shop-Offer-Settings) for the advanced controls.
+

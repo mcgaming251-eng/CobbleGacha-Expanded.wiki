@@ -1,10 +1,10 @@
-# Admin / Server Guide
+﻿# Admin / Server Guide
 
 ## Recommended setup order
 
 1. Configure your permanent/standard banner.
 2. Create Limited banners.
-3. Add Pokémon and item reward pools.
+3. Add PokÃ©mon and item reward pools.
 4. Set item amount ranges where needed.
 5. Configure rate-ups.
 6. Configure pity thresholds.
@@ -22,8 +22,8 @@
 - Limited-banner automatic shop cards
 - weekly purchase limits
 - Daily Reward enabled and disabled states
-- Pokémon storage-full refund path
-- regional/form-specific Pokémon delivery
+- PokÃ©mon storage-full refund path
+- regional/form-specific PokÃ©mon delivery
 
 ## Visual admin walkthroughs
 
@@ -32,3 +32,4 @@
 ![Auto shop management](media/gifs/17_auto_shop_management.gif)
 
 ![Daily reward settings](media/gifs/22_daily_reward_settings.gif)
+

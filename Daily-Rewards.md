@@ -1,4 +1,4 @@
-# Daily Rewards
+﻿# Daily Rewards
 
 Daily Rewards have a dedicated server-side configuration screen.
 
@@ -23,8 +23,8 @@ Each daily reward entry can define:
 
 ### Fixed vs random amount
 
-- MIN = MAX → fixed amount
-- MIN != MAX → random amount in the configured range
+- MIN = MAX â†’ fixed amount
+- MIN != MAX â†’ random amount in the configured range
 
 ### Rarity weight
 
@@ -32,8 +32,9 @@ Daily rewards use **relative weights** rather than forcing every percentage to a
 
 Example:
 
-- Poké Ball — Weight 100
-- Rare Candy — Weight 20
-- Master Ball — Weight 1
+- PokÃ© Ball â€” Weight 100
+- Rare Candy â€” Weight 20
+- Master Ball â€” Weight 1
 
 Lower weight means a rarer selection. The UI calculates and displays the resulting percentage from the current pool.
+

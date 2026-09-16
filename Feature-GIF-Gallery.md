@@ -1,4 +1,4 @@
-# Feature GIF Gallery
+﻿# Feature GIF Gallery
 
 This page contains the complete GIF set cut from the 2.0 showcase video.
 
@@ -10,13 +10,13 @@ This page contains the complete GIF set cut from the 2.0 showcase video.
 ### Main gacha / banner screen
 ![Main gacha](media/gifs/02_main_gacha_banner_screen.gif)
 
-### Starbound Capture — gold
+### Starbound Capture â€” gold
 ![Gold pull](media/gifs/03_starbound_capture_gold_pull.gif)
 
 ### Manual multi-card reveal
 ![Manual reveal](media/gifs/04_manual_multi_card_reveal.gif)
 
-### Starbound Capture — epic
+### Starbound Capture â€” epic
 ![Epic pull](media/gifs/05_starbound_capture_epic_pull.gif)
 
 ### Multi-pull card flips
@@ -34,7 +34,7 @@ This page contains the complete GIF set cut from the 2.0 showcase video.
 ### Upcoming banners
 ![Upcoming](media/gifs/10_upcoming_banners.gif)
 
-### Pokémon rates and details
+### PokÃ©mon rates and details
 ![Rates](media/gifs/11_pokemon_rates_and_details.gif)
 
 ### Potential Prism
@@ -57,10 +57,10 @@ This page contains the complete GIF set cut from the 2.0 showcase video.
 ### Auto Shop Management
 ![Auto shop](media/gifs/17_auto_shop_management.gif)
 
-### Custom Pokémon shop offer
-![Pokémon offer](media/gifs/18_custom_pokemon_shop_offer.gif)
+### Custom PokÃ©mon shop offer
+![PokÃ©mon offer](media/gifs/18_custom_pokemon_shop_offer.gif)
 
-### Advanced Pokémon offer settings
+### Advanced PokÃ©mon offer settings
 ![Advanced settings](media/gifs/19_pokemon_offer_advanced_settings.gif)
 
 ### Banner pool and artwork editor
@@ -77,3 +77,4 @@ This page contains the complete GIF set cut from the 2.0 showcase video.
 
 ### Banner item-pool amounts
 ![Banner amounts](media/gifs/24_banner_item_pool_amounts.gif)
+

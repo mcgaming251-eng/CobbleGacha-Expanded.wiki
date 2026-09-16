@@ -1,4 +1,4 @@
-# Gacha System and Banners
+﻿# Gacha System and Banners
 
 CobbleGacha Expanded uses a banner-based pull system. The banner decides which rewards can be selected and the server remains authoritative for the actual result.
 
@@ -6,7 +6,7 @@ CobbleGacha Expanded uses a banner-based pull system. The banner decides which r
 
 ## Banner types
 
-The editor supports permanent/standard-style banners and limited-time banners. Limited banners can contain featured rate-up Pokémon and can feed automatic Pokémon cards into the Wishprism shop while they are live.
+The editor supports permanent/standard-style banners and limited-time banners. Limited banners can contain featured rate-up PokÃ©mon and can feed automatic PokÃ©mon cards into the Wishprism shop while they are live.
 
 ## Pull modes
 
@@ -17,19 +17,19 @@ The client presentation does not re-roll or invent results. The pull result come
 
 ## Player information screens
 
-The Gacha UI includes information, history, upcoming-banner, and Pokémon/rate views.
+The Gacha UI includes information, history, upcoming-banner, and PokÃ©mon/rate views.
 
 ![Info and history tabs](media/gifs/09_gacha_info_and_history_tabs.gif)
 
 ![Upcoming banners](media/gifs/10_upcoming_banners.gif)
 
-![Pokémon rates and details](media/gifs/11_pokemon_rates_and_details.gif)
+![PokÃ©mon rates and details](media/gifs/11_pokemon_rates_and_details.gif)
 
 ## Reward types
 
 Banner reward pools can contain:
 
-- Pokémon
+- PokÃ©mon
 - Items
 
 Item rewards can have a fixed amount or a random minimum/maximum amount.
@@ -39,3 +39,4 @@ Item rewards can have a fixed amount or a random minimum/maximum amount.
 Server owners can choose banner artwork/visuals from the editor.
 
 ![Banner pool and artwork editor](media/gifs/20_banner_pool_and_artwork_editor.gif)
+
