@@ -8,6 +8,7 @@
 - [Wish Bank + Currencies](Wish-Bank-and-Currencies)
 - [Wish Exchange](Wish-Exchange)
 - [Potential Prism](Potential-Prism)
+- [Quest System](Quest-System)
 - [Daily Rewards](Daily-Rewards)
 - [Banner Editor](Banner-Editor)
 - [Banner Reward Pools](Banner-Reward-Pools)
@@ -20,4 +21,3 @@
 - [GIF Gallery](Feature-GIF-Gallery)
 - [FAQ](FAQ)
 - [Licensing](Licensing)
-- [Quest System](Quest-System)
