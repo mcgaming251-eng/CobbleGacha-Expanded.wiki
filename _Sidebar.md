@@ -20,3 +20,4 @@
 - [GIF Gallery](Feature-GIF-Gallery)
 - [FAQ](FAQ)
 - [Licensing](Licensing)
+- [Quest System](Quest-System)
