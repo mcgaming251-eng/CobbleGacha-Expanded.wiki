@@ -37,6 +37,7 @@ CobbleGacha Expanded is a heavily expanded Cobblemon gacha system with configura
 - [Daily Rewards](Daily-Rewards)
 - [Banner Editor](Banner-Editor)
 - [Banner Reward Pools](Banner-Reward-Pools)
+- [Quest System](Quest-System)
 - [Shop Editor](Shop-Editor)
 - [Pokémon Shop Offer Settings](Pokemon-Shop-Offer-Settings)
 - [Auto Shop Management](Auto-Shop-Management)
