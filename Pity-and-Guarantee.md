@@ -22,6 +22,15 @@ The featured/non-featured selection is made once and reused for validation and d
 
 ## Admin configuration
 
-![Pity settings](media/gifs/15_pity_settings.gif)
+![Global and Wish Type pity settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pity-settings.gif)
 
 Pity thresholds are configurable from the Banner Editor's pity settings. Keep production values backed up before experimenting.
+
+## Global or Wish Type sharing
+
+- **Global:** all banners share progress.
+- **Wish Type:** banners using the same wish share progress; the four wish types maintain separate counters.
+
+There is no Individual Banner sharing mode. Global thresholds provide defaults; each wish type can use its own override or inherit the global values. Changing sharing modes preserves both sets of progress and does not merge them. History has matching All Wishes / individual wish filters.
+
+The same menu contains the **regular wishes only** switch. This controls which wishes are available in the store and used for banner payment; it does not erase stored alternate wish balances.

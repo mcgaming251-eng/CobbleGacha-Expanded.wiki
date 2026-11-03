@@ -1,34 +1,32 @@
 # Config and Data Files
 
-## Custom Wish Exchange offers
+## One configuration folder
 
-`config/cobblegacha-shop.json`
+This mod's settings now live in **`config/cobblegacha/`** on client/server. Existing filenames are retained.
 
-Stores custom shop offers.
+| File | Purpose |
+|---|---|
+| `cobbleserverutils.json` | Main mod settings |
+| `cobbleserverutils-banners.properties` | Banners, pools and banner settings |
+| `cobbleserverutils-auto-rotation.properties` | Automatic banner rotation |
+| `cobblegacha-shop.json` / `cobblegacha-auto-shop.json` | Custom offers / automatic shop |
+| `cobblegacha-daily.json` | Daily login rewards |
+| `cobblegacha-quests.json` | Quest definitions, rewards and schedules |
+| `wish-pity28.json` | Pity sharing, thresholds and wish mode |
+| `cobblegacha-leaderboard.json` | Public rankings enabled state and revision |
+| `chest-loot55.json` | Extra chest-loot rules and preset marker |
+| `cobblegacha-potential-prism.json` | Potential Prism settings |
+| `cobblegacha-ui.properties` | Client UI preference |
 
-## Auto Shop Management
+Old flat mod config files migrate automatically with their bytes preserved. Existing consolidated files win conflicts; root copies move into `config/cobblegacha/legacy-conflicts/` with unique legacy suffixes. Review those if you need an older value. Other mods' config files stay where their owners expect them.
 
-`config/cobblegacha-auto-shop.json`
+## World data is separate
 
-Stores automatic-banner shop settings such as enabled state, IV mode, Shiny rule, price, and weekly refresh day.
+Balances, quest progress/claims, history, audit records and uploaded-image libraries remain world save data. They are not shared across worlds merely because global configuration is shared.
 
-## Daily Reward Settings
+- Bank data/audits/luck: active world's `data/cobblegacha-bank/`.
+- Uploaded image library/exports: [Banner Backgrounds](Banner-Backgrounds).
 
-`config/cobblegacha-daily.json`
+## Updating safely
 
-Stores Daily Reward enabled state and configured reward entries.
-
-## Player bank / wallet data
-
-Persistent per-player bank data stores Wishes, Wishlight, Wishprism, and weekly purchase tracking.
-
-## Backup advice
-
-Before major updates:
-
-1. stop the server
-2. back up the world
-3. back up `config/`
-4. back up the mod's player data folder
-5. replace the JAR
-6. start once and review the log
+Stop the server, back up the world and `config/cobblegacha/`, install matching client/server versions, keep one mod JAR, then restart and review logs. Do not edit live wallet files or replace customized banner settings wholesale with bundled defaults.

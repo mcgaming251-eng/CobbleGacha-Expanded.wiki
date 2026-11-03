@@ -1,8 +1,9 @@
 # Potential Prism
 
-Potential Prism upgrades one random non-perfect IV on a party Pokémon to **31**.
+![Potential Prism server configuration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/prism-settings.gif)
 
-![Potential Prism menu](media/gifs/12_potential_prism_use.gif)
+
+By default, Potential Prism upgrades one random non-perfect IV on a party Pokémon to **31**. Operators can change the target IV, stats upgraded per use, prism cost, stat-selection rule and per-player use limits from **Editor → Prism**. Built-in shop prices and stock are configurable independently.
 
 ## Behavior
 

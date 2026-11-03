@@ -1,37 +1,32 @@
 # Pull Cinematic and Reward Cards
 
-## Starbound Capture
+Choose an animation **per banner** in **Edit/Create Banner → Animation / Preview**. Preview is free and changes only the local draft until you apply it and save the banner.
 
-Pulls use a cosmic rarity-aware animation rather than immediately showing the result.
+## Cosmic Capture
 
-![Gold pull sequence](media/gifs/03_starbound_capture_gold_pull.gif)
+The original cosmic wish descends through a star field and capture effects. Modern results have a separate full-screen background and rarity-colored card grid, without the old menu tabs underneath.
 
-![Epic/purple pull sequence](media/gifs/05_starbound_capture_epic_pull.gif)
+![Cosmic Capture cinematic](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/cosmic-pull.gif)
 
-![Another rarity pull sequence](media/gifs/07_second_rarity_pull_sequence.gif)
+![Cosmic reward cards revealed](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/cosmic-results.gif)
 
-The animation is **presentation-only**. It does not decide the reward, spend extra currency, or mutate pity.
+## Pack Opening
 
-## Reward cards
+Single pulls and **five-pulls** use an animated wrapper. Pressure builds, the top seal detaches, then cards burst out and settle into a stack. Reveal the top card, then move it aside for the next.
 
-Results arrive as cards that can be revealed rather than as an instant list.
+| Highest reward in the pull | Pack treatment |
+|---|---|
+| Common / Rare | Blue |
+| Epic | Violet |
+| Ultra | Gold |
+| Legendary | Crimson |
 
-![Manual card reveal](media/gifs/04_manual_multi_card_reveal.gif)
+The pack treatment follows the **highest reward rarity**, not the wish type. The four sequences have different movement/effects. Individual cards use their own reward rarity and card artwork, separately from wrapper textures.
 
-![Multi-pull card flips](media/gifs/06_multi_pull_card_flips.gif)
+![Pack Opening animation preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pack-preview.gif)
 
-Cards support:
+![Sequential stacked reward cards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pack-stack.gif)
 
-- manual flip/reveal
-- multi-result layouts
-- Pokémon and item rewards
-- animated Pokémon previews
-- rarity-specific presentation
-- holographic / full-art Pokémon styling
-- reveal effects and controlled screen shake
+The mod includes an original upbeat music loop and reveal effects; Minecraft's Master/Music settings apply. The overview video uses that original music as an edited soundtrack; wiki GIFs are silent.
 
-## Pull reward summary
-
-After **all cards finish flipping**, the UI shows the Wishlight and Wishprism earned from that pull.
-
-![Pull reward summary](media/gifs/08_pull_rewards_summary.gif)
+Rewards, charges, pity and delivery remain server-authoritative. Skip/reveal controls change presentation only.

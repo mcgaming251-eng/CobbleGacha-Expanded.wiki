@@ -1,8 +1,9 @@
 # Daily Rewards
 
-Daily Rewards have a dedicated server-side configuration screen.
+![Current daily reward configuration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/daily-rewards.gif)
 
-![Daily reward settings](media/gifs/16_daily_reward_settings.gif)
+
+Daily Rewards have a dedicated server-side configuration screen.
 
 ## Enable / disable
 

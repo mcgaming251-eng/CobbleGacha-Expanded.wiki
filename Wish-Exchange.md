@@ -1,8 +1,10 @@
 # Wish Exchange
 
-The Wish Exchange is the player shop for **Wishlight** and **Wishprism**.
+The Wish Exchange includes **Wishlight Exchange**, **Wishprism Exchange** and the **Wishstone Converter**.
 
-![Wish Exchange overview](media/gifs/11_wish_exchange_overview.gif)
+All four enabled wish types have matching prices: **20 Wishlight** (20 of each per week), **10 Wishprism** (unlimited), or **160 Wishstone** per wish. Operators can change shop offers and limits. Regular-only mode hides the three alternate wish types.
+
+![Current Wish Exchange](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/exchange.gif)
 
 ## Wishlight defaults
 
@@ -41,3 +43,9 @@ These automatic cards:
 ## Weekly stock
 
 The player shop tracks weekly purchase counts per player and displays remaining stock on capped offers.
+
+## Wishstone Converter
+
+![Select a wish type and quantity](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/converter.gif)
+
+Choose the wish type, choose a quantity, and review the total cost before converting. The selected wish name is the type selector. Conversion is one-way; it is not a refund or exchange between wish types.

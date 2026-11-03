@@ -1,40 +1,15 @@
 # Wish Bank and Currencies
 
-## Wish Bank
+There are four pull currencies: **Gacha Wish**, **Solar Wish**, **Lunar Wish** and **Verdant Wish**. The banner determines which one is spent. Existing Gacha Wishes remain the regular type.
 
-The Wish Bank stores supported gacha currency persistently per player.
+The three other banks are **Wishstone**, **Wishlight** and **Wishprism**. Wishstone is an account currency earned from quests; convert **160 Wishstone into one wish** of your chosen enabled type.
 
-Supported deposit behavior:
+![Wishstone converter with wish selection](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/converter.gif)
 
-- **Right-click**: deposit one supported item.
-- **Sneak + right-click**: deposit the held stack.
+Right-click physical wish, Wishlight or Wishprism items to deposit them. The player interface displays the selected wish balance; the bank is persistent across reconnects. Physical inventory items and stored bank funds are separate; [rankings](Rankings-and-Admin-Banks) compare stored funds only.
 
-Supported banked items include:
+Wishlight and Wishprism are also awarded by pulls according to configured rules. Spend them in the [Wish Exchange](Wish-Exchange).
 
-- Gacha Wish
-- Wishlight
-- Wishprism
+Operators can enable **regular wishes only** in [Pity Settings](Pity-and-Guarantee). This hides alternate wish offers and makes banners use regular wishes without deleting existing alternate balances or saved banner choices.
 
-When pulling, stored Wishes and carried Wishes can work together. The bank is checked before inventory Wishes.
-
-## Wishlight
-
-Every pull grants **5 Wishlight**.
-
-## Wishprism
-
-Wishprism is granted based on the final awarded rarity:
-
-- Common: 0
-- Rare: 5
-- Epic: 10
-- Ultra: 20
-- Legendary: 60
-
-The post-card summary makes the earned currencies visible after the reveal finishes.
-
-![Pull currency summary](media/gifs/08_pull_rewards_summary.gif)
-
-## Standard-banner payout fix
-
-Pull-earned Wishlight/Wishprism are credited into the persistent bank. If saving that bank reward fails, the implementation falls back to item delivery rather than silently losing the reward.
+For offline player lookup and audited Set / Add / Remove / Zero controls, see [Rankings and Admin Banks](Rankings-and-Admin-Banks).

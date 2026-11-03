@@ -4,6 +4,8 @@ CobbleGacha Expanded includes a built-in quest system with **Daily**, **Weekly**
 
 This page documents how the quest system works, how rewards and rotations behave, and how server administrators can configure and reset quests.
 
+![Daily, Weekly and Monthly quest board](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quests.gif)
+
 ## Quest Categories
 
 ### Daily
@@ -251,3 +253,23 @@ This allows add-on forms such as Starlight Fusion Pokémon to be selected and pr
 - Quest rewards cannot be claimed twice for the same completed quest state.
 - Large quest libraries and Pokémon catalogues are transmitted using chunked networking to avoid Minecraft's single-string packet size limit.
 - Client and server should run the same CobbleGacha Expanded version.
+
+## Current editor and typed wish rewards
+
+![Quest workshop and typed wish rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quest-editor.gif)
+
+Use the Objective, Filters, Rewards and Quest Schedule tabs. Objective selection is grouped into categories with icons. Known filter choices use selectors; custom values include explanatory help. All filters on one quest must match.
+
+On Rewards, set Wishstone, Wishes, Wishlight and Wishprism amounts; zero disables that reward. The button beside Wishes chooses **Gacha / Solar / Lunar / Verdant Wish**. Add Pokémon / Item Reward opens a separate delivery editor. Currency rewards go to the corresponding bank.
+
+The default recurring setup selects **four daily**, **ten weekly** and **ten monthly** quests. Daily / Weekly / Monthly / Event have different colour themes. Server settings and existing customized pools can differ from these defaults.
+
+### Reward budget and reset tools
+
+![Monthly reward budget preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quest-budget.gif)
+
+Rewards / Reset opens the **30–240 wishes per reference month** slider. It previews payouts across 30 daily rotations, four weekly rotations and one monthly set, using enabled recurring quests and rotation counts. Apply updates the draft; Save All publishes it. This replaces direct wishes and Wishstone on those recurring quests. Item, Pokémon, Wishlight, Wishprism and Event rewards remain additional to the budget. Reapply after changing the recurring pool if you want a fresh balance.
+
+**Reset reward claims** keeps progress but lets completed quests be claimed again. **Reset all quests + claims** clears progress and claim eligibility for everyone, including offline players and Event quests. Both require a second click; already delivered rewards are never removed. These actions are immediate, unlike draft settings.
+
+Global Schedule controls the overall reset/rotation setup. An individual quest's Quest Schedule controls its own window. Configure them separately rather than treating the global schedule as that quest's enable switch.

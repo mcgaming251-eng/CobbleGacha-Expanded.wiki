@@ -1,8 +1,9 @@
 # Pokémon Shop Offer Settings
 
-Custom Pokémon shop offers have a dedicated advanced editor.
+![Advanced Pokemon delivery controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pokemon-settings.gif)
 
-![Advanced Pokémon offer settings](media/gifs/20_pokemon_offer_advanced_settings.gif)
+
+Custom Pokémon shop offers have a dedicated advanced editor.
 
 Configurable fields include:
 

@@ -1,82 +1,165 @@
-# Feature GIF Gallery
+# Alpha59 Video and GIF Gallery
 
-Every GIF on this page was re-cut from the 2026-09-17 showcase video and manually checked against its label before packaging.
+Recorded in Minecraft on **4 November 2026**. This is the current player/admin interface. Test-world balances, pity thresholds and schedules are demonstration values.
 
-## Player / gacha
+[**Watch/download the chaptered overview video**](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/overview.mp4)
 
-### Animated Gacha Wish
-![Animated Gacha Wish](media/gifs/01_gacha_wish_item_visual.gif)
+![Video preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/poster.jpg)
 
-### Main gacha / banner screen
-![Main gacha](media/gifs/02_main_gacha_banner_screen.gif)
+The video uses an edited soundtrack from the mod's original upbeat pack music. It is not a recording of live game audio. GIFs are silent. The OS cursor and computer-control overlay are excluded.
 
-### Starbound Capture — gold sequence
-![Gold pull](media/gifs/03_starbound_capture_gold_pull.gif)
+## Video chapters
 
-### Manual reward-card reveal
-![Manual reveal](media/gifs/04_manual_multi_card_reveal.gif)
+| Start | Section |
+|---|---|
+| 00:00 | The new Wish Collection UI |
+| 00:07 | Banner details and pity progress |
+| 00:16 | Wish-filtered pull history |
+| 00:28 | Pokemon and item reward galleries |
+| 00:42 | Upcoming banners and featured Pokemon |
+| 00:51 | Cosmic Capture - ten-wish animation |
+| 01:00 | Rarity cards and revealed rewards |
+| 01:08 | Four pack colours - highest reward rarity |
+| 01:30 | Pack Opening - five stacked cards |
+| 01:57 | Wishlight and Wishprism Exchange |
+| 02:06 | Wishstone Converter - 160 for one wish |
+| 02:18 | Daily, Weekly and Monthly quests |
+| 02:32 | Quest Workshop - objectives and typed rewards |
+| 02:44 | Quest rewards - monthly budget and resets |
+| 02:53 | Banner editor and grouped admin tools |
+| 03:02 | Banner builder - pools, wishes and animation |
+| 03:11 | Background library - modern and legacy framing |
+| 03:26 | Global or Wish Type pity and regular-only mode |
+| 03:35 | Wish rankings and observed luck statistics |
+| 03:44 | Admin bank lookup, audited edits and rankings switch |
+| 03:56 | Chest Loot - editable rules and default presets |
+| 04:08 | Chest simulator and modded table detection |
+| 04:23 | Shop editor - item and Pokemon offers |
+| 04:35 | Advanced Pokemon offer settings |
+| 04:43 | Automatic shop management |
+| 04:51 | Daily login reward settings |
+| 04:59 | Potential Prism configuration |
+| 05:07 | Automatic banner scheduler |
+| 05:15 | Saved legacy and new UI preference |
 
-### Starbound Capture — purple / Epic sequence
-![Epic pull](media/gifs/05_starbound_capture_epic_pull.gif)
+## Animated guides
 
-### Multi-pull card flips
-![Card flips](media/gifs/06_multi_pull_card_flips.gif)
+### The new Wish Collection UI
 
-### Another rarity pull sequence
-![Rarity pull](media/gifs/07_second_rarity_pull_sequence.gif)
+![The new Wish Collection UI](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/modern-menu.gif)
 
-### Pull currency summary
-![Pull summary](media/gifs/08_pull_rewards_summary.gif)
+### Banner details and pity progress
 
-### Info and History tabs
-![Info/history](media/gifs/09_info_and_history_tabs.gif)
+![Banner details and pity progress](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/details.gif)
 
-### Upcoming banners
-![Upcoming banners](media/gifs/10_upcoming_banners.gif)
+### Wish-filtered pull history
 
-### Wish Exchange
-![Wish Exchange](media/gifs/11_wish_exchange_overview.gif)
+![Wish-filtered pull history](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/history.gif)
 
-### Potential Prism party selection
-![Potential Prism](media/gifs/12_potential_prism_use.gif)
+### Pokemon and item reward galleries
 
-## Admin / configuration
+![Pokemon and item reward galleries](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/reward-pools.gif)
 
-### Banner Editor overview
-![Banner Editor](media/gifs/13_banner_editor_overview.gif)
+### Upcoming banners and featured Pokemon
 
-### Auto Scheduler settings
-![Auto Scheduler](media/gifs/14_auto_scheduler_settings.gif)
+![Upcoming banners and featured Pokemon](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/upcoming.gif)
 
-### Pity settings
-![Pity settings](media/gifs/15_pity_settings.gif)
+### Cosmic Capture - ten-wish animation
 
-### Daily Reward settings
-![Daily Rewards](media/gifs/16_daily_reward_settings.gif)
+![Cosmic Capture - ten-wish animation](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/cosmic-pull.gif)
 
-### Wish Exchange Editor
-![Wish Exchange Editor](media/gifs/17_wish_exchange_editor.gif)
+### Rarity cards and revealed rewards
 
-### Auto Shop Management
-![Auto Shop Management](media/gifs/18_auto_shop_management.gif)
+![Rarity cards and revealed rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/cosmic-results.gif)
 
-### Custom shop offer
-![Custom shop offer](media/gifs/19_custom_shop_offer.gif)
+### Four pack colours - highest reward rarity
 
-### Advanced Pokémon shop-offer settings
-![Advanced Pokémon offer settings](media/gifs/20_pokemon_offer_advanced_settings.gif)
+![Four pack colours - highest reward rarity](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pack-preview.gif)
 
-### Banner reward-pool editor
-![Banner pool](media/gifs/21_banner_reward_pool_editor.gif)
+### Pack Opening - five stacked cards
 
-### Banner artwork selector
-![Banner artwork](media/gifs/22_banner_artwork_selector.gif)
+![Pack Opening - five stacked cards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pack-stack.gif)
 
-### Banner IV settings
-![Banner IV settings](media/gifs/23_banner_iv_settings.gif)
+### Wishlight and Wishprism Exchange
 
-### Banner Pokémon settings
-![Banner Pokémon settings](media/gifs/24_banner_pokemon_settings.gif)
+![Wishlight and Wishprism Exchange](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/exchange.gif)
 
-### Banner Pokémon catalogue/search
-![Banner Pokémon search](media/gifs/25_banner_pokemon_search.gif)
+### Wishstone Converter - 160 for one wish
+
+![Wishstone Converter - 160 for one wish](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/converter.gif)
+
+### Daily, Weekly and Monthly quests
+
+![Daily, Weekly and Monthly quests](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quests.gif)
+
+### Quest Workshop - objectives and typed rewards
+
+![Quest Workshop - objectives and typed rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quest-editor.gif)
+
+### Quest rewards - monthly budget and resets
+
+![Quest rewards - monthly budget and resets](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quest-budget.gif)
+
+### Banner editor and grouped admin tools
+
+![Banner editor and grouped admin tools](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-editor.gif)
+
+### Banner builder - pools, wishes and animation
+
+![Banner builder - pools, wishes and animation](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-builder.gif)
+
+### Background library - modern and legacy framing
+
+![Background library - modern and legacy framing](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/backgrounds.gif)
+
+### Global or Wish Type pity and regular-only mode
+
+![Global or Wish Type pity and regular-only mode](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pity-settings.gif)
+
+### Wish rankings and observed luck statistics
+
+![Wish rankings and observed luck statistics](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/rankings.gif)
+
+### Admin bank lookup, audited edits and rankings switch
+
+![Admin bank lookup, audited edits and rankings switch](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/admin-banks.gif)
+
+### Chest Loot - editable rules and default presets
+
+![Chest Loot - editable rules and default presets](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/chest-loot.gif)
+
+### Chest simulator and modded table detection
+
+![Chest simulator and modded table detection](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/chest-simulator.gif)
+
+### Shop editor - item and Pokemon offers
+
+![Shop editor - item and Pokemon offers](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/shop-editor.gif)
+
+### Advanced Pokemon offer settings
+
+![Advanced Pokemon offer settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pokemon-settings.gif)
+
+### Automatic shop management
+
+![Automatic shop management](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/auto-shop.gif)
+
+### Daily login reward settings
+
+![Daily login reward settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/daily-rewards.gif)
+
+### Potential Prism configuration
+
+![Potential Prism configuration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/prism-settings.gif)
+
+### Automatic banner scheduler
+
+![Automatic banner scheduler](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/scheduler.gif)
+
+### Saved legacy and new UI preference
+
+![Saved legacy and new UI preference](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/legacy-ui.gif)
+
+## Historical footage
+
+The [September showcase](Archive-September-Showcase) is retained separately and shows the previous interface.

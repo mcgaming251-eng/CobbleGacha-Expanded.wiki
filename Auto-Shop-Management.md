@@ -1,8 +1,9 @@
 # Auto Shop Management
 
-Auto Shop Management controls the shop behavior generated from live Limited banners.
+![Automatic shop and weekly stock controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/auto-shop.gif)
 
-![Auto Shop Management](media/gifs/18_auto_shop_management.gif)
+
+Auto Shop Management controls the shop behavior generated from live Limited banners.
 
 ## Settings
 

@@ -1,63 +1,40 @@
-# CobbleGacha Expanded 2.0 Wiki
+# CobbleGacha Expanded
 
-**Current documented build: 2.0.5 for Minecraft 1.21.1**
+**Documented version: 2.1.0-alpha.59 · Minecraft 1.21.1 · Cobblemon 1.8**
 
-CobbleGacha Expanded is a heavily expanded Cobblemon gacha system with configurable banners, pity, animated pulls, reward cards, a persistent Wish Bank, Wishlight/Wishprism currencies, a Wish Exchange, automatic live-banner Pokémon offers, daily reward configuration, Pokémon shop editing, and server-side safety checks.
+Build a collection through configurable Pokémon/item banners, earn rewards from quests and exploration, and manage the economy entirely in-game.
 
-![Main gacha and banner screen](media/gifs/02_main_gacha_banner_screen.gif)
+![Redesigned wish collection screen](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/modern-menu.gif)
 
-## Major systems
+## Watch the updated walkthrough
 
-- **Banner-based gacha** with Standard/Permanent and Limited banners.
-- **x1 and multi-pulls** with server-authoritative rewards.
-- **Independent Epic / Ultra / Legendary pity counters.**
-- **Limited-banner featured guarantee / 50-50 handling.**
-- **Starbound Capture** rarity-aware pull animation.
-- **Manual reward-card flips** and a post-reveal currency summary.
-- **Wish Bank** for persistent Wishes and shop currencies.
-- **Wishlight / Wishprism** earned from pulls.
-- **Wish Exchange** with built-in and custom offers.
-- **Automatic live-banner Pokémon shop cards.**
-- **Potential Prism** IV-upgrade item.
-- **Daily Reward Settings** with enable/disable, item amounts, and rarity weights.
-- **Banner Editor** with artwork, schedules, pools, rate-ups, pity, item amounts, and more.
-- **Shop Editor** for items and highly configurable Pokémon offers.
-- **Auto Shop Management** for automatic banner-card rules and weekly resets.
-- **Cobblemon 1.8 compatibility** and regional-form handling.
+[**Watch/download the chaptered Alpha59 overview video**](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/overview.mp4) · [Chapters and GIF gallery](Feature-GIF-Gallery)
 
-## Wiki navigation
+Recorded in Minecraft on **4 November 2026**. Current footage replaces the old September showcase on the main guides. Values in the test world's UI are examples, not recommended production rates or balances.
 
-- [Quick Start](Quick-Start)
-- [Gacha System and Banners](Gacha-System-and-Banners)
-- [Pull Cinematic and Reward Cards](Pull-Cinematic-and-Reward-Cards)
-- [Pity and Featured Guarantee](Pity-and-Guarantee)
-- [Wish Bank and Currencies](Wish-Bank-and-Currencies)
-- [Wish Exchange](Wish-Exchange)
-- [Potential Prism](Potential-Prism)
-- [Daily Rewards](Daily-Rewards)
-- [Banner Editor](Banner-Editor)
-- [Banner Reward Pools](Banner-Reward-Pools)
-- [Quest System](Quest-System)
-- [Shop Editor](Shop-Editor)
-- [Pokémon Shop Offer Settings](Pokemon-Shop-Offer-Settings)
-- [Auto Shop Management](Auto-Shop-Management)
-- [Admin / Server Guide](Admin-Server-Guide)
-- [Config and Data Files](Config-and-Data-Files)
-- [Compatibility and Updating](Compatibility-and-Updating)
-- [Feature GIF Gallery](Feature-GIF-Gallery)
-- [FAQ](FAQ)
-- [Licensing](Licensing)
+## Explore the systems
 
-## Showcase
+| Players | Operators |
+|---|---|
+| [Quick Start](Quick-Start) | [Banner Editor](Banner-Editor) |
+| [Gacha, banners and reward galleries](Gacha-System-and-Banners) | [Background library and custom uploads](Banner-Backgrounds) |
+| [Cosmic Capture and Pack Opening](Pull-Cinematic-and-Reward-Cards) | [Reward pools and existing-default repair](Banner-Reward-Pools) |
+| [Four wish types and currencies](Wish-Bank-and-Currencies) | [Pity sharing and wish mode](Pity-and-Guarantee) |
+| [Wish Exchange and Wishstone Converter](Wish-Exchange) | [Shop Editor](Shop-Editor) |
+| [Daily / Weekly / Monthly / Event quests](Quest-System) | [Chest Loot and Simulator](Chest-Loot-and-Simulator) |
+| [Rankings and luck statistics](Rankings-and-Admin-Banks) | [Player banks and public rankings switch](Rankings-and-Admin-Banks) |
+| [Potential Prism](Potential-Prism) | [Config and Data Files](Config-and-Data-Files) |
 
-### Animated Gacha Wish item
-![Gacha Wish item](media/gifs/01_gacha_wish_item_visual.gif)
+## What changed since the old showcase?
 
-### Starbound Capture
-![Starbound Capture](media/gifs/03_starbound_capture_gold_pull.gif)
+- Full-screen celestial player UI, new icons, animated controls and a saved **Old UI / New UI** preference.
+- Gacha, Solar, Lunar and Verdant Wishes, with banner-specific selection and a **160 Wishstone = 1 wish** converter.
+- Global or Wish Type pity sharing, per-wish threshold overrides and wish-filtered history.
+- Per-banner Cosmic Capture or Pack Opening; pack multi-pulls contain **five** rewards with sequential stacked cards.
+- Expanded quest editor, four duration themes, typed wish rewards, item/Pokémon rewards and a **30–240 wishes/reference-month** reward budget tool.
+- Public rankings, top-rank effects, observed luck stats and audited operator bank editing.
+- Chest-loot rules, modded table detection, editable presets and a read-only chest simulator.
+- Separate modern/legacy background framing, built-in variants and a persistent uploaded-image library.
+- Consolidated configuration in `config/cobblegacha/`.
 
-### Wish Exchange
-![Wish Exchange](media/gifs/11_wish_exchange_overview.gif)
-
-### Banner Editor
-![Banner Editor](media/gifs/13_banner_editor_overview.gif)
+For installation and upgrade notes, see [Compatibility and Updating](Compatibility-and-Updating). Install matching versions on client and server.

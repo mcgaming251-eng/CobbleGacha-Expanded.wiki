@@ -1,0 +1,765 @@
+{
+  "version": "2.1.0-alpha.59",
+  "recorded_local_date": "2026-11-04",
+  "capture": "Minecraft client area; OS cursor and control overlay excluded",
+  "soundtrack": "Edited original mod pack48/music.ogg, synthesized major-key 120 BPM; not live game audio",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 7,
+      "title": "The new Wish Collection UI",
+      "slug": "modern-menu"
+    },
+    {
+      "start": 7,
+      "end": 16,
+      "title": "Banner details and pity progress",
+      "slug": "details"
+    },
+    {
+      "start": 16,
+      "end": 28,
+      "title": "Wish-filtered pull history",
+      "slug": "history"
+    },
+    {
+      "start": 28,
+      "end": 42,
+      "title": "Pokemon and item reward galleries",
+      "slug": "reward-pools"
+    },
+    {
+      "start": 42,
+      "end": 51,
+      "title": "Upcoming banners and featured Pokemon",
+      "slug": "upcoming"
+    },
+    {
+      "start": 51,
+      "end": 60,
+      "title": "Cosmic Capture - ten-wish animation",
+      "slug": "cosmic-pull"
+    },
+    {
+      "start": 60,
+      "end": 68,
+      "title": "Rarity cards and revealed rewards",
+      "slug": "cosmic-results"
+    },
+    {
+      "start": 68,
+      "end": 90,
+      "title": "Four pack colours - highest reward rarity",
+      "slug": "pack-preview"
+    },
+    {
+      "start": 90,
+      "end": 117,
+      "title": "Pack Opening - five stacked cards",
+      "slug": "pack-stack"
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "title": "Wishlight and Wishprism Exchange",
+      "slug": "exchange"
+    },
+    {
+      "start": 126,
+      "end": 138,
+      "title": "Wishstone Converter - 160 for one wish",
+      "slug": "converter"
+    },
+    {
+      "start": 138,
+      "end": 152,
+      "title": "Daily, Weekly and Monthly quests",
+      "slug": "quests"
+    },
+    {
+      "start": 152,
+      "end": 164,
+      "title": "Quest Workshop - objectives and typed rewards",
+      "slug": "quest-editor"
+    },
+    {
+      "start": 164,
+      "end": 173,
+      "title": "Quest rewards - monthly budget and resets",
+      "slug": "quest-budget"
+    },
+    {
+      "start": 173,
+      "end": 182,
+      "title": "Banner editor and grouped admin tools",
+      "slug": "banner-editor"
+    },
+    {
+      "start": 182,
+      "end": 191,
+      "title": "Banner builder - pools, wishes and animation",
+      "slug": "banner-builder"
+    },
+    {
+      "start": 191,
+      "end": 206,
+      "title": "Background library - modern and legacy framing",
+      "slug": "backgrounds"
+    },
+    {
+      "start": 206,
+      "end": 215,
+      "title": "Global or Wish Type pity and regular-only mode",
+      "slug": "pity-settings"
+    },
+    {
+      "start": 215,
+      "end": 224,
+      "title": "Wish rankings and observed luck statistics",
+      "slug": "rankings"
+    },
+    {
+      "start": 224,
+      "end": 236,
+      "title": "Admin bank lookup, audited edits and rankings switch",
+      "slug": "admin-banks"
+    },
+    {
+      "start": 236,
+      "end": 248,
+      "title": "Chest Loot - editable rules and default presets",
+      "slug": "chest-loot"
+    },
+    {
+      "start": 248,
+      "end": 263,
+      "title": "Chest simulator and modded table detection",
+      "slug": "chest-simulator"
+    },
+    {
+      "start": 263,
+      "end": 275,
+      "title": "Shop editor - item and Pokemon offers",
+      "slug": "shop-editor"
+    },
+    {
+      "start": 275,
+      "end": 283,
+      "title": "Advanced Pokemon offer settings",
+      "slug": "pokemon-settings"
+    },
+    {
+      "start": 283,
+      "end": 291,
+      "title": "Automatic shop management",
+      "slug": "auto-shop"
+    },
+    {
+      "start": 291,
+      "end": 299,
+      "title": "Daily login reward settings",
+      "slug": "daily-rewards"
+    },
+    {
+      "start": 299,
+      "end": 307,
+      "title": "Potential Prism configuration",
+      "slug": "prism-settings"
+    },
+    {
+      "start": 307,
+      "end": 315,
+      "title": "Automatic banner scheduler",
+      "slug": "scheduler"
+    },
+    {
+      "start": 315,
+      "end": 323,
+      "title": "Saved legacy and new UI preference",
+      "slug": "legacy-ui"
+    }
+  ],
+  "clips": [
+    {
+      "slug": "modern-menu",
+      "title": "The new Wish Collection UI",
+      "parts": [
+        [
+          "01-modern-menu",
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "slug": "details",
+      "title": "Banner details and pity progress",
+      "parts": [
+        [
+          "player-tour",
+          130,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "history",
+      "title": "Wish-filtered pull history",
+      "parts": [
+        [
+          "player-tour",
+          164,
+          6
+        ],
+        [
+          "player-tour",
+          184,
+          4
+        ]
+      ]
+    },
+    {
+      "slug": "reward-pools",
+      "title": "Pokemon and item reward galleries",
+      "parts": [
+        [
+          "player-tour",
+          200,
+          6
+        ],
+        [
+          "player-tour",
+          218,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "upcoming",
+      "title": "Upcoming banners and featured Pokemon",
+      "parts": [
+        [
+          "player-tour",
+          236,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "cosmic-pull",
+      "title": "Cosmic Capture - ten-wish animation",
+      "parts": [
+        [
+          "player-tour",
+          255,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "cosmic-results",
+      "title": "Rarity cards and revealed rewards",
+      "parts": [
+        [
+          "player-tour",
+          298,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "pack-preview",
+      "title": "Four pack colours - highest reward rarity",
+      "parts": [
+        [
+          "master",
+          699.6120738506318,
+          5
+        ],
+        [
+          "master",
+          734.7710737705231,
+          5
+        ],
+        [
+          "master",
+          865.4700738906861,
+          5
+        ],
+        [
+          "master",
+          897.4450737953186,
+          5
+        ]
+      ]
+    },
+    {
+      "slug": "pack-stack",
+      "title": "Pack Opening - five stacked cards",
+      "parts": [
+        [
+          "master2",
+          181.45283198356628,
+          9
+        ],
+        [
+          "master2",
+          209.99383187294006,
+          4
+        ],
+        [
+          "master2",
+          251.29183197021484,
+          4
+        ],
+        [
+          "master2",
+          284.86183190345764,
+          4
+        ],
+        [
+          "master2",
+          418.64983201026917,
+          4
+        ]
+      ]
+    },
+    {
+      "slug": "exchange",
+      "title": "Wishlight and Wishprism Exchange",
+      "parts": [
+        [
+          "master",
+          36.64807367324829,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "converter",
+      "title": "Wishstone Converter - 160 for one wish",
+      "parts": [
+        [
+          "master",
+          58.90507388114929,
+          5
+        ],
+        [
+          "master",
+          77.18207383155823,
+          5
+        ]
+      ]
+    },
+    {
+      "slug": "quests",
+      "title": "Daily, Weekly and Monthly quests",
+      "parts": [
+        [
+          "master",
+          113.26207375526428,
+          4
+        ],
+        [
+          "master",
+          131.28407382965088,
+          4
+        ],
+        [
+          "master",
+          153.0190737247467,
+          4
+        ]
+      ]
+    },
+    {
+      "slug": "quest-editor",
+      "title": "Quest Workshop - objectives and typed rewards",
+      "parts": [
+        [
+          "master",
+          1046.8910737037659,
+          5
+        ],
+        [
+          "master2",
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "slug": "quest-budget",
+      "title": "Quest rewards - monthly budget and resets",
+      "parts": [
+        [
+          "master2",
+          50.876832008361816,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "banner-editor",
+      "title": "Banner editor and grouped admin tools",
+      "parts": [
+        [
+          "master",
+          238.1070737838745,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "banner-builder",
+      "title": "Banner builder - pools, wishes and animation",
+      "parts": [
+        [
+          "master",
+          567.9500737190247,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "backgrounds",
+      "title": "Background library - modern and legacy framing",
+      "parts": [
+        [
+          "master",
+          587.7340738773346,
+          5
+        ],
+        [
+          "master",
+          607.7620737552643,
+          4
+        ],
+        [
+          "master",
+          629.0040738582611,
+          4
+        ]
+      ]
+    },
+    {
+      "slug": "pity-settings",
+      "title": "Global or Wish Type pity and regular-only mode",
+      "parts": [
+        [
+          "master",
+          1002.712073802948,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "rankings",
+      "title": "Wish rankings and observed luck statistics",
+      "parts": [
+        [
+          "master",
+          192.21007370948792,
+          7
+        ]
+      ]
+    },
+    {
+      "slug": "admin-banks",
+      "title": "Admin bank lookup, audited edits and rankings switch",
+      "parts": [
+        [
+          "master",
+          257.73307371139526,
+          4
+        ],
+        [
+          "master",
+          329.5450737476349,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "chest-loot",
+      "title": "Chest Loot - editable rules and default presets",
+      "parts": [
+        [
+          "master",
+          390.67807388305664,
+          5
+        ],
+        [
+          "master",
+          508.0610737800598,
+          5
+        ]
+      ]
+    },
+    {
+      "slug": "chest-simulator",
+      "title": "Chest simulator and modded table detection",
+      "parts": [
+        [
+          "master",
+          409.5260736942291,
+          4
+        ],
+        [
+          "master",
+          428.6400737762451,
+          5
+        ],
+        [
+          "master",
+          448.2650737762451,
+          4
+        ]
+      ]
+    },
+    {
+      "slug": "shop-editor",
+      "title": "Shop editor - item and Pokemon offers",
+      "parts": [
+        [
+          "master2",
+          570.520831823349,
+          5
+        ],
+        [
+          "master2",
+          589.4928319454193,
+          5
+        ]
+      ]
+    },
+    {
+      "slug": "pokemon-settings",
+      "title": "Advanced Pokemon offer settings",
+      "parts": [
+        [
+          "master2",
+          671.5878319740295,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "auto-shop",
+      "title": "Automatic shop management",
+      "parts": [
+        [
+          "master2",
+          708.8698318004608,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "daily-rewards",
+      "title": "Daily login reward settings",
+      "parts": [
+        [
+          "master2",
+          781.3028318881989,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "prism-settings",
+      "title": "Potential Prism configuration",
+      "parts": [
+        [
+          "master2",
+          820.4508318901062,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "scheduler",
+      "title": "Automatic banner scheduler",
+      "parts": [
+        [
+          "master2",
+          854.7958319187164,
+          6
+        ]
+      ]
+    },
+    {
+      "slug": "legacy-ui",
+      "title": "Saved legacy and new UI preference",
+      "parts": [
+        [
+          "master2",
+          912.7938318252563,
+          6
+        ]
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "admin-banks.gif",
+      "bytes": 292564,
+      "sha256": "196c11c0438393c563ae32f9176ee9a5c271a7fe122b539efc06515e8e28b837"
+    },
+    {
+      "file": "auto-shop.gif",
+      "bytes": 295234,
+      "sha256": "b3d10e3dcfa31d8a8f7d0ae923f763077c1a422cf311499b021a826b76d17d81"
+    },
+    {
+      "file": "backgrounds.gif",
+      "bytes": 788753,
+      "sha256": "2e8d6d025293b725bdfb229e92a2836d2f5bb7cf32f4a9dacabc5c9b98752532"
+    },
+    {
+      "file": "banner-builder.gif",
+      "bytes": 1319552,
+      "sha256": "69d86d4e7c60a687bc5c0a54b6437c295800bd65e1e61dfca5bbf9d6a70734c9"
+    },
+    {
+      "file": "banner-editor.gif",
+      "bytes": 347495,
+      "sha256": "bbe01fd77698240274a0802850782a217813f367179510e29c9070b91f694307"
+    },
+    {
+      "file": "chest-loot.gif",
+      "bytes": 438502,
+      "sha256": "6a405630cb8abd370db252a5318daa04d3d643fac8cff211f9220feda04e3fe4"
+    },
+    {
+      "file": "chest-simulator.gif",
+      "bytes": 454008,
+      "sha256": "fc871e606a5b2a93277f06b96b40765f505221d66530c675e47fa3c2713a659b"
+    },
+    {
+      "file": "converter.gif",
+      "bytes": 587221,
+      "sha256": "2ad80f44f4a580baf9a3196fdb1974f05326545f486c5727d374c24f4acf9471"
+    },
+    {
+      "file": "cosmic-pull.gif",
+      "bytes": 5345101,
+      "sha256": "e7352a43c088b7dcf76f68a1121a39a1f8c9e5b0f930d11703474fa9af946177"
+    },
+    {
+      "file": "cosmic-results.gif",
+      "bytes": 957639,
+      "sha256": "d8b98c3fa95750caf92b7eb66cbde4ed355a341dd54eefe48e07fca512ab48d6"
+    },
+    {
+      "file": "daily-rewards.gif",
+      "bytes": 1220610,
+      "sha256": "335bf86a29a5633a99ee612d2783d830a87cabfccdc67da8b3ad8957c6fe2e30"
+    },
+    {
+      "file": "details.gif",
+      "bytes": 584496,
+      "sha256": "a0bfd5bbc3a65058b3afc06e40015666c27b3909972298d1287b035a36b53994"
+    },
+    {
+      "file": "exchange.gif",
+      "bytes": 958676,
+      "sha256": "e2b4c9fc146ac3dd117d054beaf6f903b8e028eb0cc5a677985982eac9b2fecf"
+    },
+    {
+      "file": "history.gif",
+      "bytes": 938471,
+      "sha256": "2dc76e13c13834160dd794a842dc942ce442a3b9768a52f05bbf837660323abb"
+    },
+    {
+      "file": "legacy-ui.gif",
+      "bytes": 1078777,
+      "sha256": "df23ca22de7dfdef47dc6474dbeac15945b3f0c94dbd1ae899bc947fea50c727"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 17104,
+      "sha256": "08082bc483a8305c57616eba86af75fb53c8012a7bc81f7e6e0e614bc269a2c9"
+    },
+    {
+      "file": "modern-menu.gif",
+      "bytes": 1152069,
+      "sha256": "dd6e2445088c6bc2d328ae800a8e952fa7b968021bd44e79386232a1e4d59139"
+    },
+    {
+      "file": "overview.mp4",
+      "bytes": 11061447,
+      "sha256": "740e37c8c3efce3616c9010bf117b2521b60d51be5061874933970f75b9ec3a3"
+    },
+    {
+      "file": "pack-preview.gif",
+      "bytes": 3077715,
+      "sha256": "6d3140a206e669b6cc7c48eec80061120ede9dd065b07b6886d9961b12f3fa4e"
+    },
+    {
+      "file": "pack-stack.gif",
+      "bytes": 3349885,
+      "sha256": "931792e38a424d90a49661a720e1791b67b265533fe9583a8a9bb0ae242eea74"
+    },
+    {
+      "file": "pity-settings.gif",
+      "bytes": 471459,
+      "sha256": "491d3c71f14743304da6b35067fd35fbd747ff0ee8da0a8e1fc61a28a2672f4d"
+    },
+    {
+      "file": "pokemon-settings.gif",
+      "bytes": 347935,
+      "sha256": "67489693347cae9f54eaabcb681acda8f2b7f35709a7dae99a9c45344cd6abe9"
+    },
+    {
+      "file": "poster.jpg",
+      "bytes": 89481,
+      "sha256": "63dfbb934debb6cf70688f89fa6ab16bb1bd7c52988f5707a564378892b657e8"
+    },
+    {
+      "file": "prism-settings.gif",
+      "bytes": 249451,
+      "sha256": "f6f120808ddc48e1ddab0b734950218b97e1b2afb2d3aa87f20ff4a5fcba43e8"
+    },
+    {
+      "file": "quest-budget.gif",
+      "bytes": 177460,
+      "sha256": "adf7d83c5986e8eb5c1ab90498868f2d1a1407e8f4b9f654d3542e847194a3ef"
+    },
+    {
+      "file": "quest-editor.gif",
+      "bytes": 484609,
+      "sha256": "971959147b225480fb39a80ee9cdb052e4e95664c7b71a37c7c4f6afdb3f40ba"
+    },
+    {
+      "file": "quests.gif",
+      "bytes": 674581,
+      "sha256": "c4091be13a104f23b632cab43a0cf5f564a4827685a18545f375884d66ce99d4"
+    },
+    {
+      "file": "rankings.gif",
+      "bytes": 215741,
+      "sha256": "cb4f18a168a8a90263af6bb23cfdd483d8275e011bcfb1c41178a913e9bbd96d"
+    },
+    {
+      "file": "reward-pools.gif",
+      "bytes": 1155476,
+      "sha256": "e89c1a4ae3dae05aae82419119e410a2aeecbf9b437752fe2b37a85ad0647ee1"
+    },
+    {
+      "file": "scheduler.gif",
+      "bytes": 972890,
+      "sha256": "f57ff333ebb12490aadd1b15830c7bdacb46928bce132ca9e7dc8618e65cac8c"
+    },
+    {
+      "file": "shop-editor.gif",
+      "bytes": 436221,
+      "sha256": "ddb6c02997b45324724e27cd7a79cee8fba0d68bfbfe7df1fa7e184d676e0c77"
+    },
+    {
+      "file": "upcoming.gif",
+      "bytes": 539860,
+      "sha256": "f217a67f3d513ef65c23b141384e36a0c964c8ea3a051a73292a46069ffdfe7c"
+    }
+  ]
+}

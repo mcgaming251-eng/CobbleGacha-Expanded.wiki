@@ -1,38 +1,24 @@
 # Admin / Server Guide
 
-## Recommended setup order
+Use an operator account; the player interface hides editor tools from ordinary players. Server-side checks also protect configuration and bank mutations.
 
-1. Configure your permanent/standard banner.
-2. Create Limited banners.
-3. Add Pokémon and item reward pools.
-4. Set item amount ranges where needed.
-5. Configure rate-ups.
-6. Configure pity thresholds.
-7. Configure Daily Rewards.
-8. Configure custom Wish Exchange offers.
-9. Configure Auto Shop Management.
-10. Test pulls and purchases with a non-op test account.
+![Current administrator tools](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-editor.gif)
 
-## Important things to test
+## Setup order
 
-- x1 and multi-pull
-- hard pity crossing
-- featured guarantee / 50-50
-- Standard-banner currency payout
-- Limited-banner automatic shop cards
-- weekly purchase limits
-- Daily Reward enabled and disabled states
-- Pokémon storage-full refund path
-- regional/form-specific Pokémon delivery
+1. Back up the world and `config/cobblegacha/`.
+2. Configure [banners and reward pools](Banner-Editor), including Epic/Ultra tiers, wish type, artwork and animation.
+3. Set [Global or Wish Type pity](Pity-and-Guarantee), and choose whether alternate wishes are enabled.
+4. Configure [quests, schedules and rewards](Quest-System).
+5. Set [shop offers](Shop-Editor) and [automatic shop management](Auto-Shop-Management).
+6. Review [chest-loot defaults and simulate structure chests](Chest-Loot-and-Simulator).
+7. Choose whether [public rankings](Rankings-and-Admin-Banks) are enabled. Admin bank lookup remains available when public rankings are disabled.
+8. Test a non-op account: single/multi pulls, pity crossings, guarantees, claim/reconnect persistence, stock limits, regional forms and storage-full refunds.
 
-## Visual admin walkthroughs
+## Player economy tools
 
-![Banner editor](media/gifs/13_banner_editor_overview.gif)
+![Search players and manage bank balances](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/admin-banks.gif)
 
-![Auto scheduler settings](media/gifs/14_auto_scheduler_settings.gif)
+Search known players by name/UUID. Inspect seven stored currency banks; Set, Add, Remove or Zero a selected balance with a reason and reviewed confirmation. Currency changes are audited. Carried items are separate; offline inventory is not treated as a known current total.
 
-![Pity settings](media/gifs/15_pity_settings.gif)
-
-![Auto shop management](media/gifs/18_auto_shop_management.gif)
-
-![Daily reward settings](media/gifs/16_daily_reward_settings.gif)
+Detailed guides: [Rankings and Admin Banks](Rankings-and-Admin-Banks), [Config and Data Files](Config-and-Data-Files), [Compatibility and Updating](Compatibility-and-Updating).

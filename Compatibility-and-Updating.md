@@ -2,7 +2,7 @@
 
 ## Target environment
 
-CobbleGacha Expanded 2.0.x targets **Minecraft 1.21.1** and the Cobblemon 1.8-era environment used by the release builds.
+CobbleGacha Expanded 2.1.0-alpha.59 targets **Minecraft 1.21.1** and the Cobblemon 1.8-era environment used by the release builds.
 
 The project has also been tested in a NeoForge + Sinytra Connector setup during development, but server owners should still test their own complete modpack because Connector/mod interactions can vary.
 
@@ -12,7 +12,7 @@ The internal mod ID remains `cobbleserverutils` for compatibility with existing 
 
 ## Updating from 1.8 / older Expanded builds
 
-2.0 is the public release identity for the heavily expanded development line. Always back up the server before replacing an older build.
+Always back up the world and configuration before replacing an older build. Install matching client/server versions and keep only one CobbleGacha JAR. Configuration migrates into `config/cobblegacha/`; see [Config and Data Files](Config-and-Data-Files). Existing customized banner pools are preserved; use the preview-first [default repair command](Banner-Reward-Pools) for missing tiers.
 
 ## Regional forms
 

@@ -36,7 +36,7 @@ Not currently. The system supports rarity rates and featured/rate-up behavior, b
 ## Can a banner reward execute a command instead of giving the displayed reward?
 Not currently.
 
-## Does the Starbound Capture animation change pull odds?
+## Does choosing Cosmic Capture or Pack Opening change pull odds?
 No. It is presentation only.
 
 ## What happens if Pokémon storage is full during a shop purchase?
@@ -44,3 +44,21 @@ The purchase is refunded.
 
 ## Is the entire UI fully translatable?
 The original/main Gacha UI has language keys, but some newer editor/shop/admin interfaces still contain hardcoded English text.
+
+## Why is the pack multi-pull five instead of ten?
+Pack Opening has a five-card sequential stack; Cosmic Capture retains ten-pulls. Both also support single pulls. Set the animation per banner.
+
+## Can I use only regular Gacha Wishes?
+Yes. Pity Settings includes regular-only mode. Alternate offers are hidden and banners use regular wishes; stored alternate balances are preserved.
+
+## Where do I convert Wishstone?
+Shop → Wishstone Converter. Every enabled wish costs 160 Wishstone.
+
+## Can admins inspect offline player currency?
+Yes. [Admin Banks](Rankings-and-Admin-Banks) searches known players, shows stored balances and supports audited changes. Rankings compare bank funds, not carried items.
+
+## Does chest simulation give items or refill existing chests?
+No. It is a read-only preview. Rules affect matching loot generation. [Modded chest tables](Chest-Loot-and-Simulator) can be discovered after the server loads them.
+
+## Can the server distribute custom banner images?
+Yes. Use the [Background Library](Banner-Backgrounds). The mod persists uploads and regenerates a resource-pack export plus companion datapack. A datapack alone cannot contain client textures.

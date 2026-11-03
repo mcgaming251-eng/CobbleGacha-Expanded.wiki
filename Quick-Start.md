@@ -2,29 +2,19 @@
 
 ## Players
 
-1. Obtain a **Gacha Wish**.
-2. Open the Gacha screen.
-3. Select the banner you want to pull on.
-4. Choose **x1** or the configured multi-pull amount.
-5. Watch the Starbound Capture animation.
-6. Flip the reward cards.
-7. Receive the Pokémon/items plus any **Wishlight** and **Wishprism** earned.
-8. Spend those currencies in the **Wish Exchange**.
+1. Press **G** (default keybind) to open Wish Collection.
+2. Select a live banner and check which wish it uses.
+3. Choose **Wish ×1**, or the multi-pull button: **×10 for Cosmic Capture**, **×5 for Pack Opening**.
+4. Watch the animation, then reveal the cards. Pack cards are stacked: **Flip Card → Next Card** until the last result.
+5. Use **Shop** for Wishlight/Wishprism offers or the **Wishstone Converter**. **160 Wishstone buys one selected wish**.
+6. Open **Quests** for Daily/Weekly/Monthly/Event goals. Complete a goal, then claim its reward.
 
-![Main gacha screen](media/gifs/02_main_gacha_banner_screen.gif)
+![Wish Collection](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/modern-menu.gif)
 
-## Server owners / operators
+Right-click a supported currency item to deposit one, or sneak/right-click to deposit the held stack. Banks are per player; wish types are separate. The bottom-left UI button switches your presentation preference.
 
-Use the Banner Editor to control banner content and the Wish Exchange Editor to control shop offers.
+## Server owners
 
-![Banner editor overview](media/gifs/13_banner_editor_overview.gif)
+The **Editor** navigation entry is operator-only. Begin with banner pools, wish type, animation, artwork, rates/IVs and schedules; then configure pity, quests, shops and chest loot. Test in a staging world using a non-operator account too.
 
-Recommended first setup:
-
-- configure one Standard/Permanent banner
-- configure one Limited banner
-- choose rarity pools and rate-ups
-- check pity thresholds
-- configure Daily Rewards
-- configure Wishlight/Wishprism shop offers
-- test x1 + multi-pull on a staging world
+Do not copy the test world's low pity thresholds or large balances from the video as production defaults.
