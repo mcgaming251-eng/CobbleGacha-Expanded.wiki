@@ -4,7 +4,7 @@
 
 CobbleGacha Expanded 2.1.0-alpha.59 targets **Minecraft 1.21.1** and the Cobblemon 1.8-era environment used by the release builds.
 
-The project has also been tested in a NeoForge + Sinytra Connector setup during development, but server owners should still test their own complete modpack because Connector/mod interactions can vary.
+As of 4/11/2026, we have added a NeoForge version that is available (beta). 
 
 ## Internal mod ID
 
