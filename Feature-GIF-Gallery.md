@@ -1,5 +1,15 @@
 # Alpha59 Video and GIF Gallery
 
+## 3.1 network/admin preview captures — 13 November 2026
+
+[Setup instructions and JSON examples](Network-Sync-and-SQL) · [Web admin guide](Web-Admin)
+
+![In-game Sync Status navigation guide](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/game-sync-guide.gif)
+
+![Web Sync Status navigation guide](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/web-sync-guide.gif)
+
+The game guide sequences actual cursor-free Minecraft screenshots; the browser guide shows opening, scrolling and refreshing the live status window. Both are silent. Existing gameplay footage follows.
+
 Recorded in Minecraft on **4 November 2026**. This is the current player/admin interface. Test-world balances, pity thresholds and schedules are demonstration values.
 
 [**Watch/download the chaptered overview video**](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/overview.mp4)

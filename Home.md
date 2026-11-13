@@ -2,6 +2,8 @@
 
 **Documented version: 2.1.0-alpha.59 · Minecraft 1.21.1 · Cobblemon 1.8**
 
+**New 3.1 preview guides:** [Web Admin](Web-Admin) · [Network Sync and PostgreSQL](Network-Sync-and-SQL). Includes all 11 sync categories, annotated JSON examples, setup steps and new screenshots/GIFs captured on 13 November 2026. These features are documented as preview additions; the gameplay showcase below remains the Alpha59 recording.
+
 Build a collection through configurable Pokémon/item banners, earn rewards from quests and exploration, and manage the economy entirely in-game.
 
 ![Redesigned wish collection screen](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/modern-menu.gif)

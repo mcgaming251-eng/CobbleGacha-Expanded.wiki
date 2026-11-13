@@ -1,0 +1,50 @@
+{
+  "captured": "2026-11-13",
+  "version": "3.1 admin preview (live capture Preview 11; config help introduced Preview 12)",
+  "gameGuide": "Sequence of actual native Minecraft screenshots, no OS cursor/control glow",
+  "webGuide": "Actual local panel screenshots; example search excludes player records",
+  "assets": {
+    "game-editor.png": {
+      "width": 1600,
+      "height": 883,
+      "frames": 1,
+      "sha256": "8fe722623d91df968c9ddb989b1756bf225a2e1fe51c4cc236f25e69adb227cb"
+    },
+    "game-sync-status.png": {
+      "width": 1600,
+      "height": 883,
+      "frames": 1,
+      "sha256": "294fe4d713bcc180a5e6eeec78af83ce04249fd06496bba0b7cfdcda6331602f"
+    },
+    "game-sync-refreshed.png": {
+      "width": 1600,
+      "height": 883,
+      "frames": 1,
+      "sha256": "19418c1017b2bb106ef0fc724f9e0bc5e6d9352ffde47aff312ac53b327eadd7"
+    },
+    "game-sync-guide.gif": {
+      "width": 1200,
+      "height": 662,
+      "frames": 4,
+      "sha256": "0c19cc7f9c1460c4ff859e2cb7c023ac878762a80e9bb02895ab0ee38fc7fd21"
+    },
+    "web-admin.png": {
+      "width": 1440,
+      "height": 1000,
+      "frames": 1,
+      "sha256": "0696833f9fee93b67ab20189085d4102776ef5f5ff552a2c10f6ed13e1bf81af"
+    },
+    "web-sync-status.png": {
+      "width": 1440,
+      "height": 1000,
+      "frames": 1,
+      "sha256": "153498aa6b26e661c3871b9be84c0718cfb45ae21702c21e17714d43a44b84fa"
+    },
+    "web-sync-guide.gif": {
+      "width": 1152,
+      "height": 800,
+      "frames": 6,
+      "sha256": "de39a42374695e634e3d451595c0db4ece427614bb5c0be6a1a01fb5945e611a"
+    }
+  }
+}

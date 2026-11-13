@@ -2,6 +2,8 @@
 
 Use an operator account; the player interface hides editor tools from ordinary players. Server-side checks also protect configuration and bank mutations.
 
+**3.1 preview additions:** [Web Admin Panel](Web-Admin) and [Network Sync / PostgreSQL](Network-Sync-and-SQL), including setup examples and current screenshots/GIFs. These are opt-in dedicated-server features.
+
 ![Current administrator tools](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-editor.gif)
 
 ## Setup order

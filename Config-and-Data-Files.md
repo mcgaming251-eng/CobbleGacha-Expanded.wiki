@@ -6,6 +6,8 @@ This mod's settings now live in **`config/cobblegacha/`** on client/server. Exis
 
 | File | Purpose |
 |---|---|
+| `network-sync.json` | 3.1 preview: PostgreSQL connection and selected sync categories; Preview 12 adds `_help`, choices and examples. [Setup guide](Network-Sync-and-SQL). |
+| `server-admin.properties` | 3.1 preview: enable the local web panel and select its port. [Web Admin](Web-Admin). |
 | `cobbleserverutils.json` | Main mod settings |
 | `cobbleserverutils-banners.properties` | Banners, pools and banner settings |
 | `cobbleserverutils-auto-rotation.properties` | Automatic banner rotation |
@@ -23,6 +25,8 @@ Old flat mod config files migrate automatically with their bytes preserved. Exis
 ## World data is separate
 
 Balances, quest progress/claims, history, audit records and uploaded-image libraries remain world save data. They are not shared across worlds merely because global configuration is shared.
+
+With the optional 3.1 PostgreSQL setup, bank records use the database and selected categories can share player progress, settings and uploaded backgrounds. See [Network Sync and PostgreSQL](Network-Sync-and-SQL) before migrating. Inventories/worlds remain local.
 
 - Bank data/audits/luck: active world's `data/cobblegacha-bank/`.
 - Uploaded image library/exports: [Banner Backgrounds](Banner-Backgrounds).
