@@ -8,6 +8,9 @@ This mod's settings now live in **`config/cobblegacha/`** on client/server. Exis
 |---|---|
 | `network-sync.json` | 3.1 preview: PostgreSQL connection and selected sync categories; Preview 12 adds `_help`, choices and examples. [Setup guide](Network-Sync-and-SQL). |
 | `server-admin.properties` | 3.1 preview: enable the local web panel and select its port. [Web Admin](Web-Admin). |
+| `web-admin-users.json` | Server-local web-admin accounts with salted password hashes; manage through **Accounts**. |
+| `web-admin-security.jsonl` | Account-change activity, without credentials or hashes. |
+| `web-admin-activity.jsonl` | Reviewed web settings changes and reasons. |
 | `cobbleserverutils.json` | Main mod settings |
 | `cobbleserverutils-banners.properties` | Banners, pools and banner settings |
 | `cobbleserverutils-auto-rotation.properties` | Automatic banner rotation |

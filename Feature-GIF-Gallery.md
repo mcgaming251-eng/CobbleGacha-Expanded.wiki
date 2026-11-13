@@ -1,14 +1,26 @@
 # Alpha59 Video and GIF Gallery
 
+## Updated web admin screenshots — 14 November 2026
+
+[Full web-admin guide and account setup](Web-Admin)
+
+![Preview15 overview with separate navigation sections](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/overview.png)
+
+![Corrected sign-in screen](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/sign-in.png)
+
+![Create an admin account](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/account-form.png)
+
+Additional current screenshots: [Shop & economy](Web-Admin#shop-quests-and-pity), [Quests](Web-Admin#shop-quests-and-pity), [Pity](Web-Admin#shop-quests-and-pity) and [Network](Web-Admin#network-configuration-and-status). These are real browser captures with empty credential fields and no player records.
+
 ## 3.1 network/admin preview captures — 13 November 2026
 
 [Setup instructions and JSON examples](Network-Sync-and-SQL) · [Web admin guide](Web-Admin)
 
 ![In-game Sync Status navigation guide](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/game-sync-guide.gif)
 
-![Web Sync Status navigation guide](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/web-sync-guide.gif)
+![Earlier Preview12 Web Sync Status navigation guide](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/web-sync-guide.gif)
 
-The game guide sequences actual cursor-free Minecraft screenshots; the browser guide shows opening, scrolling and refreshing the live status window. Both are silent. Existing gameplay footage follows.
+The web GIF above shows the earlier Preview12 layout; use the Preview15 screenshots and current web guide for the latest navigation. The game guide sequences actual cursor-free Minecraft screenshots; the browser guide shows opening, scrolling and refreshing the live status window. Both are silent. Existing gameplay footage follows.
 
 Recorded in Minecraft on **4 November 2026**. This is the current player/admin interface. Test-world balances, pity thresholds and schedules are demonstration values.
 
