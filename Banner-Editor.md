@@ -27,3 +27,7 @@ See [Reward Pools](Banner-Reward-Pools), [Pity](Pity-and-Guarantee), [Quests](Qu
 ![Automatic banner scheduler](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/scheduler.gif)
 
 Auto Scheduler Settings controls how many automatic banners are live, the upcoming queue size and automatic duration. Save or Refresh / Realign immediately realigns automatic live and upcoming banners. Manual schedules are separate.
+
+## 4.0 customization
+
+Use **Rarity weights / Shop prices** for per-banner odds and rate-up Pokémon Wishprism overrides. Item **Edit** adds quantities and exact hand-copying of custom/modded components. See [Banner customization](Banner-Customization). The editor also links to the [machine directory](Gacha-and-Claw-Machines#operator-controls).

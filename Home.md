@@ -1,42 +1,38 @@
-# CobbleGacha Expanded
+# CobbleGacha Expanded 4.0
 
-**Documented version: 2.1.0-alpha.59 · Minecraft 1.21.1 · Cobblemon 1.8**
+**Minecraft 1.21.1 · Fabric and native NeoForge · Java 21**
 
-**Updated 3.1 preview guides:** [Web Admin](Web-Admin) · [Network Sync and PostgreSQL](Network-Sync-and-SQL). The web guide now covers the redesigned panel, the separate **Accounts** section, username/password setup, reviewed settings and seven fresh screenshots from **14 November 2026 (Preview 15)**. The gameplay showcase below remains the Alpha59 recording.
+Build a collection through configurable Pokémon and item banners, earn wishes from quests and exploration, and run physical gacha or claw machines in your world. Operators can manage the economy in-game or use the optional web panel and PostgreSQL network sync.
 
-Build a collection through configurable Pokémon/item banners, earn rewards from quests and exploration, and manage the economy entirely in-game.
+![The twenty gacha and claw machine designs in 4.0](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/machines-collection.png)
 
-![Redesigned wish collection screen](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/modern-menu.gif)
+[**4.0 walkthrough and new features**](Release-4.0) · [**Machines: setup and operation**](Gacha-and-Claw-Machines) · [**Crafting recipes**](Machine-Crafting) · [**Media gallery**](Feature-GIF-Gallery)
 
-## Watch the updated walkthrough
+## New in 4.0
 
-[**Watch/download the chaptered Alpha59 overview video**](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/overview.mp4) · [Chapters and GIF gallery](Feature-GIF-Gallery)
+- Twenty physical machines: ten gacha designs and ten matching claw designs, with animated mechanisms, scrolling LCD signs, lights and positional sounds.
+- Admin-generated prizes, player-stocked machines protected by a service PIN, or a machine that opens the regular Wish Collection UI.
+- Item and Pokémon loot tables, weighted chances, exact payment tokens, separate stock and collected payments for every machine, templates and configuration copies.
+- A scrolling Prize Arcade showing rewards, chances, remaining stock and Pokémon statistics. Operator stock can be unlimited, limited, manually restocked or refreshed daily, weekly or monthly.
+- An operator machine directory with coordinates, teleport, individual disable and a global machine switch.
+- Per-banner rarity weights and individual **rate-up Pokémon** Wishprism prices, while retaining automatic shop generation.
+- Expanded item editing with quantities, hand-copying and persistent modded item components.
+- Optional PostgreSQL sharing and a web administration panel with separate sections and named accounts.
+- A craftable Raspberry Pi Pico Board, machine recipes, dye conversions and gacha-to-claw conversion.
 
-Recorded in Minecraft on **4 November 2026**. Current footage replaces the old September showcase on the main guides. Values in the test world's UI are examples, not recommended production rates or balances.
-
-## Explore the systems
+## Player and operator guides
 
 | Players | Operators |
 |---|---|
 | [Quick Start](Quick-Start) | [Banner Editor](Banner-Editor) |
-| [Gacha, banners and reward galleries](Gacha-System-and-Banners) | [Background library and custom uploads](Banner-Backgrounds) |
-| [Cosmic Capture and Pack Opening](Pull-Cinematic-and-Reward-Cards) | [Reward pools and existing-default repair](Banner-Reward-Pools) |
-| [Four wish types and currencies](Wish-Bank-and-Currencies) | [Pity sharing and wish mode](Pity-and-Guarantee) |
-| [Wish Exchange and Wishstone Converter](Wish-Exchange) | [Shop Editor](Shop-Editor) |
-| [Daily / Weekly / Monthly / Event quests](Quest-System) | [Chest Loot and Simulator](Chest-Loot-and-Simulator) |
-| [Rankings and luck statistics](Rankings-and-Admin-Banks) | [Player banks and public rankings switch](Rankings-and-Admin-Banks) |
-| [Potential Prism](Potential-Prism) | [Config and Data Files](Config-and-Data-Files) |
+| [Gacha and banners](Gacha-System-and-Banners) | [Banner rates, prices and item components](Banner-Customization) |
+| [Physical machines](Gacha-and-Claw-Machines) | [Machine directory and controls](Gacha-and-Claw-Machines#operator-controls) |
+| [Machine crafting](Machine-Crafting) | [Reward pools and default repair](Banner-Reward-Pools) |
+| [Cosmic Capture and Pack Opening](Pull-Cinematic-and-Reward-Cards) | [Background library](Banner-Backgrounds) |
+| [Wishes and currencies](Wish-Bank-and-Currencies) | [Pity settings](Pity-and-Guarantee) |
+| [Wish Exchange](Wish-Exchange) | [Shop Editor](Shop-Editor) / [Auto Shop](Auto-Shop-Management) |
+| [Quests](Quest-System) | [Chest Loot and Simulator](Chest-Loot-and-Simulator) |
+| [Rankings](Rankings-and-Admin-Banks) | [Player banks](Rankings-and-Admin-Banks) |
+| [Potential Prism](Potential-Prism) | [Web Admin](Web-Admin) / [Network Sync](Network-Sync-and-SQL) |
 
-## What changed since the old showcase?
-
-- Full-screen celestial player UI, new icons, animated controls and a saved **Old UI / New UI** preference.
-- Gacha, Solar, Lunar and Verdant Wishes, with banner-specific selection and a **160 Wishstone = 1 wish** converter.
-- Global or Wish Type pity sharing, per-wish threshold overrides and wish-filtered history.
-- Per-banner Cosmic Capture or Pack Opening; pack multi-pulls contain **five** rewards with sequential stacked cards.
-- Expanded quest editor, four duration themes, typed wish rewards, item/Pokémon rewards and a **30–240 wishes/reference-month** reward budget tool.
-- Public rankings, top-rank effects, observed luck stats and audited operator bank editing.
-- Chest-loot rules, modded table detection, editable presets and a read-only chest simulator.
-- Separate modern/legacy background framing, built-in variants and a persistent uploaded-image library.
-- Consolidated configuration in `config/cobblegacha/`.
-
-For installation and upgrade notes, see [Compatibility and Updating](Compatibility-and-Updating). Install matching versions on client and server.
+Install matching client/server versions and back up the world before upgrading. See [Compatibility and Updating](Compatibility-and-Updating). Media uses an isolated demonstration world; its balances, odds and stock are examples.

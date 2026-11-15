@@ -1,0 +1,30 @@
+{
+  "version": "4.0.0",
+  "captured": "2026-11-16",
+  "source": "Actual Minecraft NeoForge 1.21.1 framebuffer; isolated demonstration world",
+  "audio": "Silent GIFs and silent edited overview",
+  "privacy": "No desktop cursor, computer-control overlay, credentials or real player records",
+  "files": {
+    "banner-rarity-weights.gif": 149684,
+    "claw-animation.gif": 570739,
+    "crafting.png": 32039,
+    "gacha-animation.gif": 655052,
+    "machines-collection.png": 660951,
+    "manager.png": 257684,
+    "overview.mp4": 827404,
+    "payment.png": 278298,
+    "payments.png": 260601,
+    "pin.png": 249137,
+    "pokemon.png": 310810,
+    "prices.png": 270820,
+    "prize-arcade.gif": 1318133,
+    "prizes.png": 189901,
+    "raspberry-pi-pico-board.png": 973,
+    "rates.png": 290887,
+    "service.png": 360376,
+    "setup.png": 251914,
+    "stock-restocking.gif": 255679,
+    "supply.png": 287321,
+    "templates.png": 253833
+  }
+}

@@ -37,3 +37,7 @@ With the optional 3.1 PostgreSQL setup, bank records use the database and select
 ## Updating safely
 
 Stop the server, back up the world and `config/cobblegacha/`, install matching client/server versions, keep one mod JAR, then restart and review logs. Do not edit live wallet files or replace customized banner settings wholesale with bundled defaults.
+
+## 4.0 additions
+
+The optional SQL reference/config is `config/cobblegacha/network-sync.json`; web settings use `config/cobblegacha/server-admin.properties`. Follow the [network](Network-Sync-and-SQL) and [web](Web-Admin) guides. Physical machines keep their persistent state in the world; the known-machine directory is `data/cobblegacha-machines.json`. Preserve the world along with config when backing up.

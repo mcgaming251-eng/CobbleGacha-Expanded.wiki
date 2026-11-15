@@ -1,6 +1,6 @@
 # Network Sync and PostgreSQL
 
-**3.1 admin preview feature · Fabric and NeoForge · Minecraft 1.21.1**
+**4.0 optional feature · Fabric and NeoForge · Minecraft 1.21.1**
 
 Connect multiple dedicated Minecraft servers to one PostgreSQL database to share CobbleGacha banks and selected settings/progress. A Velocity plugin is not required. A proxy can route players, but CobbleGacha servers communicate through PostgreSQL. Use matching mod versions and consistent player UUIDs on every server.
 

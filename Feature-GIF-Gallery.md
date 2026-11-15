@@ -1,4 +1,48 @@
-# Alpha59 Video and GIF Gallery
+# 4.0 Video and GIF Gallery
+
+Captured in Minecraft on **16 November 2026**. Actual gameplay and menus in an isolated demonstration world; example rates and stock are not balance recommendations. The video and GIFs are silent, with no OS cursor or desktop-control overlay.
+
+[**Watch/download the edited 4.0 overview**](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/overview.mp4) · [Machine guide](Gacha-and-Claw-Machines) · [Crafting](Machine-Crafting)
+
+## Gacha mechanism
+
+![Gacha machine animation](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/gacha-animation.gif)
+
+## Claw mechanism
+
+![Claw machine animation](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/claw-animation.gif)
+
+## Prize Arcade
+
+![Scrolling reward view with chances and stock](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/prize-arcade.gif)
+
+## Limited stock and restocking
+
+![Admin stock and restock cycle controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/stock-restocking.gif)
+
+## Machine collection and crafting
+
+![Twenty machines](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/machines-collection.png)
+
+![Board, machine and dye recipes](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/crafting.png)
+
+## Banner rates and shop prices
+
+![Five rarity weights](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/rates.png)
+
+![Individual rate-up Pokémon prices](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/prices.png)
+
+## Machine administration
+
+![Machine directory and disable/teleport controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/manager.png)
+
+![Machine service panel](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/service.png)
+
+## Earlier captures
+
+The web panel screenshots below still illustrate the sectioned administration interface. Alpha59 clips cover existing wish, quest, exchange and banner-background features; their labels and some controls predate 4.0.
+
+# Earlier interface recordings
 
 ## Updated web admin screenshots — 14 November 2026
 
@@ -22,7 +66,7 @@ Additional current screenshots: [Shop & economy](Web-Admin#shop-quests-and-pity)
 
 The web GIF above shows the earlier Preview12 layout; use the Preview15 screenshots and current web guide for the latest navigation. The game guide sequences actual cursor-free Minecraft screenshots; the browser guide shows opening, scrolling and refreshing the live status window. Both are silent. Existing gameplay footage follows.
 
-Recorded in Minecraft on **4 November 2026**. This is the current player/admin interface. Test-world balances, pity thresholds and schedules are demonstration values.
+Recorded in Minecraft on **4 November 2026**. These clips show the earlier Alpha59 player/admin interface. Test-world balances, pity thresholds and schedules are demonstration values.
 
 [**Watch/download the chaptered overview video**](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/overview.mp4)
 

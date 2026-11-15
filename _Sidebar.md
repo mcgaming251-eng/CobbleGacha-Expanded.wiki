@@ -1,6 +1,10 @@
 # CobbleGacha Expanded
 
 - [Home](Home)
+- [4.0 Update + Media](Release-4.0)
+- [Gacha + Claw Machines](Gacha-and-Claw-Machines)
+- [Machine Crafting](Machine-Crafting)
+- [Banner Rates, Prices + Items](Banner-Customization)
 - [Quick Start](Quick-Start)
 - [Gacha + Banners](Gacha-System-and-Banners)
 - [Pull Cinematic + Cards](Pull-Cinematic-and-Reward-Cards)
@@ -19,8 +23,8 @@
 - [Pokémon Offer Settings](Pokemon-Shop-Offer-Settings)
 - [Auto Shop Management](Auto-Shop-Management)
 - [Admin / Server Guide](Admin-Server-Guide)
-- [Web Admin Panel — ](Web-Admin)
-- [Network Sync + PostgreSQL — ](Network-Sync-and-SQL)
+- [Web Admin Panel](Web-Admin)
+- [Network Sync + PostgreSQL](Network-Sync-and-SQL)
 - [Config + Data](Config-and-Data-Files)
 - [Compatibility + Updating](Compatibility-and-Updating)
 - [GIF Gallery](Feature-GIF-Gallery)

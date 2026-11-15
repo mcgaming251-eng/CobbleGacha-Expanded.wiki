@@ -1,6 +1,8 @@
 # Web Admin Panel
 
-**3.1-admin-preview.15 · Minecraft 1.21.1 · Dedicated Fabric and NeoForge servers**
+**4.0 · Minecraft 1.21.1 · Dedicated Fabric and NeoForge servers**
+
+The screenshots were recorded during development of the web panel. The accounts and network setup below also apply to 4.0.
 
 The web panel has separate sections for banners, player banks, economy, quests, pity, Prism, chest loot, network configuration and admin accounts. Changes use the server's validation and a review step. Look at the scope badge: **Shared network** affects participating servers; **This server** stays local.
 
