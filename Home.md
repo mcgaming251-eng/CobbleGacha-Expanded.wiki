@@ -20,6 +20,10 @@ Build a collection through configurable Pokémon and item banners, earn wishes f
 - Optional PostgreSQL sharing and a web administration panel with separate sections and named accounts.
 - A craftable Raspberry Pi Pico Board, machine recipes, dye conversions and gacha-to-claw conversion.
 
+## Delegated administration in 4.0.3
+
+Give moderators access to banner creation/editing, shops, quests, machines and other tools without making them operators. See [Permissions and Roles](Permissions-and-Roles) for built-in roles, individual permissions, configuration and LuckPerms setup.
+
 ## Player and operator guides
 
 | Players | Operators |

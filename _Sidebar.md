@@ -23,6 +23,7 @@
 - [Pokémon Offer Settings](Pokemon-Shop-Offer-Settings)
 - [Auto Shop Management](Auto-Shop-Management)
 - [Admin / Server Guide](Admin-Server-Guide)
+- [Permissions + Roles (4.0.3+)](Permissions-and-Roles)
 - [Web Admin Panel](Web-Admin)
 - [Network Sync + PostgreSQL](Network-Sync-and-SQL)
 - [Config + Data](Config-and-Data-Files)

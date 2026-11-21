@@ -1,6 +1,6 @@
 # Admin / Server Guide
 
-Use an operator account; the player interface hides editor tools from ordinary players. Server-side checks also protect configuration and bank mutations.
+Use an operator account, or on **4.0.3 and later**, assign moderators only the management permissions they need. See [Permissions and Roles](Permissions-and-Roles) for role assignment commands, the permission-node reference and LuckPerms examples. Server-side checks protect configuration and bank mutations, including already-open editor sessions.
 
 **3.1 preview additions:** [Web Admin Panel](Web-Admin) and [Network Sync / PostgreSQL](Network-Sync-and-SQL), including setup examples and current screenshots/GIFs. These are opt-in dedicated-server features. The redesigned web panel includes reviewed settings forms and a separate **Accounts** section directly below **Network** for server-local username/password administration.
 

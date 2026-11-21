@@ -6,6 +6,7 @@ This mod's settings now live in **`config/cobblegacha/`** on client/server. Exis
 
 | File | Purpose |
 |---|---|
+| `permissions.json` | 4.0.3+: server-local Minecraft roles, permission overrides and UUID assignments. [Permissions and Roles](Permissions-and-Roles). |
 | `network-sync.json` | 3.1 preview: PostgreSQL connection and selected sync categories; Preview 12 adds `_help`, choices and examples. [Setup guide](Network-Sync-and-SQL). |
 | `server-admin.properties` | 3.1 preview: enable the local web panel and select its port. [Web Admin](Web-Admin). |
 | `web-admin-users.json` | Server-local web-admin accounts with salted password hashes; manage through **Accounts**. |
