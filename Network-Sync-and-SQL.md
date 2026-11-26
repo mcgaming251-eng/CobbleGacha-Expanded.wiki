@@ -60,7 +60,7 @@ With PostgreSQL enabled, bank balances, purchase/claim records and Prism usage c
 | `quests` | Quest definitions, schedules, rewards/budgets and reset epochs. |
 | `quest-progress` | Each player's daily, weekly, monthly and event objective progress. **Also enable `quests`.** |
 | `pity-history` | Global/Wish Type pity, thresholds, 50/50 guarantees, wish mode and retained pull history. |
-| `banners` | Banner pools, schedules, rotation, wish type, animation and artwork framing. |
+| `banners` | Banner pools, availability, schedules, rotation and saved schedule presets, wish type, animation and artwork framing. See [Banner Schedule](Banner-Schedule). |
 | `backgrounds` | Uploaded background images and their catalog. Enable alongside `banners` when using uploads. |
 | `prism` | Potential Prism prices, stock, IV settings and usage rules. |
 | `chest-loot` | Chest loot rules; each server resolves the rules against its own installed mods and loot tables. |

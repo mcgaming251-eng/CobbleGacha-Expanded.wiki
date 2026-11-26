@@ -1,0 +1,20 @@
+{
+  "version": "4.2.6",
+  "captured": "2026-11-27",
+  "source": "Actual Minecraft NeoForge 1.21.1 in-game framebuffer with demonstration schedule data",
+  "audio": "Silent",
+  "annotations": "L and R cursor markers identify the mouse button held during the recorded gesture.",
+  "server_changes": "None; examples demonstrate local editing and preset previews.",
+  "files": {
+    "availability.png": 530431,
+    "banner-browser.png": 527664,
+    "calendar.png": 275871,
+    "card-editor.png": 12862,
+    "edit-preset.gif": 510695,
+    "move-banner.gif": 301461,
+    "preset-preview.png": 213444,
+    "publish-review.png": 111278,
+    "resize-banner.gif": 414354,
+    "rotation.png": 229906
+  }
+}

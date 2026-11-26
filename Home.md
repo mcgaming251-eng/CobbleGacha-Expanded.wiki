@@ -1,4 +1,4 @@
-# CobbleGacha Expanded 4.0
+# CobbleGacha Expanded
 
 **Minecraft 1.21.1 · Fabric and native NeoForge · Java 21**
 
@@ -20,6 +20,10 @@ Build a collection through configurable Pokémon and item banners, earn wishes f
 - Optional PostgreSQL sharing and a web administration panel with separate sections and named accounts.
 - A craftable Raspberry Pi Pico Board, machine recipes, dye conversions and gacha-to-claw conversion.
 
+## Banner calendar and saved schedules in 4.2
+
+Plan lineups with the new [**Banner Schedule**](Banner-Schedule) calendar. Browse banners in a searchable grid, move cards with left-drag, resize with right-drag, manage Draft, Scheduled and Automatic availability, and preview or edit reusable presets before publishing. The guide includes fresh screenshots and gesture GIFs for the 4.2.5+ controls.
+
 ## Delegated administration in 4.0.3
 
 Give moderators access to banner creation/editing, shops, quests, machines and other tools without making them operators. See [Permissions and Roles](Permissions-and-Roles) for built-in roles, individual permissions, configuration and LuckPerms setup.
@@ -30,6 +34,7 @@ Give moderators access to banner creation/editing, shops, quests, machines and o
 |---|---|
 | [Quick Start](Quick-Start) | [Banner Editor](Banner-Editor) |
 | [Gacha and banners](Gacha-System-and-Banners) | [Banner rates, prices and item components](Banner-Customization) |
+| [Banner calendar walkthrough](Banner-Schedule) | [Rotation and saved presets](Banner-Schedule#save-and-reuse-presets) |
 | [Physical machines](Gacha-and-Claw-Machines) | [Machine directory and controls](Gacha-and-Claw-Machines#operator-controls) |
 | [Machine crafting](Machine-Crafting) | [Reward pools and default repair](Banner-Reward-Pools) |
 | [Cosmic Capture and Pack Opening](Pull-Cinematic-and-Reward-Cards) | [Background library](Banner-Backgrounds) |

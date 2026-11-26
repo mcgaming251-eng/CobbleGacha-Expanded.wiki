@@ -1,6 +1,6 @@
 # Banner Editor
 
-Open **Editor** from the wish screen using an operator account. The button is hidden for players without admin permission, and changes are validated by the server.
+Open **Editor** from the wish screen with an operator account or delegated editor permissions. Changes are validated by the server. See [Permissions and Roles](Permissions-and-Roles).
 
 ![Current banner editor and tool groups](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-editor.gif)
 
@@ -16,17 +16,19 @@ Select a banner on the left, then Edit, Start, Schedule, Duplicate, Stop or Prev
 4. Add Pokémon and items, assign rarity tiers, configure quantities and featured entries.
 5. Open **Backgrounds / Preview** for artwork and framing. [Modern and legacy settings](Banner-Backgrounds) are saved separately.
 6. Choose **Animation / Preview**: Cosmic Capture or Pack Opening. Preview rarity colours without spending wishes; Apply returns the choice to the draft.
-7. **Save Banner** publishes the draft. Cancel discards it. Starting or scheduling a banner controls when players can pull.
+7. Save the banner configuration. New and duplicated banners start as **Draft**; saving their configuration does not start them. Set availability and timing in [Banner Schedule](Banner-Schedule) when ready. Cancel discards unsaved builder edits.
 
 Pack Opening uses single pulls or five-pulls; Cosmic Capture uses single pulls or ten-pulls. The animation choice belongs to the banner, independently of the player's UI preference.
 
 See [Reward Pools](Banner-Reward-Pools), [Pity](Pity-and-Guarantee), [Quests](Quest-System), [Shop Editor](Shop-Editor), [Chest Loot](Chest-Loot-and-Simulator) and [Admin Banks](Rankings-and-Admin-Banks).
 
-## Automatic banner rotation
+## Banner scheduling and automatic rotation
 
-![Automatic banner scheduler](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/scheduler.gif)
+On 4.2.5 and later, open **Banner schedule** from the toolbar or Admin Tools. Its Calendar, Rotation and Presets sections provide drag-and-drop scheduling, right-drag resizing, a shared active-banner limit, bulk availability choices and saved lineup previews.
 
-Auto Scheduler Settings controls how many automatic banners are live, the upcoming queue size and automatic duration. Save or Refresh / Realign immediately realigns automatic live and upcoming banners. Manual schedules are separate.
+![Current banner calendar](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/calendar.png)
+
+Changes remain local until **Review changes → Publish schedule**. New and copied banners remain Draft until you change their availability. See the [full Banner Schedule guide](Banner-Schedule) for screenshots, movement and resize GIFs, automatic rotation settings and preset instructions. The earlier editor GIFs above predate the calendar redesign and may use older button labels.
 
 ## 4.0 customization
 

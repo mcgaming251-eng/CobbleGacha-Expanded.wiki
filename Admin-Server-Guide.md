@@ -12,10 +12,11 @@ Use an operator account, or on **4.0.3 and later**, assign moderators only the m
 2. Configure [banners and reward pools](Banner-Editor), including Epic/Ultra tiers, wish type, artwork and animation.
 3. Set [Global or Wish Type pity](Pity-and-Guarantee), and choose whether alternate wishes are enabled.
 4. Configure [quests, schedules and rewards](Quest-System).
-5. Set [shop offers](Shop-Editor) and [automatic shop management](Auto-Shop-Management).
-6. Review [chest-loot defaults and simulate structure chests](Chest-Loot-and-Simulator).
-7. Choose whether [public rankings](Rankings-and-Admin-Banks) are enabled. Admin bank lookup remains available when public rankings are disabled.
-8. Test a non-op account: single/multi pulls, pity crossings, guarantees, claim/reconnect persistence, stock limits, regional forms and storage-full refunds.
+5. Plan [banner availability, rotation and saved schedules](Banner-Schedule), then review and publish the lineup.
+6. Set [shop offers](Shop-Editor) and [automatic shop management](Auto-Shop-Management).
+7. Review [chest-loot defaults and simulate structure chests](Chest-Loot-and-Simulator).
+8. Choose whether [public rankings](Rankings-and-Admin-Banks) are enabled. Admin bank lookup remains available when public rankings are disabled.
+9. Test a non-op account: single/multi pulls, pity crossings, guarantees, claim/reconnect persistence, stock limits, regional forms and storage-full refunds.
 
 ## Player economy tools
 

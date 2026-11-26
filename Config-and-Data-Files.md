@@ -13,8 +13,8 @@ This mod's settings now live in **`config/cobblegacha/`** on client/server. Exis
 | `web-admin-security.jsonl` | Account-change activity, without credentials or hashes. |
 | `web-admin-activity.jsonl` | Reviewed web settings changes and reasons. |
 | `cobbleserverutils.json` | Main mod settings |
-| `cobbleserverutils-banners.properties` | Banners, pools and banner settings |
-| `cobbleserverutils-auto-rotation.properties` | Automatic banner rotation |
+| `cobbleserverutils-banners.properties` | Banners, pools, availability and explicit future schedules |
+| `cobbleserverutils-auto-rotation.properties` | Automatic rotation settings and named schedule presets. [Calendar guide](Banner-Schedule). |
 | `cobblegacha-shop.json` / `cobblegacha-auto-shop.json` | Custom offers / automatic shop |
 | `cobblegacha-daily.json` | Daily login rewards |
 | `cobblegacha-quests.json` | Quest definitions, rewards and schedules |

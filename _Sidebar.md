@@ -15,6 +15,7 @@
 - [Quest System](Quest-System)
 - [Daily Rewards](Daily-Rewards)
 - [Banner Editor](Banner-Editor)
+- [Banner Schedule](Banner-Schedule)
 - [Backgrounds + Uploads](Banner-Backgrounds)
 - [Rankings + Admin Banks](Rankings-and-Admin-Banks)
 - [Chest Loot + Simulator](Chest-Loot-and-Simulator)

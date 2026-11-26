@@ -55,7 +55,7 @@ All nodes start with `cobblegacha.`:
 | `banners.create` | Create and duplicate banners |
 | `banners.edit` | Save existing banner settings; reload/repair banner configuration |
 | `banners.delete` | Delete banners |
-| `banners.rotation` | Start, stop, extend, schedule and configure automatic rotation |
+| `banners.rotation` | Start, stop, extend and manage the [Banner Schedule](Banner-Schedule) calendar, availability, automatic rotation and presets |
 | `banners.backgrounds` | Upload background artwork |
 | `banners.balance` | Change rarity tier switches/weights and Wishprism pricing overrides |
 | `shop.edit` | Edit shops, Auto Shop and Potential Prism settings; reset purchase/use limits |

@@ -1,4 +1,22 @@
-# 4.0 Video and GIF Gallery
+# Feature Video and GIF Gallery
+
+## Banner scheduling in 4.2
+
+Actual 4.2.6 in-game menus with demonstration data, recorded on 27 November 2026. The silent GIFs show local editing; L/R cursor markers identify the held mouse button. See [Banner Schedule](Banner-Schedule) for the complete walkthrough.
+
+### Move and align a banner
+
+![Left-drag to move and align a scheduled banner](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/move-banner.gif)
+
+### Resize without changing the start
+
+![Right-drag to extend and shorten a scheduled banner](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/resize-banner.gif)
+
+### Edit a reusable lineup
+
+![Preview and rearrange a saved schedule in its separate editor](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/edit-preset.gif)
+
+## 4.0 machine and feature recordings
 
 Captured in Minecraft on **16 November 2026**. Actual gameplay and menus in an isolated demonstration world; example rates and stock are not balance recommendations. The video and GIFs are silent, with no OS cursor or desktop-control overlay.
 
