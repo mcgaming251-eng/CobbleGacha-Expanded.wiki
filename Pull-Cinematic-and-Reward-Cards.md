@@ -1,32 +1,21 @@
-# Pull Cinematic and Reward Cards
+# Wish animations and cards
 
-Choose an animation **per banner** in **Edit/Create Banner → Animation / Preview**. Preview is free and changes only the local draft until you apply it and save the banner.
+Each banner has its own animation. Operators can open `/gachabanner editor`, select a banner and preview its animation before saving.
 
-## Cosmic Capture
+![Three wish animations side by side at the end of the sequence](https://raw.githubusercontent.com/mcgaming251-eng/CobbleGacha-Expanded/main/docs/gacha-time/wishes.gif)
 
-The original cosmic wish descends through a star field and capture effects. Modern results have a separate full-screen background and rarity-colored card grid, without the old menu tabs underneath.
+| Animation | Multi-pull | What happens |
+| --- | --- | --- |
+| Cosmic Capture | ×10 | A meteor falls and rewards rise from the crater. |
+| Astral Loom | ×10 | A crystal breaks apart and rewards appear on a holographic deck. |
+| Card Opening | ×5 | A foil pack tears open. Flip through the cards one at a time. |
 
-![Cosmic Capture cinematic](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/cosmic-pull.gif)
+![Opening a five-card pack and inspecting Eevee](https://raw.githubusercontent.com/mcgaming251-eng/CobbleGacha-Expanded/main/docs/gacha-time/cards.gif)
 
-![Cosmic reward cards revealed](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/cosmic-results.gif)
+## What stays in the gallery?
 
-## Pack Opening
+The opening animation controls how you see a pull. Your **gacha mode** determines whether you have Pokémon cards, companion cards, both or neither. Winning a Pokémon or companion on a banner unlocks its card regardless of the animation.
 
-Single pulls and **five-pulls** use an animated wrapper. Pressure builds, the top seal detaches, then cards burst out and settle into a stack. Reveal the top card, then move it aside for the next.
+Open **Card Gallery → Rewards** to claim earned pulls. If a caught Pokémon is still grey, ask whether the server counts catches. By default, only banner wins count. Operators can change this under **Server administration → Server settings → Card collection**.
 
-| Highest reward in the pull | Pack treatment |
-|---|---|
-| Common / Rare | Blue |
-| Epic | Violet |
-| Ultra | Gold |
-| Legendary | Crimson |
-
-The pack treatment follows the **highest reward rarity**, not the wish type. The four sequences have different movement/effects. Individual cards use their own reward rarity and card artwork, separately from wrapper textures.
-
-![Pack Opening animation preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pack-preview.gif)
-
-![Sequential stacked reward cards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pack-stack.gif)
-
-The mod includes an original upbeat music loop and reveal effects; Minecraft's Master/Music settings apply. The overview video uses that original music as an edited soundtrack; wiki GIFs are silent.
-
-Rewards, charges, pity and delivery remain server-authoritative. Skip/reveal controls change presentation only.
+[Collection rules and rewards](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/CARD-COLLECTION.md) · [All gameplay GIFs](Feature-GIF-Gallery) · [Wiki home](Home)
