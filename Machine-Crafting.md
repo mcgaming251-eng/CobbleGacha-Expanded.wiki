@@ -1,8 +1,6 @@
 # Machine Crafting
 
-**4.0 · Crafting table recipes**
-
-![Actual crafting-grid previews](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/crafting.png)
+**Gacha Time! 1.0 · Crafting table recipes**
 
 ## Raspberry Pi Pico Board
 

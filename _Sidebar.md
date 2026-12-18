@@ -4,6 +4,8 @@
 
 - [Home](Home)
 - [Quick Start](Quick-Start)
+
+- [Player settings](Player-Settings)
 - [Compatibility + Updating](Compatibility-and-Updating)
 - [GIF Gallery](Feature-GIF-Gallery)
 - [FAQ](FAQ)

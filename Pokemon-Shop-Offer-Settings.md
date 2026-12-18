@@ -1,9 +1,8 @@
 # Pokémon Shop Offer Settings
 
-![Advanced Pokemon delivery controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pokemon-settings.gif)
+![Pokemon offer settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/pokemon-offer-settings.png)
 
-
-Custom Pokémon shop offers have a dedicated advanced editor.
+From a [Pokémon offer](Shop-Editor), open **Pokémon editor**. Check the delivery mode before setting form, nature, ability, held item, gender and appearance. Enter an IV from **0 to 31** to fix that stat or leave it blank for a fresh roll.
 
 Configurable fields include:
 

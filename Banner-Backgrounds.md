@@ -1,10 +1,18 @@
 # Banner look and custom images
 
-Open the [Banner Editor](Banner-Editor), create or edit a banner and choose **Banner look**. The 1.0 editor separates two picture placements. The old interface toggle is gone.
+Open the [Banner Editor](Banner-Editor), create or edit a banner and choose **Change look** under **Banner look**. The 1.0 editor separates two picture placements. The old interface toggle is gone.
 
 ![Full-screen scenery behind the same featured rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/banners.gif)
 
 ## Choose and frame artwork
+
+For the full scene, pick **Player’s choice** to respect [Display settings](Player-Settings) or choose a specific background. Check the lighting against your featured models.
+
+![Menu background](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/menu-background.png)
+
+Use **Banner picture** to review the smaller list and tab previews. Keep the focal point visible in both selected and unselected states.
+
+![Banner picture](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/banner-picture.png)
 
 | Placement | Where it appears | Choices |
 | --- | --- | --- |

@@ -26,9 +26,11 @@ The featured/non-featured selection is made once and reused for validation and d
 
 ## Admin configuration
 
-![Global and Wish Type pity settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/pity-settings.gif)
+![Pity and wish settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/pity-and-wish-settings.png)
 
-Pity thresholds are configurable from the Banner Editor's pity settings. Keep production values backed up before experimenting.
+![Banner details](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/banner-details.png)
+
+Use **Menu → Editor → Pity settings**. Check **Wish types** and **Pity sharing** first. Set thresholds under **Global**, then select Gacha, Solar, Lunar or Verdant. Leave **Use global thresholds** enabled to inherit the global values. Keep production values backed up before experimenting.
 
 ## Global or Wish Type sharing
 

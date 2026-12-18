@@ -4,7 +4,7 @@ There are four pull currencies: **Gacha Wish**, **Solar Wish**, **Lunar Wish** a
 
 The three other banks are **Wishstone**, **Wishlight** and **Wishprism**. Wishstone is an account currency earned from quests; convert **160 Wishstone into one wish** of your chosen enabled type.
 
-![Wishstone converter with wish selection](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/converter.gif)
+![Choosing a wish in the Wishstone converter](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/wishstone-converter.gif)
 
 Right-click physical wish, Wishlight or Wishprism items to deposit them. The player interface displays the selected wish balance; the bank is persistent across reconnects. Physical inventory items and stored bank funds are separate; [rankings](Rankings-and-Admin-Banks) compare stored funds only.
 

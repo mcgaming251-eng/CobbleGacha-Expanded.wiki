@@ -66,7 +66,7 @@ Every quest has a **Gacha mode** setting in the workshop. "Every mode" means it 
 
 - Ready-made quests that were never changed become the Cobblemon set.
 - Quests that were changed or made by the administrator stay as they are, in every mode.
-- Deleted ready-made quests are not added again. **Budget and resets > Ready-made quests** can bring back missing ones.
+- Deleted ready-made quests are not added again. **Budget and resets → Ready-made quests → Restore missing** can bring back missing ones.
 - The old file is kept next to the new one as `cobblegacha-quests.before-mode-presets.json`.
 
 ## Supported Quest Objectives
@@ -166,7 +166,7 @@ Alias:
 
 ## Quest Editor
 
-The in-game Quest Editor allows operators to manage quest definitions without manually editing files.
+Open **Menu → Editor → Quests** to manage quests in **Quest workshop**. Use **Timetable** for rotation times and **Budget and resets** for changes that affect multiple quests.
 
 Administrators can:
 
@@ -204,7 +204,7 @@ Quest weight controls how likely an enabled quest is to be selected relative to 
 
 ## Monthly Reward Budget
 
-The Quest Editor includes a **Monthly Reward Budget** tool under the rewards/reset area.
+The Quest Editor includes a **Monthly Reward Budget** tool under **Budget and resets → Set the budget**.
 
 It can rebalance the Wishstone value of recurring Daily, Weekly, and Monthly quests around a selected monthly target.
 
@@ -240,7 +240,7 @@ The Quest Editor provides two separate server-wide reset operations.
 
 Keeps player quest progress but clears claim state so completed quests can be claimed again.
 
-### Reset All Quests + Claims
+### Start all quests over
 
 Clears quest progress and claim state across all quest durations.
 
@@ -284,9 +284,9 @@ This allows add-on forms such as Starlight Fusion Pokémon to be selected and pr
 
 ## Current editor and typed wish rewards
 
-The editor recordings below show the earlier layout. In 1.0, open the Quest Workshop and select the quest’s gacha mode first.
+Open **Menu → Editor → Quests**. On the **Quests** tab in **Quest workshop**, choose **+ New quest** or an existing quest. Check its gacha mode before changing objectives. Use **Save all** to publish draft edits.
 
-![Quest workshop and typed wish rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quest-editor.gif)
+![Quest workshop](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/quest-workshop.png)
 
 Use the Objective, Filters, Rewards and Quest Schedule tabs. Objective selection is grouped into categories with icons. Known filter choices use selectors; custom values include explanatory help. For Pokémon objectives, all filters must match. For other objectives, see [Quest Filters](#quest-filters).
 
@@ -296,10 +296,10 @@ The default recurring setup selects **four daily**, **ten weekly** and **ten mon
 
 ### Reward budget and reset tools
 
-![Monthly reward budget preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/quest-budget.gif)
+![Quest budget and resets](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/quest-budget-and-resets.png)
 
-Rewards / Reset opens the **30–240 wishes per reference month** slider. It previews payouts across 30 daily rotations, four weekly rotations and one monthly set, using enabled recurring quests and rotation counts. Apply updates the draft; Save All publishes it. This replaces direct wishes and Wishstone on those recurring quests. Item, Pokémon, Wishlight, Wishprism and Event rewards remain additional to the budget. Reapply after changing the recurring pool if you want a fresh balance.
+**Budget and resets → Set the budget** opens the **30–240 wishes per reference month** slider. It previews payouts across 30 daily rotations, four weekly rotations and one monthly set, using enabled recurring quests and rotation counts. Apply updates the draft; Save All publishes it. This replaces direct wishes and Wishstone on those recurring quests. Item, Pokémon, Wishlight, Wishprism and Event rewards remain additional to the budget. Reapply after changing the recurring pool if you want a fresh balance.
 
-**Reset reward claims** keeps progress but lets completed quests be claimed again. **Reset all quests + claims** clears progress and claim eligibility for everyone, including offline players and Event quests. Both require a second click; already delivered rewards are never removed. These actions are immediate, unlike draft settings.
+**Reset reward claims** keeps progress but lets completed quests be claimed again. **Start all quests over** clears progress and claim eligibility for everyone, including offline players and Event quests. Both require a second click; already delivered rewards are never removed. These actions are immediate, unlike draft settings.
 
-Global Schedule controls the overall reset/rotation setup. An individual quest's Quest Schedule controls its own window. Configure them separately rather than treating the global schedule as that quest's enable switch.
+**Timetable** controls the overall reset/rotation setup. An individual quest's Quest Schedule controls its own window. Configure them separately rather than treating the global schedule as that quest's enable switch.

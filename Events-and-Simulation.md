@@ -1,13 +1,12 @@
 # Events and banner simulation
 
-![Choosing a banner and reviewing the calendar](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/editor.gif)
-
+![Server administration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/server-administration.png)
 
 Minecraft 1.21.1, Fabric and native NeoForge. Install matching client/server versions.
 
 ## Open the tools
 
-Open **Editor > Admin Tools > Event Manager** or **Banner Simulator**. The existing player-bank controls are now in that Admin Tools hub alongside the machine directory.
+Open **Menu → Editor → Admin tools**. In **Server administration**, choose **Server events** for event bundles or **Test banner odds** to simulate pulls.
 
 Commands:
 
@@ -19,6 +18,8 @@ Commands:
 The web administration panel also has **Events** and **Banner simulator** sections. Web mutations use the existing review-and-reason dialog.
 
 ## Event bundles
+
+![Event manager](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/event-manager.png)
 
 An event stores a reusable snapshot of selected settings:
 
@@ -70,6 +71,10 @@ This also applies to Shop bundles if either custom Shop or Auto Shop settings ar
 
 ## Banner simulator
 
+Choose a saved banner, enter the number of pulls and select **Run test**. This spends no wishes and awards no prizes.
+
+![Test banner odds](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/test-banner-odds.png)
+
 Select any saved active or inactive banner and choose **1,000**, **10,000** or **100,000** pulls. Batch sizes are **1**, **5** and **10**.
 
 The simulator uses the server's saved rarity switches/weights, effective pity thresholds, reward pools, rate-up settings and supported per-Pokemon shiny overrides. Save editor changes before testing.
@@ -87,6 +92,10 @@ Disabled tiers do not roll or gain pity. A disabled Rare tier also suppresses th
 The simulator validates enabled prize pools. Missing species, unavailable mod items or invalid quantities produce warnings instead of fabricated results. Empty inherited pools with runtime fallback chains are flagged for explicit configuration; those fallback chains are not estimated. This is a configuration model, so third-party reward callbacks are not executed.
 
 Simulation uses independent counters and a separate random generator on a bounded worker queue. It does not spend wishes, grant rewards, change real pity/guarantees/history, complete quests, alter rankings or create Pokemon. Observed percentages vary with sample size and include the configured pity/guarantee effects.
+
+In this example, **Miner’s Cache** was tested with 10,000 pulls. Compare the results with the saved banner settings. A different seed can change the observed counts.
+
+![Banner test results](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/banner-test-results.png)
 
 ## Permissions
 

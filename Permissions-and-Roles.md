@@ -1,6 +1,6 @@
 # Permissions and Roles
 
-**Requires CobbleGacha Expanded 4.0.3 or later · Fabric and NeoForge · Minecraft 1.21.1**
+**Gacha Time! 1.0 · Fabric and NeoForge · Minecraft 1.21.1**
 
 Give moderators access to selected parts of CobbleGacha using individual permissions. Moderators do not need Minecraft operator status. These permissions control in-game tools; web-panel accounts remain separate full-administration accounts.
 

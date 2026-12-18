@@ -1,9 +1,8 @@
 # Auto Shop Management
 
-![Automatic shop and weekly stock controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/auto-shop.gif)
+![Auto shop management](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/auto-shop-management.png)
 
-
-Auto Shop Management controls the shop behavior generated from live Limited banners.
+Open **Menu → Editor → Shop editor → Auto shop management** to configure automatic offers for live limited banners.
 
 ## Settings
 
@@ -28,7 +27,9 @@ Changing the configured refresh day starts a fresh weekly stock cycle so the old
 
 The manual reset button clears player purchase counts but **does not move the existing refresh timer**.
 
-## 4.0 wish economy controls
+## Wish purchase rules
+
+Open **Wish purchase rules** in Auto shop management to configure the built-in offers.
 
 Set each built-in wish offer's price and per-player purchase limit. Shared Wishlight and Wishprism wish budgets can cap purchases across wish types, so players cannot multiply a desired cap by switching to another wish. Both an offer limit and its shared budget apply. A limit/budget of **0 means unlimited**.
 

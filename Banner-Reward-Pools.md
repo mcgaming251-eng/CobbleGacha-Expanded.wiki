@@ -4,9 +4,17 @@ Banner pools define what a pull can select after the rarity tier has been chosen
 
 ## Pokémon rewards
 
+Open **Menu → Editor**, select the banner and choose **Edit**. The tabs on the right separate **Pokémon**, **Entities** and **Items**. Check the rarity and rate-up state of each entry before using **Check banner**.
+
+![Edit banner](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/edit-banner.png)
+
 Pokémon entries can be assigned to rarity pools and can participate in limited-banner featured/rate-up rules.
 
 ## Item rewards
+
+Use **Items** to edit item prizes. On a live banner, open **Rewards** from the wish screen to check what players see.
+
+![Reward pools](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/reward-pools.png)
 
 Item rewards support quantity ranges.
 

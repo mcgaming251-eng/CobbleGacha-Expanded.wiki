@@ -1,16 +1,16 @@
 # Network Sync and PostgreSQL
 
-**4.0 optional feature · Fabric and NeoForge · Minecraft 1.21.1**
+**Optional feature · Fabric and NeoForge · Minecraft 1.21.1**
 
 Connect multiple dedicated Minecraft servers to one PostgreSQL database to share CobbleGacha banks and selected settings/progress. A Velocity plugin is not required. A proxy can route players, but CobbleGacha servers communicate through PostgreSQL. Use matching mod versions and consistent player UUIDs on every server.
 
-![In-game status showing all eleven categories](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/game-sync-status.png)
+![Server sync status](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/server-sync-status.png)
 
 ## Where to configure it
 
 Start the updated dedicated server once. It generates **`config/cobblegacha/network-sync.json`**. Stop the server, edit that file, then restart. Web settings are separate in `server-admin.properties`.
 
-From Preview 12, the JSON includes a **`_help` reference block** describing every field and category. The actual settings are below it. Editing an example inside `_help` does not enable it: copy the desired category names into the real `settingsToSync` array. Existing values are preserved when the help block is added.
+The JSON includes a **`_help` reference block** describing every field and category. The actual settings are below it. Editing an example inside `_help` does not enable it: copy the desired category names into the real `settingsToSync` array. Existing values are preserved when the help block is added.
 
 [Download the full default JSON with inline help](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/examples/network-sync.example.json)
 
@@ -82,13 +82,9 @@ If two old servers already have different balances for the same players, reconci
 
 ## Checking sync status
 
-![Opening and refreshing Sync Status in Minecraft](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/game-sync-guide.gif)
-
 Open **Sync Status** in the Banner Editor toolbar. The window lists PostgreSQL enabled, settings sync enabled, selected categories and each category's last successful check. **Refresh** requests a new snapshot; **Close** returns to the editor.
 
 The [web admin panel](Web-Admin) has the same status window, with full dates/times and a scrollable category list.
-
-![Web sync status](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/network31/web-sync-status.png)
 
 Configuration changes normally reach other servers within a few seconds. Player progress is read when used. Conflicting editor saves are rejected; reopen the editor and review the latest values. Overlapping player operations are locked to prevent concurrent changes.
 
@@ -107,7 +103,3 @@ Configuration changes normally reach other servers within a few seconds. Player 
 Stop servers before changing storage mode or network names. Switching back to file storage uses local copies, which can be older than SQL. Export/reconcile first. Original banner/pity config files are saved under `config/cobblegacha/local-before-sync` while shared versions are active.
 
 Back up the **whole PostgreSQL database**, including shared documents and backgrounds, as well as worlds/config. Test a restore before relying on it for production.
-
-## About the media
-
-Captured from the working Fabric test setup on **13 November 2026**. The in-game GIF is a short sequence of real screenshots showing editor → status → refreshed status → editor; it is a navigation guide rather than a continuous video. Minecraft's own screenshots exclude the OS cursor and computer-control glow. Values and times are test examples. The web captures use an empty example search to avoid publishing player records.

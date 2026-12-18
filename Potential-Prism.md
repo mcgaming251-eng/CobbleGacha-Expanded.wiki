@@ -1,9 +1,8 @@
 # Potential Prism
 
-The earlier recording shows the dedicated Prism button. In 1.0, use the Item editor.
+Open **Menu → Editor → Item editor → Potential Prism**. The other tabs configure [Star Fragments and revival](Constellations).
 
-![Potential Prism server configuration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/prism-settings.gif)
-
+![Potential prism settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/potential-prism-settings.png)
 
 By default, Potential Prism upgrades one random non-perfect IV on a party Pokémon to **31**. Operators can change the target IV, stats upgraded per use, prism cost, stat-selection rule and per-player use limits from **Editor → Item editor**. Built-in shop prices and stock are configurable independently.
 

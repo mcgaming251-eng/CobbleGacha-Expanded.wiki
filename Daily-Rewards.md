@@ -4,14 +4,13 @@ Open **Daily reward** from the menu, claim the available reward and continue. A 
 
 ![Claiming a daily reward](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/daily-claim.gif)
 
-![Current daily reward configuration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/daily-rewards.gif)
-
+![Daily reward settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/daily-reward-settings.png)
 
 Daily Rewards have a dedicated server-side configuration screen.
 
 ## Enable / disable
 
-The Daily Reward system can be enabled or disabled from Daily Reward Settings.
+Open **Menu → Editor → Daily rewards**. Toggle **Daily reward**, use **+ Add item** to expand the pool and choose **Save settings** after making changes.
 
 When disabled, the server rejects daily claims. Existing daily/streak data is preserved so the feature can be re-enabled later.
 

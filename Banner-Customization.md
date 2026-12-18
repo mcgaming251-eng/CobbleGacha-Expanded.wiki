@@ -1,18 +1,18 @@
 # Banner Rarity, Prices and Custom Items
 
-**4.0 · Open the operator Banner Editor and edit a banner.**
+**Menu → Editor → select a banner → Edit**
 
 ## Per-banner rarity weights
 
-![Rarity weights](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/rates.png)
+![Rarity chances](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/rarity-chances.png)
 
-Open **Rarity weights / Shop prices** and use the rarity tab. Enable the banner override to set Common, Rare, Epic, Ultra and Legendary weights. Values are relative and can include decimals: weights 70, 20, 7, 2.5 and 0.5 total 100, so the ordinary weighted selection has corresponding percentages. Other totals are normalized automatically. Keep at least one positive weight.
+Open **Rarity weights and shop prices** and choose **Rarity chances**. Enable the banner override to set Common, Rare, Epic, Ultra and Legendary weights. Values are relative and can include decimals: weights 70, 20, 7, 2.5 and 0.5 total 100, so the ordinary weighted selection has corresponding percentages. Other totals are normalized automatically. Keep at least one positive weight.
 
 Disabling the override uses the existing server defaults. **Pity and featured guarantees still apply**; a zero ordinary weight does not turn off a guaranteed rarity. A banner also needs suitable rewards in its pools. Save to publish both tuning tabs. Test changes with an isolated banner before applying production economy changes.
 
 ## Rate-up Pokémon Wishprism prices
 
-![Rate-up-only individual overrides](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/prices.png)
+![Featured Pokémon prices](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/featured-pokemon-prices.png)
 
 Automatic shop generation remains automatic. The **Wishprism Pokémon prices** tab only lists that banner's **rate-up Pokémon**, since these generate the automatic shop offers. Short and namespaced species IDs are treated consistently, avoiding duplicate entries.
 

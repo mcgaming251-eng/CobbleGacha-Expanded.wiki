@@ -10,7 +10,7 @@ Earn wishes from quests, pick a banner and open your first pack. Play with Minec
 
 | Topic | Walkthroughs |
 | --- | --- |
-| Getting started | [Quick Start](Quick-Start) · [Compatibility + Updating](Compatibility-and-Updating) · [GIF Gallery](Feature-GIF-Gallery) · [FAQ](FAQ) |
+| Getting started | [Quick Start](Quick-Start) · [Player settings](Player-Settings) · [Compatibility + Updating](Compatibility-and-Updating) · [GIF Gallery](Feature-GIF-Gallery) · [FAQ](FAQ) |
 | Wishes and rewards | [Gacha + Banners](Gacha-System-and-Banners) · [Wish animations and results](Pull-Cinematic-and-Reward-Cards) · [Card Gallery and rewards](Card-Gallery) · [Constellations](Constellations) · [Pity + Guarantee](Pity-and-Guarantee) · [Wish Bank + Currencies](Wish-Bank-and-Currencies) · [Wish Exchange](Wish-Exchange) · [Potential Prism](Potential-Prism) · [Quest System](Quest-System) · [Daily Rewards](Daily-Rewards) · [Rankings and player banks](Rankings-and-Admin-Banks) |
 | Prize arcade | [Gacha + Claw Machines](Gacha-and-Claw-Machines) · [Machine Crafting](Machine-Crafting) |
 | Banner management | [Default banner sets](Default-Banners) · [Banner Editor](Banner-Editor) · [Banner Rates, Prices + Items](Banner-Customization) · [Banner Reward Pools](Banner-Reward-Pools) · [Banner look and uploads](Banner-Backgrounds) · [Banner Schedule](Banner-Schedule) · [Events and simulator](Events-and-Simulation) |
@@ -23,13 +23,13 @@ Earn wishes from quests, pick a banner and open your first pack. Play with Minec
 - **Setup** now controls which items, Pokémon and companions can appear. Changing modes also switches the active quest board. [See the mode rules](Quest-System#quests-for-each-gacha-mode).
 - **Wish History** stores up to 500 pulls for each wish type. Filter by rarity to find an earlier drop. [Explore the wish menu](Gacha-System-and-Banners).
 - **Banner look** has separate artwork for the menu and the banner tab. [Frame a custom picture](Banner-Backgrounds).
-- **Server settings** brings collection rules, backups and the activity log together. [Check staff access](Permissions-and-Roles) before delegating changes.
+- **Server administration** has separate entries for **Server settings** and **Activity log**. [Check staff access](Permissions-and-Roles) before delegating changes.
 
 ## Make your first wish
 
 Press **G** or type `/gacha`. Open **Quests** to earn wishes, then pick a live banner. Check its featured rewards, odds and pity counter under **Details** before spending. Waiting for a favourite? Check **Upcoming** and use `/gacharemind` for a reminder.
 
-![Cosmic Capture, Astral Loom and Card Opening in action](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/wishes.gif)
+![Inspecting a banner, its reward pool and a Pokémon’s stats](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/player-demo.gif)
 
 [Install and choose a mode](Quick-Start) · [Compare the three animations](Pull-Cinematic-and-Reward-Cards) · [Wishes and currencies](Wish-Bank-and-Currencies)
 
@@ -47,9 +47,9 @@ Press **G** or type `/gacha`. Open **Quests** to earn wishes, then pick a live b
 
 ## Run your own events
 
-Start with **Server administration → Gacha setup**. Choose a mode, then open **Default banners** to select compatible sets from 97 banners across 22 themes. Use the editor to choose featured rewards and the calendar to schedule a run.
+Open **Menu → Editor → Admin tools** and choose **Gacha setup**. Choose a mode, then open **Default banners** to select compatible sets from 97 banners across 22 themes. Use the editor to choose featured rewards and the calendar to schedule a run.
 
-![Selecting a featured banner and planning its schedule](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/editor.gif)
+![Selecting a featured banner and planning its schedule](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/banner-editor.png)
 
 | I want to… | Guide |
 | --- | --- |
@@ -76,8 +76,8 @@ Choose from ten gacha machines and ten claw machines. A player can stock a cabin
 
 ## Plan a server event
 
-For a weekend banner, place it on the [calendar](Banner-Schedule), drag its right edge with the right mouse button to adjust the duration and review the schedule before publishing. For a recurring event with its own quests and shop, use [event bundles](Events-and-Simulation). Grant the relevant [staff permissions](Permissions-and-Roles) before handing control to a moderator.
+For a weekend banner, place it on the [calendar](Banner-Schedule), right-drag anywhere on its card horizontally to adjust the duration and review the schedule before publishing. For a recurring event with its own quests and shop, use [event bundles](Events-and-Simulation). Grant the relevant [staff permissions](Permissions-and-Roles) before handing control to a moderator.
 
-![Moving a scheduled banner](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/move-banner.gif)
+![Schedule demo](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/schedule-demo.gif)
 
-The recordings use a demonstration world. Rewards, balances and odds vary by server. Older walkthroughs show the controls from the version in which they were recorded.
+The recordings use a demonstration world. Rewards, balances and odds vary by server.

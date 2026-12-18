@@ -28,6 +28,10 @@ For companions, install a supported mod for your loader, such as Gacha Odyssey o
 
 ## Your first pull
 
+Use **Menu** on the wish screen to find **Shop**, **Quests**, **Upcoming** and [Settings](Player-Settings). The lower row includes **History** and **Daily reward**. Available tools depend on your permissions and server mode.
+
+![Main menu](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/main-menu.png)
+
 1. Press **G** or enter `/gacha`. Open **Quests**, complete a task and claim the reward.
 2. Select a live banner that accepts your wish type. Open **Details** to check the reward pool and rates.
 3. Choose a single wish or the [multi-pull for that banner](Pull-Cinematic-and-Reward-Cards). Use **History** to find a recent result by rarity.

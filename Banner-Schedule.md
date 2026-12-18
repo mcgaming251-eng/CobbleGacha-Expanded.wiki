@@ -1,14 +1,8 @@
 # Banner Schedule
 
-**Gacha Time! 1.0** adds **Stop banner** to the calendar. For a new server, first enable [default sets](Default-Banners). For multi-part events, see [Events and simulation](Events-and-Simulation). The calendar walkthrough below uses the 4.2 controls.
+Enable [default sets](Default-Banners) first. Use the calendar for start times and durations, **Rotation** for automatic slots and **Presets** for reusable lineups. For coordinated quests and shops, see [Server events](Events-and-Simulation).
 
-**Gacha Time! 1.0** adds **Stop banner** to the calendar. For a new server, first enable [default sets](Default-Banners). For multi-part events, see [Events and simulation](Events-and-Simulation). The calendar walkthrough below uses the 4.2 controls.
-
-Plan banner lineups on a calendar, control automatic rotation, and save reusable schedules.
-
-**For 4.2.5 and later · Fabric and NeoForge · Minecraft 1.21.1.** The calendar arrived in 4.2; this guide shows the updated move and resize controls. Images and GIFs were captured from the **4.2.6 in-game UI** with demonstration data on 27 November 2026.
-
-![Banner calendar with four parallel tracks](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/calendar.png)
+![Day schedule](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/day-schedule.png)
 
 ## Open the calendar
 
@@ -35,11 +29,13 @@ The left navigation has three sections:
 
 Adding or editing a card changes your local plan. **The server schedule changes only when you publish.**
 
-![Searchable banner browser with artwork and matching filter counts](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/banner-browser.png)
+![Add banner](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/add-banner.png)
 
 The browser shows multiple banners at once. Scroll with the mouse wheel or drag its scrollbar. If you have more than four parallel tracks, scroll the calendar to view the remaining tracks.
 
 ## Move and resize cards
+
+![Schedule demo](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/schedule-demo.gif)
 
 | Gesture | Result |
 |---|---|
@@ -53,17 +49,11 @@ The browser shows multiple banners at once. Scroll with the mouse wheel or drag 
 
 The full card follows the proposed position while you drag. Nearby start and end times snap together, and an **Aligned** guide marks the matching edge. This makes it easier to place one banner immediately after another or line up banners on parallel tracks.
 
-![Left-dragging a banner onto another track and aligning it with the end of its neighbour](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/move-banner.gif)
-
-*The L marker identifies the held left mouse button. The example stays local until published.*
+![Week schedule](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/week-schedule.png)
 
 ### Change the length
 
 Right-drag a card to change its end time. Its start and track stay fixed, and the status line previews the proposed duration and times. You can begin the gesture anywhere on the card; you do not need to grab a tiny edge handle.
-
-![Right-dragging first extends a banner and then shortens it without moving its start](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/resize-banner.gif)
-
-*The R marker identifies the held right mouse button. Here the banner expands and then contracts while retaining its 02:00 UTC start.*
 
 Day view uses **15-minute** drag steps. Week view uses **one-hour** steps. Shift gives **one-minute** control in Day view and **15-minute** control in Week view. Magnetic snapping can match a neighbouring boundary exactly even when that boundary is between grid steps.
 
@@ -73,9 +63,11 @@ A move between tracks without horizontal movement preserves the original exact s
 
 Left-click a card to open the focused editor. Enter the start in **`YYYY-MM-DD HH:MM`** format, set the duration in hours, and choose a track. Decimals are supported: `0.5` means 30 minutes. Choose **Save card** to update your plan or **Remove** to remove that future card without deleting the banner definition.
 
-![Exact UTC start, duration and track controls](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/card-editor.png)
+![Edit calendar card](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/edit-calendar-card.png)
 
 ### Invalid positions and running banners
+
+To end a live banner early, select it and use **Stop banner**. To change a future run, edit its card and review the plan before publishing.
 
 A red preview explains a conflict before you release. Dropping in an invalid position keeps the original card unchanged. Two cards cannot overlap on the same track; use another track for simultaneous banners, within the active limit.
 
@@ -85,7 +77,7 @@ A manually running banner occupies capacity until its current end time and canno
 
 Open **Rotation** to control how ready automatic banners fill free places between explicit scheduled events.
 
-![Automatic rotation settings and banner availability management](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/rotation.png)
+![Automatic rotation](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/automatic-rotation.png)
 
 | Setting | What it controls |
 |---|---|
@@ -102,7 +94,7 @@ Explicit schedules reserve capacity when automatic previews are calculated. Lowe
 
 Choose **Manage banners** to select one or more banners and set their availability together.
 
-![Availability grid with All, Ready and Drafts filters and bulk mode buttons](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/availability.png)
+![Banner availability](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/banner-availability.png)
 
 | Availability | Behaviour |
 |---|---|
@@ -126,13 +118,13 @@ If every banner is ready, **All and Ready correctly show the same list**. Their 
 
 Open **Presets** and select a saved schedule. The right panel previews its cards and parallel tracks before you load it. Scroll inside the preview to see additional tracks if needed.
 
-![Saved schedule library with calendar preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/preset-preview.png)
-
 Selecting a preset for preview does not replace your working calendar or change the live server schedule.
 
 ### Create or edit a preset
 
-Choose **Create preset** and select a starting point:
+![Create preset](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/create-preset.png)
+
+Choose **Create preset** and select a starting point.
 
 | Starting point | Contents |
 |---|---|
@@ -144,7 +136,7 @@ You can also select a saved preset and choose **Edit copy**.
 
 In the dedicated preset editor, add, move, resize or remove cards using the same calendar controls. Arrange the lineup, enter its name, then choose **Save preset**. Add at least one banner before saving.
 
-![Opening Edit copy, rearranging a preset and entering a new name before saving](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/edit-preset.gif)
+![Preset editor](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/preset-editor.png)
 
 *This example shows the separate preset workspace. Saving a preset stores the reusable lineup without publishing the live schedule.*
 
@@ -162,7 +154,7 @@ The first card is moved **five minutes into the future**, and subsequent cards k
 
 ## Review and publish
 
-![Schedule review showing fixed events, active limit and availability changes](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/schedule42/publish-review.png)
+![Publish schedule](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/publish-schedule.png)
 
 The review summarises fixed events, the active limit, automatic rotation and availability changes. **Publish schedule** replaces the server's future schedule with the reviewed plan.
 
@@ -184,8 +176,4 @@ For a network using shared settings, schedules, rotation settings and presets ar
 
 **I have more tracks than I can see.** Scroll the calendar or drag its vertical scrollbar. The active limit controls the number of tracks.
 
-## About the media
-
-These are actual 4.2.6 Minecraft UI captures with example banners, times and settings, recorded on **27 November 2026**. The GIFs are silent. L/R cursor markers identify the mouse button held during a gesture. Examples demonstrate local editing; no live server schedule was published during recording. Captured values are examples, not recommended server balance settings.
-
-[Banner Editor](Banner-Editor) · [Permissions and Roles](Permissions-and-Roles) · [Feature GIF Gallery](Feature-GIF-Gallery)
+[Banner Editor](Banner-Editor) · [Permissions and Roles](Permissions-and-Roles) · [Gameplay gallery](Feature-GIF-Gallery)

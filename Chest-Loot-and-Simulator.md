@@ -1,8 +1,10 @@
 # Chest Loot and Simulator
 
-Open **Banner Editor → Chest Loot**, beside Shop Editor and Quests. Requires OP level 2. Rules add items to newly generated loot; normal chest pools remain intact and filled chests are not refilled.
+Open **Menu → Editor → Chest loot**. Check **Extra loot**, then choose **Add loot rule** for a custom entry or **Add default presets** for a starting set. Review your changes before **Save & apply**. Use **Reload saved** to discard unsaved edits.
 
-![Structure chest-loot rules](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/chest-loot.gif)
+Operators can delegate access through [loot.edit](Permissions-and-Roles). Rules add items to newly generated loot; normal chest pools remain intact and filled chests are not refilled.
+
+![Structure chest loot](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/structure-chest-loot.png)
 
 ## Configure a rule
 
@@ -28,7 +30,7 @@ Most chests gain no extra Gacha item. These are editable starting values; struct
 
 Choose **Chest Simulator**, then Random Chest or Choose Chest Type, 27/54 slots, and **Generate / Reroll**.
 
-![Read-only generated chest preview](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/chest-simulator.gif)
+![Chest simulator](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/chest-simulator.png)
 
 The read-only grid uses a loaded server loot table plus your current draft additions. It gives no items and saves no rules. Random selects uniformly among detected table IDs, not by real-world structure frequency. Current dimension/position and luck zero are used; location conditions and available slots can change the result. Exploration maps/global item functions are omitted in preview only; unsupported codecs report an error.
 

@@ -10,6 +10,8 @@ Change everything under **Server administration > Server settings > Card collect
 
 ## What counts
 
+![Card collection settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release10/card-collection-settings.png)
+
 - Every Pokémon and companion won on a banner, also those won before this version as far as the server still knows them.
 - **Count other Pokémon** (off at first) also counts Pokémon that were caught, hatched, revived or evolved. Traded ones do not count.
 - **Count other companions** (off at first) also counts companions that belong to the player in the world.

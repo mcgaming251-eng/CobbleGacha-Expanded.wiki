@@ -1,12 +1,10 @@
 # Web Admin Panel
 
-**4.0 · Minecraft 1.21.1 · Dedicated Fabric and NeoForge servers**
+**Gacha Time! 1.0 · Minecraft 1.21.1 · Dedicated Fabric and NeoForge servers**
 
-The screenshots were recorded during development of the web panel. The accounts and network setup below also apply to 4.0.
+For in-game controls, open [Server administration](Admin-Server-Guide). The setup below covers the separate web panel.
 
 The web panel has separate sections for banners, player banks, economy, quests, pity, Prism, chest loot, network configuration and admin accounts. Changes use the server's validation and a review step. Look at the scope badge: **Shared network** affects participating servers; **This server** stays local.
-
-![Overview, sidebar navigation, active banners and network health](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/overview.png)
 
 ## Enable the panel and sign in
 
@@ -23,8 +21,6 @@ web.port=8765
 
 There is no default username or password. The recovery token is the value configured in your server launch environment; it is not your Minecraft password or SQL password. The `local-credentials.json` file used by the developer's local test servers is not a file the mod generates for normal installations.
 
-![Username/password sign-in with the recovery-token alternative](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/sign-in.png)
-
 The panel binds to localhost. For a remote server, forward its port with an SSH tunnel, for example `ssh -N -L 8765:127.0.0.1:8765 user@minecraft-host`, then open the same localhost address on your computer. Enabling the panel alone does not enable SQL or cross-server sharing.
 
 ## Accounts: create a username and password
@@ -35,8 +31,6 @@ The panel binds to localhost. For a remote server, forward its port with an SSH 
 4. Enter and confirm a **New password** of 12–128 characters. Leave **Account enabled** checked.
 5. Select **Review account**, enter an activity reason and select **Apply changes**.
 6. Sign out and use **username and password** sign-in to check your new login.
-
-![Account creation form with empty username and password fields](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/account-form.png)
 
 Existing accounts have **Edit** and **Remove** controls. When editing, leave the password blank to retain it, enter a new one to change it, or turn off **Account enabled** to disable access. Keep at least one enabled account; the panel prevents removing or disabling the last one.
 
@@ -66,15 +60,9 @@ Keep the recovery token private. It retains full access and can be used if you f
 
 **Shop & economy** separates built-in **Wish economy** from **Custom offers**. Tune each offer's price and limit, choose weekly/monthly wish refresh and optionally set a shared wish budget per currency. A budget of **0** means unlimited by that budget; individual offer caps still apply.
 
-![Wish economy settings with refresh cycle and purchase budgets](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/shop.png)
-
 **Quests** includes duration pools, filters and typed item/Pokémon/wish rewards. The recurring reward balancing tool uses a 30-day/four-week reference month. Changing the budget field alone does not rebalance existing rewards: run the tool, review the draft and save.
 
-![Quest configuration, integration switches and daily rotation settings](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/quests.png)
-
 **Pity & wishes** lets wish types inherit Global thresholds or use an override. **Regular Wish Only** makes all banners use the regular Gacha Wish and hides alternate wishes from the shop.
-
-![Global pity thresholds, wish-type overrides and regular-wish-only setting](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/pity.png)
 
 ## Saving and maintenance
 
@@ -83,8 +71,6 @@ Edit the form, select **Review changes**, check the fields and scope, enter a re
 Maintenance has separate reviewed actions for quest progress, quest reward claims, shop purchase limits and Prism usage. These affect all stored players and can permit rewards/purchases again. They retain currency balances. With shared SQL wallets, purchase/Prism resets apply network-wide even when their configuration is local.
 
 ## Network configuration and status
-
-![Network connection settings and all eleven category checkboxes](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/admin-preview15/network.png)
 
 Saving Network updates `config/cobblegacha/network-sync.json`; **restart this server** to apply connection/category changes. The PostgreSQL password stays in **`COBBLEGACHA_POSTGRES_PASSWORD`**, in the server launch environment. It is separate from web-admin account passwords.
 
@@ -101,4 +87,4 @@ Open **Sync status** in the top bar to check SQL, the categories enabled on this
 | Too many attempts | Wait a minute before retrying. |
 | Cannot reach the page | Check the server is running, web access is enabled, the port is correct and the SSH tunnel is active if remote. |
 
-Screenshots were captured from the running Fabric test setup on **14 November 2026**, using Preview 15. Visible prices, thresholds, connection values and schedules are test examples, not recommended production settings. Credential fields are empty; account lists and player records are not included. Earlier gameplay GIFs elsewhere in the wiki remain labelled with their recorded version.
+[Archived web panel screenshots](Legacy-Web-Panel)

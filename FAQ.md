@@ -7,7 +7,7 @@ Gacha Time! 1.0 can run in Items mode without it. CobbleGacha Expanded 4.3 still
 The default collection counts banner wins. See [what counts](Card-Gallery#what-counts) for catches, eggs and trades.
 
 ## Where did the Old UI and FX buttons go?
-The 1.0 menu uses the settings gear for personal preferences. Set banner artwork in [Banner look](Banner-Backgrounds).
+The 1.0 menu uses [Menu → Settings](Player-Settings) for personal preferences. Set banner artwork in [Banner look](Banner-Backgrounds).
 
 ## Can players pull using banked Wishes?
 Yes. Stored Wishes can be used together with carried Wishes.
@@ -73,7 +73,7 @@ No. It is a read-only preview. Rules affect matching loot generation. [Modded ch
 Yes. Use the [Background Library](Banner-Backgrounds). The mod persists uploads and regenerates a resource-pack export plus companion datapack. A datapack alone cannot contain client textures.
 
 ## Where do I plan banner rotation and save lineups?
-On 4.2.5 and later, open **Banner schedule** from the banner editor toolbar or Admin Tools. The [Banner Schedule guide](Banner-Schedule) covers the calendar, left-drag movement, right-drag resizing, automatic settings and reusable preset previews, with images and GIFs.
+Open **Banner schedule** from the banner editor toolbar or Admin Tools. The [Banner Schedule guide](Banner-Schedule) covers the calendar, left-drag movement, right-drag resizing, automatic settings and reusable preset previews, with images and GIFs.
 
 ## Why do All and Ready show the same banners?
 In the schedule browser, Ready includes Scheduled and Automatic banners. All adds Drafts. If no matching banners are Draft, both filters correctly return the same list. Check their live counts.
