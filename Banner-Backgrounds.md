@@ -1,31 +1,30 @@
-# Banner Backgrounds and Custom Images
+# Banner look and custom images
 
-Open **Edit/Create Banner → Backgrounds / Preview**.
+Open the [Banner Editor](Banner-Editor), create or edit a banner and choose **Banner look**. The 1.0 editor separates two picture placements. The old interface toggle is gone.
 
-![Preset library and separate UI previews](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/backgrounds.gif)
+![Full-screen scenery behind the same featured rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/banners.gif)
 
 ## Choose and frame artwork
 
-**Presets** offers Celestial, Moonlight, Solar, Verdant, Rose and Glacial variants. **Banner Art** retains the bundled banner artworks. **Custom** lists saved uploads and your local preview.
+| Placement | Where it appears | Choices |
+| --- | --- | --- |
+| Menu background | Behind the full menu | Scenery, Player’s choice or Your pictures |
+| Banner picture | Banner tab and lists | Banner art or Your pictures |
 
-Choose **New UI** or **Legacy UI** before editing. They save independent artwork, fit, crop, zoom and ambient-effects settings: modern art uses a large 16:9 preview; the legacy screen uses a wide strip.
+Choose **Player’s choice** to let each player use their own menu scenery. For a custom scene, keep the left side clear for titles and check where the featured models stand. For the wide banner picture, keep the main subject near the centre.
 
-- **Cover:** fill the frame without stretching; crop the excess.
-- **Contain:** show the whole image with margins where needed.
-- **Stretch:** change aspect ratio to fill the frame.
-- Arrows move the selected preview at its current zoom. Thumbnails keep neutral framing.
-- Cover zoom ranges from 100% to 200%; **Reset** centers the image at 100%.
-
-**Apply to Banner Draft** returns to the builder; **Save Banner** publishes it. Cancel discards appearance edits in the picker.
+- **Fill** covers the frame without stretching. For movable images, zoom from 100% to 200% with the slider or mouse wheel. Drag to reposition. If dragging does nothing, zoom in so there is room to move.
+- **Whole** shows the complete image with margins. Available for the banner picture.
+- **Stretch** fills the frame by changing the proportions.
+- **Reset** recentres the image and returns zoom to 100%.
 
 ## Upload your own image
 
-1. Select **Add Image**, or paste an absolute file path and use **Load Path**.
-2. Open Custom and select **Local Preview**.
-3. Use **Upload Preview to Server** and wait for confirmation.
-4. Frame each UI scope, apply to draft and save the banner.
+1. Select the target placement, then **Your pictures → Add a picture**. Choose a file or drop it on the window.
+2. Select the preview. Large pictures are resized. Wait for the server transfer to finish. If the editor asks for a picture, reselect a saved image or choose another file.
+3. Review both placements. Click **Use this look**, then save the banner draft. [Schedule it](Banner-Schedule) when ready.
 
-Requires OP level 2. PNG/JPEG only; maximum **2 MiB** and **2048×2048**. JPEGs are converted to PNG. The per-world library allows 128 images / 128 MiB of stored PNGs; identical image content is reused.
+Use an operator account or check your [upload permissions](Permissions-and-Roles). For reliable uploads, use PNG or JPEG within the server limits of **2 MiB** and **2048×2048**. JPEGs are converted to PNG. The per-world library allows 128 images / 128 MiB of stored PNGs; identical image content is reused.
 
 Uploads persist in the library even if you cancel the banner draft. Back up the library with the world.
 

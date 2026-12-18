@@ -1,5 +1,13 @@
 # Wish Exchange
 
+![Browsing the Wish Exchange](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/wish-exchange.gif)
+
+## Convert Wishstone
+
+Open **Wishstone Converter**, select an enabled wish type, check the total and confirm. For example, 320 Wishstone buys two wishes at the standard rate. If you only see Gacha Wishes, check whether regular-only mode is enabled.
+
+![Selecting a wish and checking the conversion](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/wishstone-converter.gif)
+
 The Wish Exchange includes **Wishlight Exchange**, **Wishprism Exchange** and the **Wishstone Converter**.
 
 All four enabled wish types have matching prices: **20 Wishlight** (20 of each per week), **10 Wishprism** (unlimited), or **160 Wishstone** per wish. Operators can change shop offers and limits. Regular-only mode hides the three alternate wish types.

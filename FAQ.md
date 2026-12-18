@@ -1,5 +1,14 @@
 # FAQ
 
+## Do I need Cobblemon?
+Gacha Time! 1.0 can run in Items mode without it. CobbleGacha Expanded 4.3 still requires it. [Check the loader requirements](Quick-Start).
+
+## Why is a caught Pokémon missing from my cards?
+The default collection counts banner wins. See [what counts](Card-Gallery#what-counts) for catches, eggs and trades.
+
+## Where did the Old UI and FX buttons go?
+The 1.0 menu uses the settings gear for personal preferences. Set banner artwork in [Banner look](Banner-Backgrounds).
+
 ## Can players pull using banked Wishes?
 Yes. Stored Wishes can be used together with carried Wishes.
 
@@ -36,7 +45,7 @@ Not currently. The system supports rarity rates and featured/rate-up behavior, b
 ## Can a banner reward execute a command instead of giving the displayed reward?
 Not currently.
 
-## Does choosing Cosmic Capture or Pack Opening change pull odds?
+## Does choosing Cosmic Capture, Astral Loom or Card Opening change pull odds?
 No. It is presentation only.
 
 ## What happens if Pokémon storage is full during a shop purchase?
@@ -46,7 +55,7 @@ The purchase is refunded.
 The original/main Gacha UI has language keys, but some newer editor/shop/admin interfaces still contain hardcoded English text.
 
 ## Why is the pack multi-pull five instead of ten?
-Pack Opening has a five-card sequential stack; Cosmic Capture retains ten-pulls. Both also support single pulls. Set the animation per banner.
+Card Opening has a five-card sequential stack. Cosmic Capture and Astral Loom allow ten-pulls. All three also support single pulls. Set the animation per banner.
 
 ## Can I use only regular Gacha Wishes?
 Yes. Pity Settings includes regular-only mode. Alternate offers are hidden and banners use regular wishes; stored alternate balances are preserved.

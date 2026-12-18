@@ -1,23 +1,59 @@
-## Gacha Time! 1.0
+# Gacha Time! 1.0
 
-[Home](Home) · [Gameplay GIFs](Feature-GIF-Gallery)
+### Getting started
 
-### Players
-- [Install and play](Quick-Start)
-- [Wish animations](Pull-Cinematic-and-Reward-Cards)
-- [Card Gallery and rewards](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/CARD-COLLECTION.md)
-- [Quests](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/QUESTS.md)
-- [Gacha and claw machines](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/MACHINE-FUNCTIONALITY.md)
+- [Home](Home)
+- [Quick Start](Quick-Start)
+- [Compatibility + Updating](Compatibility-and-Updating)
+- [GIF Gallery](Feature-GIF-Gallery)
+- [FAQ](FAQ)
 
-### Server owners
-- [Upgrade from 4.3](Quick-Start#upgrading-from-43)
-- [Default banners](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/BANNER-SETS.md)
-- [Banner schedule](Banner-Schedule)
-- [Events and simulator](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/EVENTS-AND-SIMULATION.md)
-- [Staff permissions](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/PERMISSIONS.md)
-- [Web panel and wallets](https://github.com/mcgaming251-eng/CobbleGacha-Expanded/blob/main/ADMIN-PREVIEW.md)
+### Wishes and rewards
+
+- [Gacha + Banners](Gacha-System-and-Banners)
+- [Wish animations and results](Pull-Cinematic-and-Reward-Cards)
+- [Card Gallery and rewards](Card-Gallery)
+- [Constellations](Constellations)
+- [Pity + Guarantee](Pity-and-Guarantee)
+- [Wish Bank + Currencies](Wish-Bank-and-Currencies)
+- [Wish Exchange](Wish-Exchange)
+- [Potential Prism](Potential-Prism)
+- [Quest System](Quest-System)
+- [Daily Rewards](Daily-Rewards)
+- [Rankings and player banks](Rankings-and-Admin-Banks)
+
+### Prize arcade
+
+- [Gacha + Claw Machines](Gacha-and-Claw-Machines)
+- [Machine Crafting](Machine-Crafting)
+
+### Banner management
+
+- [Default banner sets](Default-Banners)
+- [Banner Editor](Banner-Editor)
+- [Banner Rates, Prices + Items](Banner-Customization)
+- [Banner Reward Pools](Banner-Reward-Pools)
+- [Banner look and uploads](Banner-Backgrounds)
+- [Banner Schedule](Banner-Schedule)
+- [Events and simulator](Events-and-Simulation)
+
+### Shops and loot
+
+- [Shop Editor](Shop-Editor)
+- [Pokémon Offer Settings](Pokemon-Shop-Offer-Settings)
+- [Auto Shop Management](Auto-Shop-Management)
+- [Chest Loot + Simulator](Chest-Loot-and-Simulator)
+
+### Server administration
+
+- [Admin / Server Guide](Admin-Server-Guide)
+- [Permissions and roles](Permissions-and-Roles)
+- [Config + Data](Config-and-Data-Files)
+- [Web Admin Panel](Web-Admin)
+- [Network Sync + PostgreSQL](Network-Sync-and-SQL)
 
 ### Reference
-- [4.x guide index](Legacy-Guides)
-- [Older GIFs](Legacy-Gallery)
+
 - [Licensing](Licensing)
+- [4.0 Update + Media](Release-4.0)
+- [4.x home and walkthroughs](Legacy-Home)

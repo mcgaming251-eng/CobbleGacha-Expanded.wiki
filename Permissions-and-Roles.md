@@ -51,6 +51,8 @@ All nodes start with `cobblegacha.`:
 
 | Suffix | Allows |
 | --- | --- |
+| `settings.manage` | Manage server settings |
+| `logs.view` | Read the [activity log](Admin-Server-Guide#review-server-activity) |
 | `banners.view` | Read banner editor catalog, detail and search |
 | `banners.create` | Create and duplicate banners |
 | `banners.edit` | Save existing banner settings; reload/repair banner configuration |

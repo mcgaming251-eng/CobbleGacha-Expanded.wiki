@@ -1,5 +1,17 @@
 # Config and Data Files
 
+## Gacha Time! 1.0 data
+
+| Location | Contents |
+| --- | --- |
+| `config/cobblegacha/collection.json` | Collection eligibility, milestones and rewards |
+| World → `data/cobblegacha-collection/` | Per-player cards and progress |
+| World → `data/cobblegacha-stars/` | Companion star profiles |
+| World → `data/cobblegacha-log/` | Activity records in daily JSONL files dated in UTC |
+
+Back up both the configuration and world. For shared wallets, also follow the [PostgreSQL guide](Network-Sync-and-SQL). The public name changed, but the existing folder names are still used.
+
+
 ## One configuration folder
 
 This mod's settings now live in **`config/cobblegacha/`** on client/server. Existing filenames are retained.

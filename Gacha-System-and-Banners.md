@@ -2,30 +2,36 @@
 
 The server selects rewards and charges the banner's configured wish. Animation and UI style are presentation choices; they do not re-roll the result.
 
-![Modern banner selection](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/modern-menu.gif)
+![Changing the background on Meadow Hearts](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/banners.gif)
 
 ## Player screens
 
-- **Wish:** live banner list, 1–3 featured Pokémon, remaining time, required wish and pity progress.
+- **Wish:** live banner list, featured rewards for the active mode, remaining time, required wish and pity progress.
 - **Details:** active rarity rates and pity information.
-- **History:** All Wishes or Gacha/Solar/Lunar/Verdant filters and pagination.
-- **Rewards:** separate Pokémon and Items galleries, with previews, actual item textures, rarity and displayed rates.
-- **Upcoming:** original banner artwork, scheduled time and featured Pokémon.
+- **History:** All Wishes or Gacha/Solar/Lunar/Verdant filters, rarity filters and up to 500 results per wish type.
+- **Rewards:** available Pokémon, companion and item pools, with previews, actual item textures, rarity and displayed rates.
+- **Upcoming:** original banner artwork, scheduled time and featured rewards.
+
+Earlier menu layouts for reference
 
 ![Pokémon and item reward galleries](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/reward-pools.gif)
 
-![Upcoming banners and featured Pokémon](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/upcoming.gif)
+![Upcoming banners and featured rewards](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/upcoming.gif)
 
 ## Pull types
 
-Cosmic Capture supports single and ten-pulls. Pack Opening supports single and five-pulls. Each pull uses one of that banner's required wish. Global regular-only mode makes the regular Gacha Wish the available type.
+Cosmic Capture and Astral Loom support single and ten-pulls. Card Opening supports single and five-pulls. Each pull uses one of that banner's required wish. Global regular-only mode makes the regular Gacha Wish the available type.
 
-Use the bottom-left **Old UI / New UI** button to save a personal UI preference. Banner background settings have separate modern and legacy scopes; choosing those in the editor does not change your UI preference.
+Open the settings gear to adjust the display, animations and music. The separate Old UI switch was removed in 1.0. The server chooses each banner’s animation and pity settings.
 
-See [Animations](Pull-Cinematic-and-Reward-Cards), [Pity](Pity-and-Guarantee) and [Banner Editor](Banner-Editor).
+![Item-only reward grid](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/item-results.gif)
 
-## Legacy interface preference
+## Find a past pull or follow a future banner
 
-![Legacy interface toggle](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/legacy-ui.gif)
+Select **History**, choose a wish type, then narrow by rarity. Clear both filters if a pull seems to be missing. History records pulls. The [Card Gallery](Card-Gallery) tracks unique unlocks and has its own rewards.
 
-Use Old UI / New UI at the bottom left to switch the saved client preference. Banner animation and pity settings are separate server-controlled choices.
+![Checking wish history and rarity filters](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/wish-history.gif)
+
+Check **Upcoming** for the featured rewards and scheduled start. Use `/gacharemind` for a reminder. Operators can adjust start times in the [calendar](Banner-Schedule).
+
+[Animations](Pull-Cinematic-and-Reward-Cards) · [Pity](Pity-and-Guarantee) · [Banner Editor](Banner-Editor)

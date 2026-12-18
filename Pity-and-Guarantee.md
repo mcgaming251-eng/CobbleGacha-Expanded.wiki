@@ -1,5 +1,9 @@
 # Pity and Featured Guarantee
 
+Open **Details** on the live banner to see the rates and guarantee rules before spending. Compare the type of wish with the counter scope below.
+
+![Checking banner details in item mode](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/banner-details.gif)
+
 ## Independent hard pity
 
 Epic, Ultra, and Legendary pity are tracked independently.

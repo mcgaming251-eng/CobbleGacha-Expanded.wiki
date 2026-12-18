@@ -1,5 +1,9 @@
 # Gacha and Claw Machines
 
+![A row of working gacha machines](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/arcade.gif)
+
+[Craft a cabinet](Machine-Crafting) · [Machine controls](#operator-controls) · [Configure prizes](Banner-Reward-Pools)
+
 **Added in 4.0 · Fabric and NeoForge · Minecraft 1.21.1**
 
 ![Twenty themed machines](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/release40/machines-collection.png)

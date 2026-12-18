@@ -1,10 +1,15 @@
 # Compatibility and Updating
 
-## 4.0 target environment
+Use **Minecraft Java 1.21.1** and **Java 21**. Pick the row for your loader and install the matching files in the `mods` folder on the server and every client. In singleplayer, install them in your game instance.
 
-**Minecraft 1.21.1 · Java 21 · Cobblemon 1.8 release environment.** Choose the Fabric or native NeoForge file matching your installation, and install the dependencies listed for that file. Fabric uses Fabric API and Fabric Language Kotlin; NeoForge uses the matching Cobblemon NeoForge build and Kotlin for Forge. Native NeoForge does not require Sinytra Connector. Keep the two loader installations separate.
+| Loader and file | Required alongside Gacha Time! | Optional Pokémon support |
+| --- | --- | --- |
+| Fabric — `Gacha-Time-Fabric-1.0.jar` | Fabric API and Fabric Language Kotlin 1.13.6+ | Cobblemon 1.7.3 through 1.8 |
+| NeoForge — `Gacha-Time-neoforge-1.0.jar` | NeoForge 21.1.265+ and Kotlin for Forge 5.10+ | Cobblemon 1.8 |
 
-Install the **same CobbleGacha version on client and server**, and keep only one CobbleGacha JAR in each mods folder. New machine blocks and networking require the updated client as well as the server.
+Native NeoForge needs no Sinytra Connector. Keep the loaders separate and only one Gacha Time! jar per instance. CobbleGacha Expanded 4.3 requires Cobblemon. Gacha Time! 1.0 makes it optional.
+
+**Before moving a 4.3 world**, read the [first-start changes](Quick-Start#upgrading-from-43). Rehearse the upgrade on a separate copy, including a separate database if using shared wallets. Check the mode, quest board, active schedules and animation choices after startup.
 
 ## Upgrade checklist
 

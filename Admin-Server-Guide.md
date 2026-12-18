@@ -1,10 +1,27 @@
 # Admin / Server Guide
 
+## Start here in 1.0
+
+Open **Server administration → Gacha setup**. Choose which rewards your server supports before configuring the [default banner sets](Default-Banners) and [quest boards](Quest-System#quests-for-each-gacha-mode). Use [Check banner and the editor](Banner-Editor) before publishing, then [simulate pulls](Events-and-Simulation#banner-simulator).
+
+![Choosing Mixed mode and checking installed integrations](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/gacha-setup.gif)
+
+## Review server activity
+
+Open **Server settings → Activity log**. Narrow the list to the relevant player or action and compare the time and details with the reported change. To investigate a missing reward, check [Wish History](Gacha-System-and-Banners) first. The log is a record of activity, not a rollback button.
+
+![Reading and filtering the server activity log](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/activity-log.gif)
+
+Grant `cobblegacha.logs.view` for log access. Use `cobblegacha.settings.manage` for server settings. See [permission examples](Permissions-and-Roles). Back up the world and configuration before restoring data.
+
+## Operator tools
+
+
 Use an operator account, or on **4.0.3 and later**, assign moderators only the management permissions they need. See [Permissions and Roles](Permissions-and-Roles) for role assignment commands, the permission-node reference and LuckPerms examples. Server-side checks protect configuration and bank mutations, including already-open editor sessions.
 
-**3.1 preview additions:** [Web Admin Panel](Web-Admin) and [Network Sync / PostgreSQL](Network-Sync-and-SQL), including setup examples and current screenshots/GIFs. These are opt-in dedicated-server features. The redesigned web panel includes reviewed settings forms and a separate **Accounts** section directly below **Network** for server-local username/password administration.
+**Optional services** · [Web Admin Panel](Web-Admin) and [Network Sync / PostgreSQL](Network-Sync-and-SQL), including setup examples and current screenshots/GIFs. These are opt-in dedicated-server features. The redesigned web panel includes reviewed settings forms and a separate **Accounts** section directly below **Network** for server-local username/password administration.
 
-![Current administrator tools](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-editor.gif)
+![Earlier administrator toolbar](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/banner-editor.gif)
 
 ## Setup order
 

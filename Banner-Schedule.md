@@ -1,5 +1,9 @@
 # Banner Schedule
 
+**Gacha Time! 1.0** adds **Stop banner** to the calendar. For a new server, first enable [default sets](Default-Banners). For multi-part events, see [Events and simulation](Events-and-Simulation). The calendar walkthrough below uses the 4.2 controls.
+
+**Gacha Time! 1.0** adds **Stop banner** to the calendar. For a new server, first enable [default sets](Default-Banners). For multi-part events, see [Events and simulation](Events-and-Simulation). The calendar walkthrough below uses the 4.2 controls.
+
 Plan banner lineups on a calendar, control automatic rotation, and save reusable schedules.
 
 **For 4.2.5 and later · Fabric and NeoForge · Minecraft 1.21.1.** The calendar arrived in 4.2; this guide shows the updated move and resize controls. Images and GIFs were captured from the **4.2.6 in-game UI** with demonstration data on 27 November 2026.

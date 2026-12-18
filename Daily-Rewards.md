@@ -1,5 +1,9 @@
 # Daily Rewards
 
+Open **Daily reward** from the menu, claim the available reward and continue. A timer means the next claim is pending. Daily quests have a separate [claim and reset schedule](Quest-System).
+
+![Claiming a daily reward](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/gacha-time/daily-claim.gif)
+
 ![Current daily reward configuration](https://raw.githubusercontent.com/wiki/mcgaming251-eng/CobbleGacha-Expanded/media/alpha59/daily-rewards.gif)
 
 
